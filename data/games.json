@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-30T11:58:10.715Z",
+ "scrapedAt": "2026-12-01T13:09:41.444Z",
  "games": [
   {
    "id": "45800076",
@@ -7476,9 +7476,9 @@
      "name": "Alex Mckibben",
      "number": "1",
      "min": 16.3,
-     "shots": 30,
+     "shots": 18,
      "ga": 7,
-     "saves": 23
+     "saves": 11
     },
     {
      "teamId": "9587102",
@@ -7486,9 +7486,9 @@
      "name": "Jarrett Servantez",
      "number": "35",
      "min": 34.7,
-     "shots": 14,
+     "shots": 27,
      "ga": 6,
-     "saves": 8
+     "saves": 21
     },
     {
      "teamId": "9587093",
