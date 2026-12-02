@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-01T13:09:41.444Z",
+ "scrapedAt": "2026-12-02T13:02:11.425Z",
  "games": [
   {
    "id": "45800076",
@@ -7927,17 +7927,16 @@
    "id": "45800154",
    "date": "2026-12-03",
    "venue": "Ice Box",
-   "time": "8:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587099",
     "abbr": "FRE",
-    "name": "FRE"
+    "name": "Fremont"
    },
    "home": {
     "id": "9587101",
     "abbr": "LIN",
-    "name": "LIN"
+    "name": "Lincoln"
    },
    "final": false
   },
