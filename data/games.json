@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-04T07:19:36.765Z",
+ "scrapedAt": "2026-12-04T19:39:48.918Z",
  "games": [
   {
    "id": "45800076",
@@ -8097,7 +8097,7 @@
      "playerId": "79535659",
      "name": "KC Kern",
      "number": "38",
-     "min": 56.55,
+     "min": 51.55,
      "shots": 21,
      "ga": 4,
      "saves": 17
@@ -8107,7 +8107,7 @@
      "playerId": "79057373",
      "name": "Matthew Travis",
      "number": "1",
-     "min": 56.55,
+     "min": 51.55,
      "shots": 27,
      "ga": 5,
      "saves": 22
