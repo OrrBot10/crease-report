@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-04T19:39:48.918Z",
+ "scrapedAt": "2026-12-05T06:22:02.981Z",
  "games": [
   {
    "id": "45800076",
@@ -8118,18 +8118,108 @@
    "id": "45800155",
    "date": "2026-12-04",
    "venue": "Young Arena",
-   "status": "",
+   "status": "Final",
    "away": {
     "id": "9587095",
     "abbr": "CR",
-    "name": "Cedar Rapids"
+    "name": "Cedar Rapids",
+    "score": 4
    },
    "home": {
     "id": "9587106",
     "abbr": "WAT",
-    "name": "Waterloo"
+    "name": "Waterloo",
+    "score": 3
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3",
+    "OT1"
+   ],
+   "ot": true,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3",
+     "OT1"
+    ],
+    "goals": {
+     "away": [
+      0,
+      2,
+      1,
+      1
+     ],
+     "home": [
+      1,
+      0,
+      2,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      3,
+      7,
+      6,
+      3,
+      19
+     ],
+     "home": [
+      8,
+      18,
+      12,
+      4,
+      42
+     ]
+    },
+    "pp": {
+     "away": [
+      2,
+      4
+     ],
+     "home": [
+      1,
+      5
+     ]
+    },
+    "pim": {
+     "away": [
+      14,
+      7
+     ],
+     "home": [
+      10,
+      5
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587095",
+     "playerId": "79539884",
+     "name": "Roman Carter",
+     "number": "35",
+     "min": 57.4,
+     "shots": 42,
+     "ga": 3,
+     "saves": 39
+    },
+    {
+     "teamId": "9587106",
+     "playerId": "79057300",
+     "name": "Lincoln Graveman",
+     "number": "34",
+     "min": 57.61666666666667,
+     "shots": 19,
+     "ga": 3,
+     "saves": 16
+    }
+   ]
   },
   {
    "id": "45800156",
@@ -8237,17 +8327,16 @@
    "id": "45800162",
    "date": "2026-12-06",
    "venue": "IBP Ice Center",
-   "time": "9:30 AM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587162",
     "abbr": "IC",
-    "name": "IC"
+    "name": "Iowa City"
    },
    "home": {
     "id": "9587105",
     "abbr": "SC",
-    "name": "SC"
+    "name": "Sioux City"
    },
    "final": false
   },
@@ -8255,17 +8344,16 @@
    "id": "45800163",
    "date": "2026-12-06",
    "venue": "Kansas City Ice Center and Pavilion",
-   "time": "10:10 AM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587104",
     "abbr": "QC",
-    "name": "QC"
+    "name": "Quad City"
    },
    "home": {
     "id": "9587100",
     "abbr": "KC",
-    "name": "KC"
+    "name": "Kansas City"
    },
    "final": false
   },
@@ -8273,17 +8361,16 @@
    "id": "45800164",
    "date": "2026-12-06",
    "venue": "RecPlex (Rink 1)",
-   "time": "10:45 AM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587098",
     "abbr": "DBQ",
-    "name": "DBQ"
+    "name": "Dubuque"
    },
    "home": {
     "id": "9587097",
-    "abbr": "DM OAK",
-    "name": "DM OAK"
+    "abbr": "OAKS",
+    "name": "DM Oak Leafs"
    },
    "final": false
   },
@@ -8291,17 +8378,16 @@
    "id": "45800165",
    "date": "2026-12-06",
    "venue": "Lakes Ice Arena",
-   "time": "11:00 AM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587096",
-    "abbr": "DM CAP",
-    "name": "DM CAP"
+    "abbr": "CAP",
+    "name": "DM Caps"
    },
    "home": {
     "id": "9587094",
     "abbr": "BOJI",
-    "name": "BOJI"
+    "name": "Boji"
    },
    "final": false
   },
@@ -8309,17 +8395,16 @@
    "id": "45800166",
    "date": "2026-12-06",
    "venue": "Mason City Arena",
-   "time": "11:00 AM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587095",
     "abbr": "CR",
-    "name": "CR"
+    "name": "Cedar Rapids"
    },
    "home": {
     "id": "9587102",
     "abbr": "MC",
-    "name": "MC"
+    "name": "Mason City"
    },
    "final": false
   },
