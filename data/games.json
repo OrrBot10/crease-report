@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-05T06:22:02.981Z",
+ "scrapedAt": "2026-12-05T19:10:09.383Z",
  "games": [
   {
    "id": "45800076",
@@ -8225,7 +8225,7 @@
    "id": "45800156",
    "date": "2026-12-05",
    "venue": "IBP Ice Center",
-   "status": "",
+   "status": "In Progress",
    "away": {
     "id": "9587162",
     "abbr": "IC",
