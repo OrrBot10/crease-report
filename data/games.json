@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-06T14:37:42.677Z",
+ "scrapedAt": "2026-12-06T19:08:10.938Z",
  "games": [
   {
    "id": "45800076",
@@ -8851,75 +8851,421 @@
    "id": "45800162",
    "date": "2026-12-06",
    "venue": "IBP Ice Center",
-   "status": "",
+   "status": "Final",
    "away": {
     "id": "9587162",
     "abbr": "IC",
-    "name": "Iowa City"
+    "name": "Iowa City",
+    "score": 0
    },
    "home": {
     "id": "9587105",
     "abbr": "SC",
-    "name": "Sioux City"
+    "name": "Sioux City",
+    "score": 11
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      5,
+      3,
+      3
+     ]
+    },
+    "shots": {
+     "away": [
+      5,
+      6,
+      4,
+      15
+     ],
+     "home": [
+      31,
+      22,
+      26,
+      79
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      3
+     ],
+     "home": [
+      2,
+      5
+     ]
+    },
+    "pim": {
+     "away": [
+      20,
+      6
+     ],
+     "home": [
+      16,
+      4
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587162",
+     "playerId": "79535749",
+     "name": "Christopher Surine",
+     "number": "30",
+     "min": 25,
+     "shots": 79,
+     "ga": 11,
+     "saves": 68
+    },
+    {
+     "teamId": "9587162",
+     "playerId": "79535751",
+     "name": "Corbin Sartori",
+     "number": "39",
+     "min": 26,
+     "shots": 0,
+     "ga": 0,
+     "saves": 0
+    },
+    {
+     "teamId": "9587105",
+     "playerId": "79057349",
+     "name": "Brayson Bergh",
+     "number": "10",
+     "min": 51,
+     "shots": 15,
+     "ga": 0,
+     "saves": 15
+    }
+   ]
   },
   {
    "id": "45800163",
    "date": "2026-12-06",
    "venue": "Kansas City Ice Center and Pavilion",
-   "status": "",
+   "status": "Final",
    "away": {
     "id": "9587104",
     "abbr": "QC",
-    "name": "Quad City"
+    "name": "Quad City",
+    "score": 6
    },
    "home": {
     "id": "9587100",
     "abbr": "KC",
-    "name": "Kansas City"
+    "name": "Kansas City",
+    "score": 4
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      3,
+      0,
+      3
+     ],
+     "home": [
+      2,
+      2,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      10,
+      11,
+      8,
+      29
+     ],
+     "home": [
+      14,
+      15,
+      8,
+      37
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      4
+     ],
+     "home": [
+      0,
+      5
+     ]
+    },
+    "pim": {
+     "away": [
+      30,
+      7
+     ],
+     "home": [
+      8,
+      4
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587104",
+     "playerId": "79057521",
+     "name": "Brenden Orr",
+     "number": "64",
+     "min": 51,
+     "shots": 37,
+     "ga": 4,
+     "saves": 33
+    },
+    {
+     "teamId": "9587100",
+     "playerId": "79057591",
+     "name": "Mack Pinney",
+     "number": "33",
+     "min": 49.5,
+     "shots": 28,
+     "ga": 5,
+     "saves": 23
+    }
+   ]
   },
   {
    "id": "45800164",
    "date": "2026-12-06",
    "venue": "RecPlex (Rink 1)",
-   "status": "",
+   "status": "Final",
    "away": {
     "id": "9587098",
     "abbr": "DBQ",
-    "name": "Dubuque"
+    "name": "Dubuque",
+    "score": 2
    },
    "home": {
     "id": "9587097",
     "abbr": "OAKS",
-    "name": "DM Oak Leafs"
+    "name": "DM Oak Leafs",
+    "score": 4
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      1,
+      1
+     ],
+     "home": [
+      1,
+      3,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      15,
+      14,
+      13,
+      42
+     ],
+     "home": [
+      9,
+      9,
+      7,
+      25
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      4
+     ],
+     "home": [
+      1,
+      5
+     ]
+    },
+    "pim": {
+     "away": [
+      10,
+      5
+     ],
+     "home": [
+      18,
+      5
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587098",
+     "playerId": "79057496",
+     "name": "Andy Schell",
+     "number": "1",
+     "min": 51,
+     "shots": 25,
+     "ga": 4,
+     "saves": 21
+    },
+    {
+     "teamId": "9587097",
+     "playerId": "79057555",
+     "name": "Zachary Lunders",
+     "number": "30",
+     "min": 51,
+     "shots": 42,
+     "ga": 2,
+     "saves": 40
+    }
+   ]
   },
   {
    "id": "45800165",
    "date": "2026-12-06",
    "venue": "Lakes Ice Arena",
-   "status": "",
+   "status": "Final",
    "away": {
     "id": "9587096",
     "abbr": "CAP",
-    "name": "DM Caps"
+    "name": "DM Caps",
+    "score": 4
    },
    "home": {
     "id": "9587094",
     "abbr": "BOJI",
-    "name": "Boji"
+    "name": "Boji",
+    "score": 3
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      2,
+      1,
+      1
+     ],
+     "home": [
+      1,
+      1,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      17,
+      6,
+      11,
+      34
+     ],
+     "home": [
+      2,
+      6,
+      2,
+      10
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      4
+     ],
+     "home": [
+      0,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      8,
+      4
+     ],
+     "home": [
+      18,
+      5
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587096",
+     "playerId": "79057594",
+     "name": "Tighe Samms",
+     "number": "30",
+     "min": 51,
+     "shots": 10,
+     "ga": 3,
+     "saves": 7
+    },
+    {
+     "teamId": "9587094",
+     "playerId": "79057364",
+     "name": "Karter Wulf",
+     "number": "35",
+     "min": 51,
+     "shots": 34,
+     "ga": 3,
+     "saves": 31
+    }
+   ]
   },
   {
    "id": "45800166",
    "date": "2026-12-06",
    "venue": "Mason City Arena",
-   "status": "",
+   "status": "In Progress",
    "away": {
     "id": "9587095",
     "abbr": "CR",
