@@ -25,7 +25,7 @@ const focus = goalieByKey[D.focusKey];
 const firstName = D.config.focusGoalie.split(' ')[0];
 
 // ---------- state ----------
-const TABS = ['storm', 'opp', 'goalies', 'focus', 'teams', 'how'];
+const TABS = ['storm', 'opp', 'teams', 'goalies', 'focus', 'how'];
 const state = { week: D.weeks.length - 1, tab: 'storm', open: new Set(), openT: new Set(), sortG: { k: 'rank', dir: 1 }, sortT: { k: 'rank', dir: 1 } };
 try { const t = localStorage.getItem('crease-tab'); if (TABS.includes(t)) state.tab = t; } catch (e) { /* storage unavailable */ }
 
@@ -62,7 +62,10 @@ function syncStickyOffset() {
 window.addEventListener('resize', syncStickyOffset);
 function setTabLabels() {
   syncStickyOffset();
-  document.querySelectorAll('.tabs button').forEach((b) => (b.textContent = phoneQuery.matches ? b.dataset.short : b.dataset.full));
+  document.querySelectorAll('.tabs button').forEach((b) => {
+    const { l1, l2 } = b.dataset;
+    b.innerHTML = phoneQuery.matches ? `<b>${esc(l1)}</b><small>${esc(l2)}</small>` : esc(b.id === 'focusTab' ? l1 : `${l1} ${l2}`);
+  });
 }
 function renderHeader() {
   $('#season').textContent = D.season;
@@ -80,7 +83,7 @@ function renderHeader() {
   sel.innerHTML = D.weeks.map((w, i) => `<option value="${i}">Week ${i + 1} · ${weekLabel(w)}</option>`).join('');
   sel.value = state.week;
   sel.onchange = () => { state.week = +sel.value; state.open.clear(); render(); };
-  if (focus) $('#focusTab').dataset.full = $('#focusTab').dataset.short = D.config.focusTabLabel || firstName;
+  if (focus) $('#focusTab').dataset.l1 = D.config.focusTabLabel || firstName;
   setTabLabels();
   $('#foot').innerHTML = `<a href="#how" id="howLink">How it works</a> · <a href="#top" id="topLink">Back to top</a><br>Data from the MWHSL site (mwhshl.sportngin.com), scraped ${new Date(D.scrapedAt).toLocaleString()}. ${D.league.games} league games so far. Updates automatically every morning and late on weekend nights.`;
 }
@@ -375,28 +378,19 @@ function renderFocus() {
   const teamRow = teamById[focus.teamId];
   const next = upcomingFor(focus.teamId).slice(0, 4);
   const tiles = [
-    ['Power rank', s ? `#${s.rank}` : '–', `of ${snap.goalies.length} ranked`],
     ['Save %', pct(s && s.svPct), rk('svPct')],
-    ['Adjusted save %', pct(s && s.adjSvPct), rk('adjSvPct')],
-    ['Goals saved above exp.', signed(s && s.gsax), rk('gsax')],
-    ['Shots faced / game', f1(s && s.shotsPerGame), `${rk('shotsPerGame')} · lg avg ${f1(lgShots)}`],
-    ['Opponent strength', f1(s && s.oppStrength), `${rk('oppStrength')} toughest`],
+    ['Adj save %', pct(s && s.adjSvPct), rk('adjSvPct')],
+    ['Saved above exp.', signed(s && s.gsax), rk('gsax')],
+    ['Shots / game', f1(s && s.shotsPerGame), `${rk('shotsPerGame')} · avg ${f1(lgShots)}`],
+    ['Opp strength', f1(s && s.oppStrength), `${rk('oppStrength')} hardest`],
     ['GAA', f2(s && s.gaa), rk('gaa', false)],
-    ['GAA at avg workload', f2(s && s.workloadGaa), rk('workloadGaa', false)],
-    ['Record', s ? `${s.w}-${s.l}-${s.otl}` : '–', `${esc(teamRow ? teamRow.abbr : '')} is ${teamRow ? `#${teamRow.rank} of ${D.teams.length}` : ''} in team rankings`],
+    ['GAA, avg workload', f2(s && s.workloadGaa), rk('workloadGaa', false)],
+    ['Record', s ? `${s.w}-${s.l}-${s.otl}` : '–', teamRow ? `team #${teamRow.rank} of ${D.teams.length}` : ''],
   ];
   el.innerHTML = `
-    <div class="hero">
-      ${D.config.focusPhoto ? `<img class="photo" src="${esc(D.config.focusPhoto)}" alt="${esc(D.config.focusGoalie)}">` : ''}
-      <div>
-        <h2>${esc(D.config.focusGoalie)}</h2>
-        <div class="meta">Goalie · ${esc(focus.teamName)} · through ${weekLabel(D.weeks[i])}</div>
-        <div class="bigrank">${s ? '#' + s.rank : '–'}<small>of ${snap.goalies.length} ranked goalies</small></div>
-      </div>
-      ${D.config.teamLogo ? `<img class="logo" src="${esc(D.config.teamLogo)}" alt="${esc(focus.teamName)} logo">` : ''}
-    </div>
+    <h2 class="page-title">${esc(D.config.focusGoalie)} · through ${weekLabel(D.weeks[i])}</h2>
     ${focus.name !== D.config.focusGoalie ? `<p class="note">The league site lists him as “${esc(focus.name)}”.</p>` : ''}
-    <div class="tiles">${tiles.map(([l, v, r]) => `<div class="tile"><div class="l">${l}</div><div class="v">${v}</div><div class="r">${r}</div></div>`).join('')}</div>
+    <div class="tiles compact four">${tiles.map(([l, v, r]) => `<div class="tile"><div class="l">${l}</div><div class="v">${v}</div><div class="r">${r}</div></div>`).join('')}</div>
     <div class="story">
       ${gp ? `<p><b>Workload:</b> ${gp} games, ${shots} shots faced, or ${f1(s ? s.shotsPerGame : shots / gp)} a game. The league average is ${f1(lgShots)}.</p>
       ${s ? `<p><b>Goals against vs workload:</b> a ${f2(s.gaa)} GAA (${rk('gaa', false)}) while facing ${f1(s.shotsPerGame)} shots a game. At the league-average ${f1(lgShots)} shots, that's a <b>${f2(s.workloadGaa)}</b> GAA (${rk('workloadGaa', false)}).</p>` : ''}

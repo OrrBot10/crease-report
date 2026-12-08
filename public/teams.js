@@ -115,7 +115,7 @@ function teamRank(rows, id, key, hi) {
 const rankText = (r) => (r ? `${r.text} of ${r.of}` : '–');
 
 // ---------- shared pieces ----------
-const tilesHtml = (tiles) => `<div class="tiles">${tiles.map(([l, v, r]) => `<div class="tile"><div class="l">${l}</div><div class="v">${v}</div><div class="r">${r}</div></div>`).join('')}</div>`;
+const tilesHtml = (tiles, cls = '') => `<div class="tiles ${cls}">${tiles.map(([l, v, r]) => `<div class="tile"><div class="l">${l}</div><div class="v">${v}</div><div class="r">${r}</div></div>`).join('')}</div>`;
 
 // Each stat as a strip of 15 dots (worst on the left, best on the right).
 // marks: [{ id, cls }] teams to highlight, in order.
@@ -246,7 +246,7 @@ function renderStorm() {
   // The banner above already shows the logo, record and rank.
   el.innerHTML = `
     <h2>${esc(D.config.focusTeamName || team.name)} · through ${weekLabel(D.weeks[i])}</h2>
-    ${tilesHtml([tile('gfpg'), tile('gapg'), tile('sfpg'), tile('sapg'), tile('shPct'), tile('svPct'), tile('ppPct'), tile('pkPct')])}
+    ${tilesHtml([tile('gfpg'), tile('gapg'), tile('sfpg'), tile('sapg'), tile('shPct'), tile('svPct'), tile('ppPct'), tile('pkPct')], 'compact four')}
     <div class="story">
       <p><b>Form:</b> ${formLine(s)}. Home ${rec(s.home)}, road ${rec(s.away)}, one-goal games ${rec(s.oneGoal)}.</p>
       ${good.length ? `<p><b>Top third of the league:</b> ${listOr(good)}.</p>` : ''}
