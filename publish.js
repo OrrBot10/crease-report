@@ -44,9 +44,12 @@ async function photoDataUrl(config) {
       console.warn(`Couldn't read ${config.focusPhotoFile} (${e.message}). If the password changed, re-run npm run set-photo. Falling back to the roster photo.`);
     }
   }
-  const url = config.focusPhotoUrl;
+  return downloadPhoto(config.focusPhotoUrl, config);
+}
+
+async function downloadPhoto(url, config) {
   if (!url) return null;
-  const file = path.join(__dirname, 'cache', 'focus-photo.jpg');
+  const file = path.join(__dirname, 'cache', `focus-photo-${config.division}.jpg`);
   if (!fs.existsSync(file)) {
     const res = await fetch(url);
     if (!res.ok) { console.warn(`Photo download failed (HTTP ${res.status}); continuing without it.`); return null; }
@@ -63,7 +66,7 @@ async function publish(out) {
   out.config = { ...out.config, focusPhoto: await photoDataUrl(out.config) };
   const enc = encrypt(Buffer.from(JSON.stringify(out, round), 'utf8'), sitePassword());
   fs.mkdirSync(path.join(__dirname, 'public'), { recursive: true });
-  fs.writeFileSync(path.join(__dirname, 'public', 'data.js'), 'window.ENC = ' + JSON.stringify(enc) + ';\n');
+  fs.writeFileSync(path.join(__dirname, 'public', `data-${out.config.division}.js`), 'window.ENC = ' + JSON.stringify(enc) + ';\n');
   stampVersion();
 }
 
@@ -73,7 +76,7 @@ async function publish(out) {
 function stampVersion() {
   const pub = path.join(__dirname, 'public');
   const hash = crypto.createHash('sha256');
-  for (const f of ['styles.css', 'teams.js', 'app.js', 'gate.js', 'data.js']) hash.update(fs.readFileSync(path.join(pub, f)));
+  for (const f of ['styles.css', 'teams.js', 'app.js', 'gate.js', ...fs.readdirSync(pub).filter((f) => /^data-.*\.js$/.test(f)).sort()]) hash.update(fs.readFileSync(path.join(pub, f)));
   const v = hash.digest('hex').slice(0, 10);
   const index = path.join(pub, 'index.html');
   fs.writeFileSync(index, fs.readFileSync(index, 'utf8').replace(/\?v=[\w-]+/g, '?v=' + v));

@@ -25,8 +25,9 @@ const focus = goalieByKey[D.focusKey];
 const firstName = D.config.focusGoalie.split(' ')[0];
 
 // ---------- state ----------
-const state = { week: D.weeks.length - 1, tab: 'goalies', open: new Set(), openT: new Set(), sortG: { k: 'rank', dir: 1 }, sortT: { k: 'rank', dir: 1 } };
-try { const t = localStorage.getItem('crease-tab'); if (t) state.tab = t; } catch (e) { /* storage unavailable */ }
+const TABS = ['storm', 'opp', 'goalies', 'focus', 'teams', 'how'];
+const state = { week: D.weeks.length - 1, tab: 'storm', open: new Set(), openT: new Set(), sortG: { k: 'rank', dir: 1 }, sortT: { k: 'rank', dir: 1 } };
+try { const t = localStorage.getItem('crease-tab'); if (TABS.includes(t)) state.tab = t; } catch (e) { /* storage unavailable */ }
 
 function movement(curRank, prevRank) {
   if (curRank == null) return '<span class="mv flat"></span>';
@@ -65,13 +66,23 @@ function setTabLabels() {
 }
 function renderHeader() {
   $('#season').textContent = D.season;
+  const divs = D.divisions || [];
+  $('#divname').textContent = (divs.find((d) => d.id === D.division) || { label: '' }).label;
+  $('#divToggle').innerHTML = divs.map((d) => `<button data-div="${d.id}" class="${d.id === D.division ? 'on' : ''}" aria-pressed="${d.id === D.division}">${esc(d.label)}</button>`).join('');
+  // Switching division reloads with the other data file; the open tab is kept.
+  $('#divToggle').onclick = (e) => {
+    const b = e.target.closest('button');
+    if (!b || b.dataset.div === D.division) return;
+    try { localStorage.setItem('crease-div', b.dataset.div); } catch (err) { /* ignore */ }
+    location.search = '?div=' + b.dataset.div;
+  };
   const sel = $('#week');
   sel.innerHTML = D.weeks.map((w, i) => `<option value="${i}">Week ${i + 1} · ${weekLabel(w)}</option>`).join('');
   sel.value = state.week;
   sel.onchange = () => { state.week = +sel.value; state.open.clear(); render(); };
   if (focus) $('#focusTab').dataset.full = $('#focusTab').dataset.short = D.config.focusTabLabel || firstName;
   setTabLabels();
-  $('#foot').innerHTML = `Data from the MWHSL site (mwhshl.sportngin.com), scraped ${new Date(D.scrapedAt).toLocaleString()}. ${D.league.games} league games so far. Updates automatically every morning and late on weekend nights.`;
+  $('#foot').innerHTML = `<a href="#how" id="howLink">How it works</a> · <a href="#top" id="topLink">Back to top</a><br>Data from the MWHSL site (mwhshl.sportngin.com), scraped ${new Date(D.scrapedAt).toLocaleString()}. ${D.league.games} league games so far. Updates automatically every morning and late on weekend nights.`;
 }
 
 function rankAmong(key, field, snap, higherIsBetter = true) {
@@ -80,9 +91,34 @@ function rankAmong(key, field, snap, higherIsBetter = true) {
   return i < 0 ? null : { rank: i + 1, of: list.length };
 }
 
+// The banner follows the tab: the team on team pages, the goalie on goalie pages.
 function renderSpotlight() {
+  if (['goalies', 'focus'].includes(state.tab)) renderGoalieBanner(); else renderTeamBanner();
+}
+function renderTeamBanner() {
+  const el = $('#spotlight'), team = ourTeam();
+  const rows = team && leagueMetrics(state.week), me = rows && rows.find((r) => r.id === team.id);
+  if (!me) { el.hidden = true; return; }
+  el.hidden = false;
+  el.className = 'spotlight team-banner';
+  const t = me.snap, prev = D.snapshots[state.week - 1] && D.snapshots[state.week - 1].teams.find((x) => x.id === team.id);
+  const r = (k) => rankText(teamRank(rows, team.id, k, metric(k)[3]));
+  const next = upcomingFor(team.id)[0];
+  const nextTxt = next ? `Next: ${next.homeId === team.id ? 'vs' : '@'} ${esc(teamById[oppOf(next, team.id)].name)} · ${dayLabel(next.date)}${next.time ? ' ' + esc(shortTime(next.time)) : ''}` : 'No games left this season';
+  el.innerHTML = `
+    <div class="who">${D.config.teamLogo ? `<span class="thumb crest-thumb"><img src="${esc(D.config.teamLogo)}" alt=""></span>` : ''}<div><b>${esc(D.config.focusTeamName || team.name)}</b><span>${nextTxt}</span></div></div>
+    <div class="kpi kpi-rank"><span class="l">Power rank</span><span class="v">#${t.rank}</span><span class="r">${movement(t.rank, prev && prev.rank)} ${prev ? 'vs last week' : ''}</span></div>
+    <div class="kpi"><span class="l">Record</span><span class="v">${t.w}-${t.l}-${t.otl}</span><span class="r">${r('winPct')}</span></div>
+    <div class="kpi kpi-adj"><span class="l">Adj goal diff</span><span class="v ${sgnCls(t.net)}">${signed(t.net, 2)}</span><span class="r">${r('net')}</span></div>
+    <div class="kpi"><span class="l">GF / game</span><span class="v">${f2(me.gfpg)}</span><span class="r">${r('gfpg')}</span></div>
+    <div class="kpi"><span class="l">GA / game</span><span class="v">${f2(me.gapg)}</span><span class="r">${r('gapg')}</span></div>`;
+  el.onclick = () => setTab('storm');
+}
+function renderGoalieBanner() {
   const el = $('#spotlight');
   if (!focus) { el.hidden = true; return; }
+  el.hidden = false;
+  el.className = 'spotlight';
   const snap = D.snapshots[state.week], prev = D.snapshots[state.week - 1];
   const s = snap.goalies.find((g) => g.key === focus.key);
   const p = prev && prev.goalies.find((g) => g.key === focus.key);
@@ -118,8 +154,8 @@ const gCols = [
   ['gp', 'GP', 'Games played'], ['rec', 'W-L-OTL', 'Decisions'], ['svPct', 'SV%', 'Raw save percentage'],
   ['adjSvPct', 'Adj SV%', 'Save % if every opponent finished its shots like an average team'],
   ['gsax', 'GSAx', 'Goals saved above expected: goals an average goalie would allow on these shots from these opponents, minus actual goals allowed'],
-  ['gsaxPerGame', 'GSAx /GP', 'Goals saved above expected per 51 minutes. The power score uses this rate, so playing more games is not an advantage'],
-  ['gaa', 'GAA', 'Goals against per 51 minutes'], ['workloadGaa', 'Wkld GAA', 'GAA if the goalie faced a league-average number of shots. Takes the defense in front of the goalie out of GAA'], ['shotsPerGame', 'Shots/GP', 'Shots faced per 51 minutes'],
+  ['gsaxPerGame', 'GSAx /GP', 'Goals saved above expected per game (' + D.league.regMin + ' minutes). The power score uses this rate, so playing more games is not an advantage'],
+  ['gaa', 'GAA', 'Goals against per ' + D.league.regMin + ' minutes'], ['workloadGaa', 'Wkld GAA', 'GAA if the goalie faced a league-average number of shots. Takes the defense in front of the goalie out of GAA'], ['shotsPerGame', 'Shots/GP', 'Shots faced per 51 minutes'],
   ['oppStrength', 'Opp Str', 'Strength of the teams faced: half their scoring, half their team power score (including quality of wins). 50 = average opponent'],
   ['score', 'Power score', '50 = average ranked goalie; 10 points = one standard deviation'],
 ];
@@ -199,39 +235,6 @@ function renderGoalies() {
     const tr = e.target.closest('tr.row'); if (!tr) return;
     const k = tr.dataset.key; state.open.has(k) ? state.open.delete(k) : state.open.add(k); renderGoalies();
   };
-}
-
-// ---------- weekend ----------
-function renderWeekend() {
-  const w = D.weekly[state.week];
-  const top = w.goalies.slice(0, 3);
-  const gameLine = (g) => `${g.home ? 'vs' : '@'} ${esc(g.opp)}${g.oppRank ? ` (#${g.oppRank})` : ''}: ${g.saves}/${g.shots}${g.decision ? ', ' + g.decision : ''}`;
-  $('#tab-weekend').innerHTML = `
-    <h2>Week ${state.week + 1} · ${weekLabel(w)}</h2>
-    <p class="note">Every goalie who played this week, best first by goals saved above expected (GSAx). Opponent ranks are from the latest team rankings.</p>
-    <div class="stars">${top.map((g, i) => `<div class="star"><div class="n">${['1st', '2nd', '3rd'][i]} star of the week</div><b>${esc(g.name)} <span class="team">${esc(g.teamAbbr)}</span></b>
-      <div class="big ${sgnCls(g.gsax)}">${signed(g.gsax)} GSAx</div><div class="line">${g.saves} saves on ${g.shots} shots (${pct(g.svPct)})</div>
-      <div class="line">${g.games.map(gameLine).join('<br>')}</div></div>`).join('')}</div>
-    <div class="mob m-list">${w.goalies.map((g, i) => `<div class="m-card ${g.key === D.focusKey ? 'focus' : ''}">
-      <div class="m-top"><span class="rank">${i + 1}</span><div class="m-name"><b>${esc(g.name)}</b><span>${esc(g.teamAbbr)} · ${g.saves} saves on ${g.shots} · ${pct(g.svPct)}</span></div><div class="m-score"><b class="${sgnCls(g.gsax)}">${signed(g.gsax)}</b><span>GSAx</span></div></div>
-      <div class="m-games">${g.games.map((x) => `${md(x.date)} ${x.home ? 'vs' : '@'} <b>${esc(x.opp)}</b>${x.oppRank ? ` <span class="team">#${x.oppRank}</span>` : ''} · ${x.decision || 'relief'} ${x.score} · ${x.saves}/${x.shots}`).join('<br>')}</div></div>`).join('')}</div>
-    <div class="tbl-wrap desk"><table><thead><tr><th>#</th><th class="l">Goalie</th><th class="l">Team</th><th class="l">Games</th><th>GP</th><th>Shots</th><th>Saves</th><th>GA</th><th>SV%</th><th data-tip="Goals an average goalie would allow on these shots from these opponents">xGA</th><th>GSAx</th></tr></thead>
-    <tbody>${w.goalies.map((g, i) => `<tr class="${g.key === D.focusKey ? 'focus' : ''}"><td class="rank">${i + 1}</td><td class="l name">${esc(g.name)}</td><td class="l team">${esc(g.teamAbbr)}</td>
-      <td class="l">${g.games.map((x) => `${x.home ? 'vs' : '@'} ${esc(x.opp)} <span class="team">${x.decision || '–'} ${x.score}</span>`).join('<br>')}</td>
-      <td>${g.gp}</td><td>${g.shots}</td><td>${g.saves}</td><td>${g.ga}</td><td>${pct(g.svPct)}</td><td>${f1(g.xga)}</td><td class="${sgnCls(g.gsax)}"><b>${signed(g.gsax)}</b></td></tr>`).join('')}</tbody></table></div>
-    <h3>Scores</h3>
-    <div class="scores">${w.games.map((g) => {
-      const aw = g.as > g.hs;
-      return `<div class="score"><div class="d">${md(g.date)}${g.so ? ' · SO' : g.ot ? ' · OT' : ''}</div><div class="${aw ? 'w' : ''}">${esc(g.away)} ${g.as}</div><div class="${aw ? '' : 'w'}">${esc(g.home)} ${g.hs}</div></div>`;
-    }).join('')}</div>
-    ${state.week === D.weeks.length - 1 && D.upcoming.length ? `<h3>Coming up</h3><div class="scores">${upcomingGames().map((g) => `<div class="score"><div class="d">${md(g.date)}</div><div>${esc(g.away)} @ ${esc(g.home)}</div></div>`).join('')}</div>` : ''}`;
-}
-function upcomingGames() {
-  const games = upcomingFrom();
-  const next = games[0] && games[0].date;
-  if (!next) return [];
-  const limit = new Date(new Date(next + 'T12:00:00Z').getTime() + 3 * 864e5).toISOString().slice(0, 10);
-  return games.filter((g) => g.date <= limit);
 }
 
 // ---------- teams ----------
@@ -438,9 +441,11 @@ function renderHow() {
     <p>Each part is converted to a standard score among ranked goalies, then weighted. 50 is an average ranked goalie; each 10 points is one standard deviation. To be ranked, a goalie needs ${D.config.minMinutes}+ minutes and ${p(D.config.minShareOfTeamMinutes)} of the team's minutes.</p>
     <h3>4. Weekly movement</h3>
     <p>Early in the season nobody knows yet which teams are truly good, so nothing is locked in. Every update re-rates <b>every game played so far</b> using the latest team ratings. If an opponent from October turns out to be strong, every goalie who faced them gets more credit for that game, retroactively: their expected goals, adjusted save %, GSAx, and schedule strength all shift.</p>
-    <p>The "Rankings as of" picker shows the rankings as they stood at the end of each week (using what was known then), and the ▲▼ arrows compare against the previous week. Game logs, the weekend tab, and opponent ranks always use the latest ratings.</p>
-    <h3>Jr Storm and Next Opponent tabs</h3>
-    <p>Team stats are added up from every box score. Each strip shows all ${D.teams.length} teams from worst (left) to best (right). The Storm tab follows the "Rankings as of" picker; the opponent tab opens on whoever the Storm play next and always uses the latest numbers.</p>
+    <p>The "Rankings as of" picker shows the rankings as they stood at the end of each week (using what was known then), and the ▲▼ arrows compare against the previous week. Game logs and opponent ranks always use the latest ratings.</p>
+    <h3>Team Power Rankings and Scouting Report</h3>
+    <p>Team stats are added up from every box score. Each strip shows all ${D.teams.length} teams from worst (left) to best (right). Team Power Rankings follows the "Rankings as of" picker; the Scouting Report opens on whoever the ${esc(D.config.focusTeamShort || 'team')} play next and always uses the latest numbers.</p>
+    <h3>Varsity and JV</h3>
+    <p>The toggle at the top switches between the varsity and JV leagues. Each is ranked on its own, with the same method, from its own box scores. JV games are ${D.config.division === 'jv' ? D.league.regMin : 45} minutes long and varsity games are 51, which the per-game numbers account for.</p>
     <p>Projected goals and shots combine one team's offense rating with the other's defense rating. They ignore home ice, lineups, and who starts in goal, so treat them as a rough estimate.</p>
     <h3>Tuning it</h3>
     <p>All the weights and ballast amounts are in <code>config.json</code>. Change them, then run <code>npm run analyze</code> and refresh.</p>
@@ -451,7 +456,9 @@ function renderHow() {
 
 // ---------- tabs ----------
 function setTab(t) {
+  if (!TABS.includes(t)) t = 'storm';
   state.tab = t;
+  renderSpotlight();
   try { localStorage.setItem('crease-tab', t); } catch (e) { /* ignore */ }
   document.querySelectorAll('.tabs button').forEach((b) => b.classList.toggle('on', b.dataset.tab === t));
   document.querySelectorAll('.tab').forEach((s) => (s.hidden = s.id !== 'tab-' + t));
@@ -460,10 +467,14 @@ function setTab(t) {
 document.querySelector('.tabs').onclick = (e) => { const b = e.target.closest('button'); if (b) setTab(b.dataset.tab); };
 
 function render() {
-  renderSpotlight(); renderGoalies(); renderWeekend(); renderTeams(); renderFocus(); renderStorm(); renderOpponent(); renderHow();
+  renderSpotlight(); renderGoalies(); renderTeams(); renderFocus(); renderStorm(); renderOpponent(); renderHow();
 }
 renderHeader();
 render();
 setTab(state.tab);
+document.addEventListener('click', (e) => {
+  if (e.target.id === 'howLink') { e.preventDefault(); setTab('how'); }
+  if (e.target.id === 'topLink') { e.preventDefault(); window.scrollTo({ top: 0 }); }
+});
 // Redraw when crossing the phone breakpoint (e.g. rotating a tablet) so charts pick the right width.
 phoneQuery.addEventListener('change', () => { setTabLabels(); render(); });

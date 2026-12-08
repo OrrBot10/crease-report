@@ -1,6 +1,6 @@
 # Crease Report
 
-Goalie and team power rankings for the Midwest High School Hockey League (MWHSL) varsity season. The rankings adjust for the strength of the teams each goalie faced. Data comes from the league's box scores at mwhshl.sportngin.com.
+Team and goalie power rankings for the Midwest High School Hockey League (MWHSL), varsity and JV. The rankings adjust for the strength of the teams each team and goalie faced. Data comes from the league's box scores at mwhshl.sportngin.com.
 
 ## Use it
 
@@ -8,11 +8,15 @@ Requires Node.js 18+.
 
 ```bash
 npm install
-npm run update   # pull new box scores + recompute rankings (run after each weekend)
+npm run update   # pull new box scores for both divisions + recompute rankings
 npm start        # open http://localhost:5173
 ```
 
-You can also just double-click `public/index.html`. It works without the server.
+Run one division with `node scrape.js jv` or `node analyze.js jv`.
+
+## Divisions
+
+`config.json` has shared settings (ranking weights, season dates) and a `divisions` block for varsity and JV: each one's league IDs, featured team, and featured goalie. Each division gets its own data folder (`data/varsity`, `data/jv`) and its own encrypted file (`public/data-varsity.js`, `public/data-jv.js`). The Varsity / JV toggle on the site switches between them.
 
 ## Password
 
@@ -30,10 +34,11 @@ To change the password, update both and run the workflow. Everyone then uses the
 ## Files
 
 - `scrape.js` – walks the season schedule day by day and parses every final box score: score, OT/SO, and each goalie's minutes, shots, and GA. It also reads the full season schedule. Skater names and scoring details go to `data/box-details.json`, which git ignores. Finished games are cached in `cache/`; games from the last 21 days are re-read every run, and everything on Mondays (or with `node scrape.js --all`), because the league corrects box scores.
-- `analyze.js` – team ratings, goalie expected goals, power scores, and week-by-week snapshots. Writes `public/data.js`.
+- `analyze.js` – team ratings, goalie expected goals, power scores, and week-by-week snapshots. Writes `public/data-<division>.js`.
 - `config.json` – season IDs, the goalie to spotlight, and all the ranking weights. Edit it, run `npm run analyze`, then refresh.
 - `publish.js` – encrypts the data and stamps asset versions.
-- `public/teams.js` – the Jr Storm and Next Opponent tabs.
+- `division.js` – merges the shared settings with one division's.
+- `public/teams.js` – the Team Power Rankings and Scouting Report tabs.
 - `public/` – the web app (plain HTML/CSS/JS, no build step).
 
 The "How it works" tab in the app explains the math.

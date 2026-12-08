@@ -5,11 +5,11 @@
 const fs = require('fs');
 const path = require('path');
 const cheerio = require('cheerio');
-const config = require('./config.json');
+const config = require('./division').fromArgs();
 
 const BASE = 'https://mwhshl.sportngin.com';
 const CACHE = path.join(__dirname, 'cache');
-const DATA = path.join(__dirname, 'data');
+const DATA = config.dataDir;
 fs.mkdirSync(CACHE, { recursive: true });
 fs.mkdirSync(DATA, { recursive: true });
 
@@ -71,7 +71,7 @@ async function gameIdsForDay(date) {
   const url = dayUrl(date);
   // Days more than 3 days old won't change, so cache them.
   const old = (Date.now() - new Date(date + 'T12:00:00Z')) / 864e5 > 3;
-  const file = path.join(CACHE, `day-${date}.html`);
+  const file = path.join(CACHE, `day-${config.leagueInstance}-${date}.html`);
   const html = await get(url, old ? file : null);
   if (old && !fs.existsSync(file)) fs.writeFileSync(file, html);
   const ids = new Set();
@@ -165,6 +165,25 @@ function parseGame(id, html) {
   game.so = periods.some((p) => /SO/i.test(p)) || /SO|shootout/i.test(status);
 
   game.box = parseBox($, away, home, periods);
+  // The status bar ("FINAL/OT", "FINAL/SO") is the reliable signal: some box
+  // scores show an empty shootout column after a regulation finish, and some
+  // record the shootout winner as an extra 3rd-period goal with no time.
+  const bar = $('.game_info_bar_v2 .status').text().trim().toUpperCase();
+  if (/\/(SO|OT)/.test(bar)) { game.so = bar.includes('/SO'); game.ot = true; }
+  else if (game.box.goals) {
+    const reg = (side) => game.box.goals[side].slice(0, 3).reduce((x, y) => x + y, 0);
+    if (reg('away') !== reg('home')) { game.ot = false; game.so = false; }
+  }
+  if (game.so && game.box.goals) {
+    const win = away.score > home.score ? 'away' : 'home';
+    const soCol = periods.findIndex((p) => /SO/i.test(p));
+    const g = game.box.goals[win];
+    if (soCol >= 0 && !g[soCol] && g[2] > 0) {
+      g[2]--; g[soCol] = 1;
+      const i = game.box.scoring.findIndex((x) => x.side === win && !x.clock && x.period === '3rd');
+      if (i >= 0) game.box.scoring[i].period = 'SO';
+    }
+  }
 
   game.goalies = [];
   $('h3.teamHeadline').each((i, h3) => {
@@ -224,7 +243,7 @@ async function main() {
   const cutoff = isoDate(new Date(Date.now() + 864e5));
   const days = gameDays.filter((d) => d <= cutoff), future = gameDays.filter((d) => d > cutoff);
 
-  console.log(`Scanning ${days.length} played days and ${future.length} upcoming days...`);
+  console.log(`${config.label}: scanning ${days.length} played days and ${future.length} upcoming days...`);
   const ids = new Set();
   for (let i = 0; i < days.length; i += 6) {
     const batch = await Promise.all(days.slice(i, i + 6).map(gameIdsForDay));
@@ -253,7 +272,7 @@ async function main() {
   fs.writeFileSync(path.join(DATA, 'box-details.json'), JSON.stringify(details));
   const finals = games.filter((g) => g.final);
   fs.writeFileSync(path.join(DATA, 'games.json'), JSON.stringify({ scrapedAt: new Date().toISOString(), games }, null, 1));
-  console.log(`Saved ${games.length} games (${finals.length} final) to data/games.json`);
+  console.log(`Saved ${games.length} games (${finals.length} final) to ${path.relative(__dirname, path.join(DATA, "games.json"))}`);
   const noGoalies = finals.filter((g) => !g.goalies.length);
   if (noGoalies.length) console.log(`Note: ${noGoalies.length} final games have no goalie box score yet: ${noGoalies.map((g) => g.id).join(', ')}`);
 }

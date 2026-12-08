@@ -448,3 +448,28 @@ table.periods td:last-child, table.periods th:last-child { padding-right: 6px; }
   .period-cards .tile .v { font-size: 22px; }
   .period-cards .tile .l { font-size: 10.5px; letter-spacing: 0; }
 }
+
+/* ---------- varsity / JV toggle ---------- */
+.div-toggle { display: inline-flex; background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.25); border-radius: 8px; padding: 2px; margin-left: auto; }
+.div-toggle button { font: inherit; font-size: 13px; font-weight: 650; color: var(--header-text); background: none; border: 0; border-radius: 6px; padding: 6px 12px; cursor: pointer; opacity: 0.75; }
+.div-toggle button.on { background: var(--accent); color: #fff; opacity: 1; }
+.team-banner .crest-thumb { width: 74px; background: #fff; display: flex; align-items: center; }
+.team-banner .crest-thumb img { width: 100%; margin: 0; }
+footer a { color: var(--accent-ink); font-weight: 600; }
+footer #howLink { font-size: 14px; }
+@media (max-width: 640px) {
+  .top h1 { display: none; }
+  .div-toggle button { padding: 6px 9px; font-size: 12.5px; }
+  .picker select { max-width: 140px; }
+  .team-banner .crest-thumb { width: 62px; height: 46px; }
+  footer { text-align: center; line-height: 2; }
+}
+
+.spotlight .who .thumb.crest-thumb img { width: 100%; margin: 0; }
+#tab-storm > h2 { margin-bottom: 10px; }
+@media (min-width: 641px) {
+  .top .wrap { flex-wrap: nowrap; align-items: center; }
+  .brand { flex: 1 1 auto; min-width: 0; }
+  .div-toggle, .picker { flex: none; }
+}
+body.locked .top .sub, body.locked .div-toggle { visibility: hidden; }

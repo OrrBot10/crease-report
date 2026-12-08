@@ -1,9 +1,10 @@
 /* global D, $, esc, pct, f1, f2, signed, sgnCls, md, ord, weekLabel, weekEnd, state, teamById, phoneQuery, chartWidth, rankLine, movement */
-// Team pages: the Jr Storm tab and the next-opponent tab. Team stats are added
+// Team pages: Team Power Rankings (our team) and the Scouting Report. Team stats are added
 // up here from each game's box score so they follow the "Rankings as of" week.
 
 const teamByAbbr = (abbr) => D.teams.find((t) => t.abbr === abbr);
 const ourTeam = () => teamByAbbr(D.config.focusTeam);
+const usName = () => esc(D.config.focusTeamShort || ourTeam().name);
 const rec = (r) => `${r.w}-${r.l}-${r.otl}`;
 
 // ---------- schedule ----------
@@ -231,7 +232,7 @@ function periodLine(s) {
   return `best period is the ${d[0][1]} (${s2(d[0][0])} goals a game), worst is the ${d[2][1]} (${s2(d[2][0])})`;
 }
 
-// ---------- Jr Storm tab ----------
+// ---------- Team Power Rankings tab ----------
 function renderStorm() {
   const i = state.week, team = ourTeam(), el = $('#tab-storm');
   const rows = leagueMetrics(i), me = team && rows.find((r) => r.id === team.id);
@@ -242,13 +243,9 @@ function renderStorm() {
   const { good, bad } = strengths(rows, team.id);
   const rankOf = (id) => (D.snapshots[i].teams.find((x) => x.id === id) || teamById[id]).rank;
   const next = upcomingFor(team.id).slice(0, 4);
+  // The banner above already shows the logo, record and rank.
   el.innerHTML = `
-    <div class="hero">
-      ${D.config.teamLogo ? `<img class="crest" src="${esc(D.config.teamLogo)}" alt="">` : ''}
-      <div><h2>${esc(D.config.focusTeamName || team.name)}</h2>
-        <div class="meta">${rec(t)} · through ${weekLabel(D.weeks[i])}</div>
-        <div class="bigrank">#${t.rank}<small>of ${rows.length} teams ${movement(t.rank, prev && prev.rank)}</small></div></div>
-    </div>
+    <h2>${esc(D.config.focusTeamName || team.name)} · through ${weekLabel(D.weeks[i])}</h2>
     ${tilesHtml([tile('gfpg'), tile('gapg'), tile('sfpg'), tile('sapg'), tile('shPct'), tile('svPct'), tile('ppPct'), tile('pkPct')])}
     <div class="story">
       <p><b>Form:</b> ${formLine(s)}. Home ${rec(s.home)}, road ${rec(s.away)}, one-goal games ${rec(s.oneGoal)}.</p>
@@ -258,7 +255,7 @@ function renderStorm() {
       <p><b>Schedule:</b> ${teamRank(rows, team.id, 'sos', true).text} toughest of ${rows.length} so far. Opponents have won ${pct(t.oppPtsPct)} of their other games.</p>
     </div>
     ${periodSection(rows, team.id)}
-    <h3>Where the Storm stand vs the league</h3>
+    <h3>Where the ${usName()} stand vs the league</h3>
     ${leagueStrips(rows, [{ id: team.id, cls: 'us' }], METRICS.map((m) => m[0]))}
     <div class="charts">
       ${card('Power rank by week', 'Up is better. Tap or hover a point for details.', rankLine(team.history.slice(0, i + 1), D.teams.length))}
@@ -269,7 +266,7 @@ function renderStorm() {
 }
 
 // ---------- next opponent tab ----------
-// Opens on whoever the Storm play next; the menu can switch to any team.
+// Opens on whoever we play next; the menu can switch to any team.
 function renderOpponent() {
   const el = $('#tab-opp'), us = ourTeam();
   if (!us) { el.innerHTML = '<p class="empty">No games yet.</p>'; return; }
@@ -305,7 +302,7 @@ function renderOpponent() {
       <div class="bigrank side">#${t.rank}<small>of ${rows.length}</small></div>
       <div><h2>${esc(opp.name)}</h2>
         <div class="meta">${rec(t)} · power score ${f1(t.score)} · ${formLine(s)}</div>
-        <div class="meta">${when.length ? when.slice(0, 2).join('<br>') : 'No games left against the Storm this season'}${when.length > 2 ? `<br>and ${when.length - 2} more later` : ''}</div></div>
+        <div class="meta">${when.length ? when.slice(0, 2).join('<br>') : `No games left against the ${usName()} this season`}${when.length > 2 ? `<br>and ${when.length - 2} more later` : ''}</div></div>
     </div>
     <div class="story">
       <p><b>Strongest at:</b> ${good.length ? listOr(good) : 'nothing in the top third of the league'}.</p>
@@ -321,13 +318,13 @@ function renderOpponent() {
       ['Their win %', pct(me.winPct), rk('winPct')],
       ['Their schedule', s2(me.sos), `${teamRank(rows, id, 'sos', true).text} toughest of ${rows.length}`],
     ])}
-    <h3>Storm vs ${esc(opp.name)}</h3>
+    <h3>${usName()} vs ${esc(opp.name)}</h3>
     ${leagueStrips(rows, [{ id: us.id, cls: 'us' }, { id, cls: 'them' }], METRICS.map((m) => m[0]))}
     <div class="charts">
       ${card('Their goalies', 'Share is the portion of team minutes played.', goalies.length ? `<table class="mini"><thead><tr><th class="l">Goalie</th><th data-tip="Goalie power rank">Rank</th><th>Share</th><th>SV%</th><th>Adj</th><th data-tip="Goals saved above expected, per game">GSAx/GP</th></tr></thead><tbody>${goalies.map((g) => `<tr><td class="l">${esc(g.name)}</td><td>${g.rank ? '#' + g.rank : '–'}</td><td>${Math.round(g.share * 100)}%</td><td>${pct(g.svPct)}</td><td>${pct(g.adjSvPct)}</td><td class="${sgnCls(g.gsaxPerGame)}">${s2(g.gsaxPerGame)}</td></tr>`).join('')}</tbody></table>` : '<p class="empty">No goalie stats yet.</p>')}
       ${card('Their top scorers', '', scorersTable(s, 8))}
       ${card('Their goals by period', 'Per game.', periodChart(s))}
-      ${h2h.length ? card('Storm vs them this season', 'Shots are Storm first.', resultsTable(h2h, rankOf)) : ''}
+      ${h2h.length ? card(`${usName()} vs them this season`, `Shots are ${usName()} first.`, resultsTable(h2h, rankOf)) : ''}
       ${card('Their results', 'Newest first. Shots are for-against.', resultsTable(s.games, rankOf))}
     </div>`;
   bindOpp();

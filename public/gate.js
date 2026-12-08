@@ -1,10 +1,22 @@
-// Password screen: decrypts data.js (window.ENC) in the browser, then starts the app.
+// Password screen: loads the chosen division's data file (data-varsity.js or
+// data-jv.js, which set window.ENC), decrypts it in the browser, then starts the app.
 (function () {
   const KEY = 'crease-pw';
   const form = document.getElementById('gate');
   const input = document.getElementById('pw');
   const msg = document.getElementById('gate-msg');
   const bytes = (b64) => Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
+  const version = (document.getElementById('gate-script').src.match(/\?v=[^&]*/) || [''])[0];
+  // Division: ?div= in the link wins, then the last one viewed on this device.
+  let div = new URLSearchParams(location.search).get('div');
+  try { div = div || localStorage.getItem('crease-div'); } catch (e) { /* storage unavailable */ }
+  if (!/^[a-z]+$/.test(div || '')) div = 'varsity';
+  const loadData = (name) => new Promise((resolve, reject) => {
+    const s = document.createElement('script');
+    s.src = `data-${name}.js${version}`;
+    s.onload = resolve; s.onerror = reject;
+    document.head.appendChild(s);
+  });
 
   async function decrypt(pw) {
     const E = window.ENC;
@@ -21,7 +33,7 @@
     form.remove();
     document.body.classList.remove('locked');
     const s = document.createElement('script');
-    s.src = 'app.js' + ((document.getElementById('gate-script').src.match(/\?v=[^&]*/) || [''])[0]);
+    s.src = 'app.js' + version;
     document.body.appendChild(s);
   }
 
@@ -44,6 +56,8 @@
   });
 
   (async () => {
+    try { await loadData(div); } catch (e) { div = 'varsity'; await loadData(div); }
+    try { localStorage.setItem('crease-div', div); } catch (e) { /* ignore */ }
     let saved = null;
     try { saved = localStorage.getItem(KEY); } catch (e) { /* storage unavailable */ }
     if (saved && (await attempt(saved, false))) return;

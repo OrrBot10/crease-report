@@ -1,0 +1,11999 @@
+{
+ "scrapedAt": "2026-12-08T02:54:03.382Z",
+ "games": [
+  {
+   "id": "45800353",
+   "date": "2026-10-23",
+   "venue": "ImOn Ice",
+   "status": "Final",
+   "away": {
+    "id": "9587111",
+    "abbr": "AMESJV",
+    "name": "Ames JV",
+    "score": 6
+   },
+   "home": {
+    "id": "9587113",
+    "abbr": "CRJV",
+    "name": "Cedar Rapids JV",
+    "score": 3
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      2,
+      1,
+      3
+     ],
+     "home": [
+      0,
+      2,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      12,
+      13,
+      15,
+      40
+     ],
+     "home": [
+      6,
+      11,
+      16,
+      33
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      2
+     ],
+     "home": [
+      1,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      16,
+      4
+     ],
+     "home": [
+      14,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587111",
+     "playerId": "79496263",
+     "name": "Leander Merical-Castro",
+     "number": "1",
+     "min": 45,
+     "shots": 33,
+     "ga": 3,
+     "saves": 30
+    },
+    {
+     "teamId": "9587113",
+     "playerId": "79057955",
+     "name": "Maximo Montenguise",
+     "number": "32",
+     "min": 44.45,
+     "shots": 39,
+     "ga": 5,
+     "saves": 34
+    }
+   ]
+  },
+  {
+   "id": "45800384",
+   "date": "2026-10-23",
+   "venue": "RecPlex (Rink 1)",
+   "status": "Final",
+   "away": {
+    "id": "9587121",
+    "abbr": "MCJV",
+    "name": "Mason City JV",
+    "score": 1
+   },
+   "home": {
+    "id": "9587116",
+    "abbr": "OAKJV",
+    "name": "DM Oak Leafs JV",
+    "score": 8
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      0,
+      0
+     ],
+     "home": [
+      1,
+      5,
+      2
+     ]
+    },
+    "shots": {
+     "away": [
+      7,
+      8,
+      1,
+      16
+     ],
+     "home": [
+      13,
+      14,
+      15,
+      42
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      4
+     ],
+     "home": [
+      0,
+      0
+     ]
+    },
+    "pim": {
+     "away": [
+      0,
+      0
+     ],
+     "home": [
+      18,
+      5
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587121",
+     "playerId": "79057698",
+     "name": "Jarrett Servantez",
+     "number": "35",
+     "min": 15,
+     "shots": 15,
+     "ga": 2,
+     "saves": 13
+    },
+    {
+     "teamId": "9587121",
+     "playerId": "79057929",
+     "name": "Garret Willemsen",
+     "number": "72",
+     "min": 30,
+     "shots": 27,
+     "ga": 6,
+     "saves": 21
+    },
+    {
+     "teamId": "9587116",
+     "playerId": "79057825",
+     "name": "Ryan Jobgen",
+     "number": "1",
+     "min": 45,
+     "shots": 16,
+     "ga": 1,
+     "saves": 15
+    }
+   ]
+  },
+  {
+   "id": "45800337",
+   "date": "2026-10-24",
+   "venue": "Lakes Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587159",
+    "abbr": "ICJV",
+    "name": "Iowa City JV",
+    "score": 2
+   },
+   "home": {
+    "id": "9587112",
+    "abbr": "BOJIJV",
+    "name": "Boji JV",
+    "score": 4
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      1,
+      1
+     ],
+     "home": [
+      2,
+      0,
+      2
+     ]
+    },
+    "shots": {
+     "away": [
+      5,
+      10,
+      10,
+      25
+     ],
+     "home": [
+      9,
+      7,
+      6,
+      22
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      5
+     ],
+     "home": [
+      1,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      10,
+      5
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587159",
+     "playerId": "79535782",
+     "name": "Corbin Sartori",
+     "number": "39",
+     "min": 43.483333333333334,
+     "shots": 21,
+     "ga": 3,
+     "saves": 18
+    },
+    {
+     "teamId": "9587112",
+     "playerId": "79057918",
+     "name": "Kaleb Bradham",
+     "number": "9",
+     "min": 45,
+     "shots": 25,
+     "ga": 2,
+     "saves": 23
+    }
+   ]
+  },
+  {
+   "id": "45800354",
+   "date": "2026-10-24",
+   "venue": "ImOn Ice",
+   "status": "Final",
+   "away": {
+    "id": "9587111",
+    "abbr": "AMESJV",
+    "name": "Ames JV",
+    "score": 2
+   },
+   "home": {
+    "id": "9587113",
+    "abbr": "CRJV",
+    "name": "Cedar Rapids JV",
+    "score": 0
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      1,
+      1
+     ],
+     "home": [
+      0,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      9,
+      14,
+      8,
+      31
+     ],
+     "home": [
+      6,
+      5,
+      4,
+      15
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      5
+     ],
+     "home": [
+      0,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      8,
+      4
+     ],
+     "home": [
+      22,
+      7
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587111",
+     "playerId": "79496244",
+     "name": "Lucien Gagne",
+     "number": "37",
+     "min": 45,
+     "shots": 15,
+     "ga": 0,
+     "saves": 15
+    },
+    {
+     "teamId": "9587113",
+     "playerId": "79535544",
+     "name": "Brayden Wahl",
+     "number": "1",
+     "min": 45,
+     "shots": 31,
+     "ga": 2,
+     "saves": 29
+    }
+   ]
+  },
+  {
+   "id": "45800368",
+   "date": "2026-10-24",
+   "venue": "RecPlex (Rink 2)",
+   "status": "Final",
+   "away": {
+    "id": "9587118",
+    "abbr": "FREJV",
+    "name": "Fremont JV",
+    "score": 0
+   },
+   "home": {
+    "id": "9587114",
+    "abbr": "CAPJV",
+    "name": "DM Caps JV",
+    "score": 2
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      0,
+      2,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      5,
+      8,
+      5,
+      18
+     ],
+     "home": [
+      9,
+      6,
+      9,
+      24
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      3
+     ],
+     "home": [
+      1,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      16,
+      4
+     ],
+     "home": [
+      6,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587118",
+     "playerId": "79535707",
+     "name": "KC Kern",
+     "number": "38",
+     "min": 43.483333333333334,
+     "shots": 24,
+     "ga": 2,
+     "saves": 22
+    },
+    {
+     "teamId": "9587114",
+     "playerId": "79496475",
+     "name": "Burke Smith",
+     "number": "1",
+     "min": 45,
+     "shots": 18,
+     "ga": 0,
+     "saves": 18
+    }
+   ]
+  },
+  {
+   "id": "45800449",
+   "date": "2026-10-24",
+   "venue": "Kansas City Ice Center and Pavilion",
+   "status": "Final",
+   "away": {
+    "id": "9587121",
+    "abbr": "MCJV",
+    "name": "Mason City JV",
+    "score": 0
+   },
+   "home": {
+    "id": "9587119",
+    "abbr": "KCJV",
+    "name": "Kansas City JV",
+    "score": 8
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      2,
+      3,
+      3
+     ]
+    },
+    "shots": {
+     "away": [
+      6,
+      1,
+      1,
+      8
+     ],
+     "home": [
+      16,
+      16,
+      8,
+      40
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      1
+     ],
+     "home": [
+      2,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      8,
+      4
+     ],
+     "home": [
+      14,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587121",
+     "playerId": "79057698",
+     "name": "Jarrett Servantez",
+     "number": "35",
+     "min": 15,
+     "shots": 6,
+     "ga": 2,
+     "saves": 4
+    },
+    {
+     "teamId": "9587121",
+     "playerId": "79057929",
+     "name": "Garret Willemsen",
+     "number": "72",
+     "min": 30,
+     "shots": 34,
+     "ga": 6,
+     "saves": 28
+    },
+    {
+     "teamId": "9587119",
+     "playerId": "79537623",
+     "name": "Mack Pinney",
+     "number": "33",
+     "min": 45,
+     "shots": 8,
+     "ga": 0,
+     "saves": 8
+    }
+   ]
+  },
+  {
+   "id": "45800514",
+   "date": "2026-10-24",
+   "venue": "The River's Edge",
+   "status": "Final",
+   "away": {
+    "id": "9587120",
+    "abbr": "LINJV",
+    "name": "Lincoln JV",
+    "score": 6
+   },
+   "home": {
+    "id": "9587123",
+    "abbr": "QCJV",
+    "name": "Quad City JV",
+    "score": 0
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      3,
+      2
+     ],
+     "home": [
+      0,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      8,
+      9,
+      6,
+      23
+     ],
+     "home": [
+      5,
+      8,
+      0,
+      13
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      3
+     ],
+     "home": [
+      0,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      4,
+      2
+     ],
+     "home": [
+      6,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587120",
+     "playerId": "79057964",
+     "name": "August Howard",
+     "number": "35",
+     "min": 45,
+     "shots": 13,
+     "ga": 0,
+     "saves": 13
+    },
+    {
+     "teamId": "9587123",
+     "playerId": "79539454",
+     "name": "Joel Osmun",
+     "number": "32",
+     "min": 45,
+     "shots": 23,
+     "ga": 6,
+     "saves": 17
+    }
+   ]
+  },
+  {
+   "id": "45800530",
+   "date": "2026-10-24",
+   "venue": "IBP Ice Center",
+   "status": "Final",
+   "away": {
+    "id": "9587117",
+    "abbr": "DBQJV",
+    "name": "Dubuque JV",
+    "score": 4
+   },
+   "home": {
+    "id": "9587124",
+    "abbr": "SCJV",
+    "name": "Sioux City JV",
+    "score": 1
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      1,
+      2
+     ],
+     "home": [
+      0,
+      1,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      7,
+      18,
+      16,
+      41
+     ],
+     "home": [
+      4,
+      4,
+      5,
+      13
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      6
+     ],
+     "home": [
+      0,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      20,
+      6
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587117",
+     "playerId": "79057844",
+     "name": "Brant Freihoefer",
+     "number": "33",
+     "min": 45,
+     "shots": 13,
+     "ga": 1,
+     "saves": 12
+    },
+    {
+     "teamId": "9587124",
+     "playerId": "79539704",
+     "name": "Nathan Sanders",
+     "number": "29",
+     "min": 45,
+     "shots": 41,
+     "ga": 4,
+     "saves": 37
+    }
+   ]
+  },
+  {
+   "id": "45800547",
+   "date": "2026-10-24",
+   "venue": "Young Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587122",
+    "abbr": "OJLJV",
+    "name": "Omaha JV",
+    "score": 3
+   },
+   "home": {
+    "id": "9587125",
+    "abbr": "WATJV",
+    "name": "Waterloo JV",
+    "score": 1
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      2,
+      0,
+      1
+     ],
+     "home": [
+      0,
+      0,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      12,
+      11,
+      12,
+      35
+     ],
+     "home": [
+      0,
+      6,
+      2,
+      8
+     ]
+    },
+    "pp": {
+     "away": [
+      2,
+      3
+     ],
+     "home": [
+      0,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      8,
+      4
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587122",
+     "playerId": "79539215",
+     "name": "Dario Marez",
+     "number": "68",
+     "min": 45,
+     "shots": 8,
+     "ga": 1,
+     "saves": 7
+    },
+    {
+     "teamId": "9587125",
+     "playerId": "79539628",
+     "name": "Karver Riley",
+     "number": "32",
+     "min": 45,
+     "shots": 35,
+     "ga": 3,
+     "saves": 32
+    }
+   ]
+  },
+  {
+   "id": "45800338",
+   "date": "2026-10-25",
+   "venue": "Lakes Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587159",
+    "abbr": "ICJV",
+    "name": "Iowa City JV",
+    "score": 2
+   },
+   "home": {
+    "id": "9587112",
+    "abbr": "BOJIJV",
+    "name": "Boji JV",
+    "score": 1
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      2
+     ],
+     "home": [
+      0,
+      0,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      7,
+      7,
+      10,
+      24
+     ],
+     "home": [
+      8,
+      8,
+      8,
+      24
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      4
+     ],
+     "home": [
+      0,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      4,
+      2
+     ],
+     "home": [
+      18,
+      5
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587159",
+     "playerId": "79535784",
+     "name": "Christopher Surine",
+     "number": "30",
+     "min": 45,
+     "shots": 24,
+     "ga": 1,
+     "saves": 23
+    },
+    {
+     "teamId": "9587112",
+     "playerId": "79057918",
+     "name": "Kaleb Bradham",
+     "number": "9",
+     "min": 45,
+     "shots": 24,
+     "ga": 2,
+     "saves": 22
+    }
+   ]
+  },
+  {
+   "id": "45800369",
+   "date": "2026-10-25",
+   "venue": "MidAmerican Energy RecPlex Rink 2",
+   "status": "Final",
+   "away": {
+    "id": "9587118",
+    "abbr": "FREJV",
+    "name": "Fremont JV",
+    "score": 5
+   },
+   "home": {
+    "id": "9587114",
+    "abbr": "CAPJV",
+    "name": "DM Caps JV",
+    "score": 2
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      1,
+      3
+     ],
+     "home": [
+      1,
+      1,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      4,
+      2,
+      5,
+      11
+     ],
+     "home": [
+      9,
+      4,
+      9,
+      22
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      2
+     ],
+     "home": [
+      1,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      14,
+      3
+     ],
+     "home": [
+      4,
+      2
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587118",
+     "playerId": "79535702",
+     "name": "Ryker Cruickshank",
+     "number": "1",
+     "min": 45,
+     "shots": 22,
+     "ga": 2,
+     "saves": 20
+    },
+    {
+     "teamId": "9587114",
+     "playerId": "79496475",
+     "name": "Burke Smith",
+     "number": "1",
+     "min": 44.25,
+     "shots": 9,
+     "ga": 3,
+     "saves": 6
+    }
+   ]
+  },
+  {
+   "id": "45800515",
+   "date": "2026-10-25",
+   "venue": "The River's Edge",
+   "status": "Final",
+   "away": {
+    "id": "9587120",
+    "abbr": "LINJV",
+    "name": "Lincoln JV",
+    "score": 6
+   },
+   "home": {
+    "id": "9587123",
+    "abbr": "QCJV",
+    "name": "Quad City JV",
+    "score": 1
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      4,
+      1
+     ],
+     "home": [
+      0,
+      0,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      8,
+      10,
+      7,
+      25
+     ],
+     "home": [
+      2,
+      2,
+      5,
+      9
+     ]
+    },
+    "pp": {
+     "away": [
+      2,
+      3
+     ],
+     "home": [
+      0,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      14,
+      3
+     ],
+     "home": [
+      16,
+      4
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587120",
+     "playerId": "79538053",
+     "name": "Matthew Travis",
+     "number": "1",
+     "min": 0,
+     "shots": 9,
+     "ga": 1,
+     "saves": 8
+    },
+    {
+     "teamId": "9587120",
+     "playerId": "79057964",
+     "name": "August Howard",
+     "number": "35",
+     "min": 45,
+     "shots": 0,
+     "ga": 0,
+     "saves": 0
+    },
+    {
+     "teamId": "9587123",
+     "playerId": "79057790",
+     "name": "Brady Milefchik",
+     "number": "1",
+     "min": 15,
+     "shots": 7,
+     "ga": 1,
+     "saves": 6
+    },
+    {
+     "teamId": "9587123",
+     "playerId": "79539454",
+     "name": "Joel Osmun",
+     "number": "32",
+     "min": 30,
+     "shots": 18,
+     "ga": 5,
+     "saves": 13
+    }
+   ]
+  },
+  {
+   "id": "45800532",
+   "date": "2026-10-25",
+   "venue": "IBP Ice Center",
+   "status": "Final",
+   "away": {
+    "id": "9587117",
+    "abbr": "DBQJV",
+    "name": "Dubuque JV",
+    "score": 4
+   },
+   "home": {
+    "id": "9587124",
+    "abbr": "SCJV",
+    "name": "Sioux City JV",
+    "score": 0
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      3,
+      0
+     ],
+     "home": [
+      0,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      18,
+      16,
+      10,
+      44
+     ],
+     "home": [
+      3,
+      2,
+      4,
+      9
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      2
+     ],
+     "home": [
+      0,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      4,
+      2
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587117",
+     "playerId": "79057788",
+     "name": "Trevor Breen",
+     "number": "35",
+     "min": 45,
+     "shots": 9,
+     "ga": 0,
+     "saves": 9
+    },
+    {
+     "teamId": "9587124",
+     "playerId": "79539678",
+     "name": "Isaac Beller",
+     "number": "77",
+     "min": 45,
+     "shots": 44,
+     "ga": 4,
+     "saves": 40
+    }
+   ]
+  },
+  {
+   "id": "45800548",
+   "date": "2026-10-25",
+   "venue": "Young Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587122",
+    "abbr": "OJLJV",
+    "name": "Omaha JV",
+    "score": 4
+   },
+   "home": {
+    "id": "9587125",
+    "abbr": "WATJV",
+    "name": "Waterloo JV",
+    "score": 1
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      1,
+      2
+     ],
+     "home": [
+      0,
+      1,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      16,
+      16,
+      19,
+      51
+     ],
+     "home": [
+      3,
+      3,
+      0,
+      6
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      1
+     ],
+     "home": [
+      0,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      18,
+      5
+     ],
+     "home": [
+      14,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587122",
+     "playerId": "79057782",
+     "name": "Trenton Westman",
+     "number": "31",
+     "min": 45,
+     "shots": 6,
+     "ga": 1,
+     "saves": 5
+    },
+    {
+     "teamId": "9587125",
+     "playerId": "79539628",
+     "name": "Karver Riley",
+     "number": "32",
+     "min": 45,
+     "shots": 51,
+     "ga": 4,
+     "saves": 47
+    }
+   ]
+  },
+  {
+   "id": "45800465",
+   "date": "2026-10-30",
+   "venue": "Ice Box",
+   "status": "Final",
+   "away": {
+    "id": "9587124",
+    "abbr": "SCJV",
+    "name": "Sioux City JV",
+    "score": 3
+   },
+   "home": {
+    "id": "9587120",
+    "abbr": "LINJV",
+    "name": "Lincoln JV",
+    "score": 6
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      1,
+      1
+     ],
+     "home": [
+      4,
+      1,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      9,
+      16,
+      9,
+      34
+     ],
+     "home": [
+      13,
+      4,
+      14,
+      31
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      3
+     ],
+     "home": [
+      1,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      2,
+      1
+     ],
+     "home": [
+      6,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587124",
+     "playerId": "79539704",
+     "name": "Nathan Sanders",
+     "number": "29",
+     "min": 30,
+     "shots": 17,
+     "ga": 5,
+     "saves": 12
+    },
+    {
+     "teamId": "9587124",
+     "playerId": "79539678",
+     "name": "Isaac Beller",
+     "number": "77",
+     "min": 15,
+     "shots": 14,
+     "ga": 1,
+     "saves": 13
+    },
+    {
+     "teamId": "9587120",
+     "playerId": "79057964",
+     "name": "August Howard",
+     "number": "35",
+     "min": 45,
+     "shots": 34,
+     "ga": 3,
+     "saves": 31
+    }
+   ]
+  },
+  {
+   "id": "45800481",
+   "date": "2026-10-30",
+   "venue": "Mason City Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587117",
+    "abbr": "DBQJV",
+    "name": "Dubuque JV",
+    "score": 6
+   },
+   "home": {
+    "id": "9587121",
+    "abbr": "MCJV",
+    "name": "Mason City JV",
+    "score": 0
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      4,
+      2,
+      0
+     ],
+     "home": [
+      0,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      12,
+      11,
+      4,
+      27
+     ],
+     "home": [
+      2,
+      4,
+      4,
+      10
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      1
+     ],
+     "home": [
+      0,
+      4
+     ]
+    },
+    "pim": {
+     "away": [
+      8,
+      4
+     ],
+     "home": [
+      2,
+      1
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587117",
+     "playerId": "79057844",
+     "name": "Brant Freihoefer",
+     "number": "33",
+     "min": 45,
+     "shots": 10,
+     "ga": 0,
+     "saves": 10
+    },
+    {
+     "teamId": "9587121",
+     "playerId": "79057929",
+     "name": "Garret Willemsen",
+     "number": "72",
+     "min": 45,
+     "shots": 27,
+     "ga": 6,
+     "saves": 21
+    }
+   ]
+  },
+  {
+   "id": "45800498",
+   "date": "2026-10-30",
+   "venue": "Liberty First Credit Union Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587114",
+    "abbr": "CAPJV",
+    "name": "DM Caps JV",
+    "score": 0
+   },
+   "home": {
+    "id": "9587122",
+    "abbr": "OJLJV",
+    "name": "Omaha JV",
+    "score": 3
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      2,
+      0,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      4,
+      7,
+      2,
+      13
+     ],
+     "home": [
+      3,
+      6,
+      9,
+      18
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      2
+     ],
+     "home": [
+      0,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      4,
+      2
+     ],
+     "home": [
+      4,
+      2
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587114",
+     "playerId": "79496471",
+     "name": "Dominic Papian",
+     "number": "39",
+     "min": 45,
+     "shots": 18,
+     "ga": 3,
+     "saves": 15
+    },
+    {
+     "teamId": "9587122",
+     "playerId": "79057974",
+     "name": "Izaac Seidel",
+     "number": "70",
+     "min": 45,
+     "shots": 13,
+     "ga": 0,
+     "saves": 13
+    }
+   ]
+  },
+  {
+   "id": "45800339",
+   "date": "2026-10-31",
+   "venue": "Lakes Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587118",
+    "abbr": "FREJV",
+    "name": "Fremont JV",
+    "score": 3
+   },
+   "home": {
+    "id": "9587112",
+    "abbr": "BOJIJV",
+    "name": "Boji JV",
+    "score": 1
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      1,
+      1
+     ],
+     "home": [
+      1,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      9,
+      12,
+      11,
+      32
+     ],
+     "home": [
+      7,
+      1,
+      2,
+      10
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      2
+     ],
+     "home": [
+      0,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      2,
+      1
+     ],
+     "home": [
+      4,
+      2
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587118",
+     "playerId": "79535702",
+     "name": "Ryker Cruickshank",
+     "number": "1",
+     "min": 45,
+     "shots": 10,
+     "ga": 1,
+     "saves": 9
+    },
+    {
+     "teamId": "9587112",
+     "playerId": "79057918",
+     "name": "Kaleb Bradham",
+     "number": "9",
+     "min": 45,
+     "shots": 32,
+     "ga": 3,
+     "saves": 29
+    }
+   ]
+  },
+  {
+   "id": "45800433",
+   "date": "2026-10-31",
+   "venue": "Coral Ridge Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587125",
+    "abbr": "WATJV",
+    "name": "Waterloo JV",
+    "score": 4
+   },
+   "home": {
+    "id": "9587159",
+    "abbr": "ICJV",
+    "name": "Iowa City JV",
+    "score": 1
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      1,
+      2
+     ],
+     "home": [
+      0,
+      1,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      10,
+      9,
+      4,
+      23
+     ],
+     "home": [
+      8,
+      6,
+      6,
+      20
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      3
+     ],
+     "home": [
+      1,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      8,
+      4
+     ],
+     "home": [
+      6,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587125",
+     "playerId": "79539628",
+     "name": "Karver Riley",
+     "number": "32",
+     "min": 45,
+     "shots": 20,
+     "ga": 1,
+     "saves": 19
+    },
+    {
+     "teamId": "9587159",
+     "playerId": "79535782",
+     "name": "Corbin Sartori",
+     "number": "39",
+     "min": 45,
+     "shots": 23,
+     "ga": 4,
+     "saves": 19
+    }
+   ]
+  },
+  {
+   "id": "45800450",
+   "date": "2026-10-31",
+   "venue": "Kansas City Ice Center and Pavilion",
+   "status": "Final",
+   "away": {
+    "id": "9587116",
+    "abbr": "OAKJV",
+    "name": "DM Oak Leafs JV",
+    "score": 0
+   },
+   "home": {
+    "id": "9587119",
+    "abbr": "KCJV",
+    "name": "Kansas City JV",
+    "score": 5
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      3,
+      1,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      10,
+      6,
+      7,
+      23
+     ],
+     "home": [
+      12,
+      12,
+      8,
+      32
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      4
+     ],
+     "home": [
+      0,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      4,
+      2
+     ],
+     "home": [
+      18,
+      5
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587116",
+     "playerId": "79058068",
+     "name": "Dom Strauss",
+     "number": "31",
+     "min": 45,
+     "shots": 32,
+     "ga": 5,
+     "saves": 27
+    },
+    {
+     "teamId": "9587119",
+     "playerId": "79537628",
+     "name": "Calyton Wankum",
+     "number": "49",
+     "min": 45,
+     "shots": 23,
+     "ga": 0,
+     "saves": 23
+    }
+   ]
+  },
+  {
+   "id": "45800466",
+   "date": "2026-10-31",
+   "venue": "Ice Box",
+   "status": "Final",
+   "away": {
+    "id": "9587113",
+    "abbr": "CRJV",
+    "name": "Cedar Rapids JV",
+    "score": 5
+   },
+   "home": {
+    "id": "9587120",
+    "abbr": "LINJV",
+    "name": "Lincoln JV",
+    "score": 2
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      3,
+      1,
+      1
+     ],
+     "home": [
+      1,
+      1,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      10,
+      7,
+      9,
+      26
+     ],
+     "home": [
+      5,
+      6,
+      13,
+      24
+     ]
+    },
+    "pp": {
+     "away": [
+      3,
+      7
+     ],
+     "home": [
+      1,
+      9
+     ]
+    },
+    "pim": {
+     "away": [
+      30,
+      11
+     ],
+     "home": [
+      18,
+      9
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587113",
+     "playerId": "79535544",
+     "name": "Brayden Wahl",
+     "number": "1",
+     "min": 45,
+     "shots": 24,
+     "ga": 2,
+     "saves": 22
+    },
+    {
+     "teamId": "9587120",
+     "playerId": "79057964",
+     "name": "August Howard",
+     "number": "35",
+     "min": 45,
+     "shots": 26,
+     "ga": 5,
+     "saves": 21
+    }
+   ]
+  },
+  {
+   "id": "45800482",
+   "date": "2026-10-31",
+   "venue": "Mason City Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587117",
+    "abbr": "DBQJV",
+    "name": "Dubuque JV",
+    "score": 8
+   },
+   "home": {
+    "id": "9587121",
+    "abbr": "MCJV",
+    "name": "Mason City JV",
+    "score": 0
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      2,
+      6,
+      0
+     ],
+     "home": [
+      0,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      10,
+      16,
+      6,
+      32
+     ],
+     "home": [
+      3,
+      3,
+      3,
+      9
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      1
+     ],
+     "home": [
+      0,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      2,
+      1
+     ],
+     "home": [
+      2,
+      1
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587117",
+     "playerId": "79057844",
+     "name": "Brant Freihoefer",
+     "number": "33",
+     "min": 45,
+     "shots": 9,
+     "ga": 0,
+     "saves": 9
+    },
+    {
+     "teamId": "9587121",
+     "playerId": "79057929",
+     "name": "Garret Willemsen",
+     "number": "72",
+     "min": 45,
+     "shots": 31,
+     "ga": 8,
+     "saves": 23
+    }
+   ]
+  },
+  {
+   "id": "45800499",
+   "date": "2026-10-31",
+   "venue": "Liberty First Credit Union Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587124",
+    "abbr": "SCJV",
+    "name": "Sioux City JV",
+    "score": 0
+   },
+   "home": {
+    "id": "9587122",
+    "abbr": "OJLJV",
+    "name": "Omaha JV",
+    "score": 9
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      4,
+      1,
+      4
+     ]
+    },
+    "shots": {
+     "away": [
+      3,
+      7,
+      2,
+      12
+     ],
+     "home": [
+      22,
+      23,
+      21,
+      66
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      1
+     ],
+     "home": [
+      0,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      4,
+      2
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587124",
+     "playerId": "79539704",
+     "name": "Nathan Sanders",
+     "number": "29",
+     "min": 11.85,
+     "shots": 17,
+     "ga": 4,
+     "saves": 13
+    },
+    {
+     "teamId": "9587124",
+     "playerId": "79539678",
+     "name": "Isaac Beller",
+     "number": "77",
+     "min": 33.15,
+     "shots": 48,
+     "ga": 5,
+     "saves": 43
+    },
+    {
+     "teamId": "9587122",
+     "playerId": "79057782",
+     "name": "Trenton Westman",
+     "number": "31",
+     "min": 45,
+     "shots": 12,
+     "ga": 0,
+     "saves": 12
+    }
+   ]
+  },
+  {
+   "id": "45800516",
+   "date": "2026-10-31",
+   "venue": "The River's Edge",
+   "status": "Final",
+   "away": {
+    "id": "9587111",
+    "abbr": "AMESJV",
+    "name": "Ames JV",
+    "score": 4
+   },
+   "home": {
+    "id": "9587123",
+    "abbr": "QCJV",
+    "name": "Quad City JV",
+    "score": 3
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      1,
+      2
+     ],
+     "home": [
+      0,
+      3,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      13,
+      14,
+      13,
+      40
+     ],
+     "home": [
+      5,
+      5,
+      6,
+      16
+     ]
+    },
+    "pp": {
+     "away": [
+      2,
+      3
+     ],
+     "home": [
+      0,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      4,
+      2
+     ],
+     "home": [
+      6,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587111",
+     "playerId": "79496244",
+     "name": "Lucien Gagne",
+     "number": "37",
+     "min": 45,
+     "shots": 16,
+     "ga": 3,
+     "saves": 13
+    },
+    {
+     "teamId": "9587123",
+     "playerId": "79539454",
+     "name": "Joel Osmun",
+     "number": "32",
+     "min": 45,
+     "shots": 40,
+     "ga": 4,
+     "saves": 36
+    }
+   ]
+  },
+  {
+   "id": "45800340",
+   "date": "2026-11-01",
+   "venue": "Lakes Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587118",
+    "abbr": "FREJV",
+    "name": "Fremont JV",
+    "score": 7
+   },
+   "home": {
+    "id": "9587112",
+    "abbr": "BOJIJV",
+    "name": "Boji JV",
+    "score": 1
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      3,
+      4
+     ],
+     "home": [
+      0,
+      0,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      7,
+      14,
+      20,
+      41
+     ],
+     "home": [
+      4,
+      1,
+      4,
+      9
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      1
+     ],
+     "home": [
+      0,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      4,
+      2
+     ],
+     "home": [
+      4,
+      2
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587118",
+     "playerId": "79535702",
+     "name": "Ryker Cruickshank",
+     "number": "1",
+     "min": 45,
+     "shots": 9,
+     "ga": 1,
+     "saves": 8
+    },
+    {
+     "teamId": "9587112",
+     "playerId": "79057918",
+     "name": "Kaleb Bradham",
+     "number": "9",
+     "min": 45,
+     "shots": 41,
+     "ga": 7,
+     "saves": 34
+    }
+   ]
+  },
+  {
+   "id": "45800451",
+   "date": "2026-11-01",
+   "venue": "Kansas City Ice Center and Pavilion",
+   "status": "Final",
+   "away": {
+    "id": "9587116",
+    "abbr": "OAKJV",
+    "name": "DM Oak Leafs JV",
+    "score": 5
+   },
+   "home": {
+    "id": "9587119",
+    "abbr": "KCJV",
+    "name": "Kansas City JV",
+    "score": 4
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3",
+    "SO"
+   ],
+   "ot": true,
+   "so": true,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3",
+     "SO"
+    ],
+    "goals": {
+     "away": [
+      1,
+      0,
+      3,
+      1
+     ],
+     "home": [
+      0,
+      2,
+      2,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      14,
+      9,
+      9,
+      32
+     ],
+     "home": [
+      8,
+      10,
+      8,
+      26
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      3
+     ],
+     "home": [
+      2,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      6,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587116",
+     "playerId": "79057825",
+     "name": "Ryan Jobgen",
+     "number": "1",
+     "min": 45,
+     "shots": 26,
+     "ga": 4,
+     "saves": 22
+    },
+    {
+     "teamId": "9587119",
+     "playerId": "79537623",
+     "name": "Mack Pinney",
+     "number": "33",
+     "min": 44.266666666666666,
+     "shots": 32,
+     "ga": 4,
+     "saves": 28
+    }
+   ]
+  },
+  {
+   "id": "45800467",
+   "date": "2026-11-01",
+   "venue": "Ice Box",
+   "status": "Final",
+   "away": {
+    "id": "9587113",
+    "abbr": "CRJV",
+    "name": "Cedar Rapids JV",
+    "score": 3
+   },
+   "home": {
+    "id": "9587120",
+    "abbr": "LINJV",
+    "name": "Lincoln JV",
+    "score": 4
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      1,
+      1
+     ],
+     "home": [
+      2,
+      2,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      5,
+      8,
+      4,
+      17
+     ],
+     "home": [
+      11,
+      9,
+      16,
+      36
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      1
+     ],
+     "home": [
+      2,
+      7
+     ]
+    },
+    "pim": {
+     "away": [
+      22,
+      7
+     ],
+     "home": [
+      2,
+      1
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587113",
+     "playerId": "79535544",
+     "name": "Brayden Wahl",
+     "number": "1",
+     "min": 45,
+     "shots": 36,
+     "ga": 4,
+     "saves": 32
+    },
+    {
+     "teamId": "9587120",
+     "playerId": "79057964",
+     "name": "August Howard",
+     "number": "35",
+     "min": 45,
+     "shots": 17,
+     "ga": 3,
+     "saves": 14
+    }
+   ]
+  },
+  {
+   "id": "45800517",
+   "date": "2026-11-01",
+   "venue": "The River's Edge",
+   "status": "Final",
+   "away": {
+    "id": "9587111",
+    "abbr": "AMESJV",
+    "name": "Ames JV",
+    "score": 6
+   },
+   "home": {
+    "id": "9587123",
+    "abbr": "QCJV",
+    "name": "Quad City JV",
+    "score": 1
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      2,
+      1,
+      3
+     ],
+     "home": [
+      0,
+      1,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      9,
+      9,
+      9,
+      27
+     ],
+     "home": [
+      5,
+      3,
+      6,
+      14
+     ]
+    },
+    "pp": {
+     "away": [
+      2,
+      5
+     ],
+     "home": [
+      1,
+      4
+     ]
+    },
+    "pim": {
+     "away": [
+      16,
+      4
+     ],
+     "home": [
+      18,
+      5
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587111",
+     "playerId": "79496263",
+     "name": "Leander Merical-Castro",
+     "number": "1",
+     "min": 45,
+     "shots": 14,
+     "ga": 1,
+     "saves": 13
+    },
+    {
+     "teamId": "9587123",
+     "playerId": "79539454",
+     "name": "Joel Osmun",
+     "number": "32",
+     "min": 45,
+     "shots": 27,
+     "ga": 6,
+     "saves": 21
+    }
+   ]
+  },
+  {
+   "id": "45800401",
+   "date": "2026-11-05",
+   "venue": "Dubuque Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587125",
+    "abbr": "WATJV",
+    "name": "Waterloo JV",
+    "score": 1
+   },
+   "home": {
+    "id": "9587117",
+    "abbr": "DBQJV",
+    "name": "Dubuque JV",
+    "score": 4
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      1,
+      0
+     ],
+     "home": [
+      1,
+      3,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      2,
+      3,
+      5,
+      10
+     ],
+     "home": [
+      13,
+      16,
+      8,
+      37
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      5
+     ],
+     "home": [
+      0,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      8,
+      4
+     ],
+     "home": [
+      12,
+      6
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587125",
+     "playerId": "79539628",
+     "name": "Karver Riley",
+     "number": "32",
+     "min": 45,
+     "shots": 37,
+     "ga": 4,
+     "saves": 33
+    },
+    {
+     "teamId": "9587117",
+     "playerId": "79057844",
+     "name": "Brant Freihoefer",
+     "number": "33",
+     "min": 45,
+     "shots": 10,
+     "ga": 1,
+     "saves": 9
+    }
+   ]
+  },
+  {
+   "id": "45800385",
+   "date": "2026-11-06",
+   "venue": "RecPlex (Rink 1)",
+   "status": "Final",
+   "away": {
+    "id": "9587111",
+    "abbr": "AMESJV",
+    "name": "Ames JV",
+    "score": 3
+   },
+   "home": {
+    "id": "9587116",
+    "abbr": "OAKJV",
+    "name": "DM Oak Leafs JV",
+    "score": 4
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3",
+    "SO"
+   ],
+   "ot": true,
+   "so": true,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3",
+     "SO"
+    ],
+    "goals": {
+     "away": [
+      1,
+      2,
+      0,
+      0
+     ],
+     "home": [
+      1,
+      0,
+      2,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      4,
+      7,
+      7,
+      18
+     ],
+     "home": [
+      11,
+      6,
+      9,
+      26
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      3
+     ],
+     "home": [
+      1,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      4,
+      2
+     ],
+     "home": [
+      6,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587111",
+     "playerId": "79496263",
+     "name": "Leander Merical-Castro",
+     "number": "1",
+     "min": 45,
+     "shots": 26,
+     "ga": 3,
+     "saves": 23
+    },
+    {
+     "teamId": "9587116",
+     "playerId": "79058068",
+     "name": "Dom Strauss",
+     "number": "31",
+     "min": 45,
+     "shots": 18,
+     "ga": 3,
+     "saves": 15
+    }
+   ]
+  },
+  {
+   "id": "45800468",
+   "date": "2026-11-06",
+   "venue": "Ice Box",
+   "status": "Final",
+   "away": {
+    "id": "9587112",
+    "abbr": "BOJIJV",
+    "name": "Boji JV",
+    "score": 3
+   },
+   "home": {
+    "id": "9587120",
+    "abbr": "LINJV",
+    "name": "Lincoln JV",
+    "score": 2
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3",
+    "SO"
+   ],
+   "ot": true,
+   "so": true,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3",
+     "SO"
+    ],
+    "goals": {
+     "away": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "home": [
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      4,
+      5,
+      2,
+      11
+     ],
+     "home": [
+      9,
+      8,
+      15,
+      32
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      1
+     ],
+     "home": [
+      0,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      8,
+      4
+     ],
+     "home": [
+      6,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587112",
+     "playerId": "79057918",
+     "name": "Kaleb Bradham",
+     "number": "9",
+     "min": 35,
+     "shots": 32,
+     "ga": 2,
+     "saves": 30
+    },
+    {
+     "teamId": "9587120",
+     "playerId": "79057964",
+     "name": "August Howard",
+     "number": "35",
+     "min": 35,
+     "shots": 11,
+     "ga": 2,
+     "saves": 9
+    }
+   ]
+  },
+  {
+   "id": "45800370",
+   "date": "2026-11-07",
+   "venue": "RecPlex (Rink 2)",
+   "status": "Final",
+   "away": {
+    "id": "9587113",
+    "abbr": "CRJV",
+    "name": "Cedar Rapids JV",
+    "score": 0
+   },
+   "home": {
+    "id": "9587114",
+    "abbr": "CAPJV",
+    "name": "DM Caps JV",
+    "score": 6
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      3,
+      2,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      1,
+      6,
+      1,
+      8
+     ],
+     "home": [
+      14,
+      9,
+      13,
+      36
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      3
+     ],
+     "home": [
+      1,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      4,
+      2
+     ],
+     "home": [
+      6,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587113",
+     "playerId": "79535544",
+     "name": "Brayden Wahl",
+     "number": "1",
+     "min": 45,
+     "shots": 36,
+     "ga": 6,
+     "saves": 30
+    },
+    {
+     "teamId": "9587114",
+     "playerId": "79496475",
+     "name": "Burke Smith",
+     "number": "1",
+     "min": 45,
+     "shots": 8,
+     "ga": 0,
+     "saves": 8
+    }
+   ]
+  },
+  {
+   "id": "45800386",
+   "date": "2026-11-07",
+   "venue": "RecPlex (Rink 1)",
+   "status": "Final",
+   "away": {
+    "id": "9587159",
+    "abbr": "ICJV",
+    "name": "Iowa City JV",
+    "score": 1
+   },
+   "home": {
+    "id": "9587116",
+    "abbr": "OAKJV",
+    "name": "DM Oak Leafs JV",
+    "score": 9
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      0,
+      0
+     ],
+     "home": [
+      4,
+      2,
+      3
+     ]
+    },
+    "shots": {
+     "away": [
+      7,
+      4,
+      2,
+      13
+     ],
+     "home": [
+      12,
+      6,
+      8,
+      26
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      3
+     ],
+     "home": [
+      0,
+      0
+     ]
+    },
+    "pim": {
+     "away": [
+      0,
+      0
+     ],
+     "home": [
+      6,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587159",
+     "playerId": "79535782",
+     "name": "Corbin Sartori",
+     "number": "39",
+     "min": 45,
+     "shots": 26,
+     "ga": 9,
+     "saves": 17
+    },
+    {
+     "teamId": "9587116",
+     "playerId": "79058068",
+     "name": "Dom Strauss",
+     "number": "31",
+     "min": 45,
+     "shots": 13,
+     "ga": 1,
+     "saves": 12
+    }
+   ]
+  },
+  {
+   "id": "45800469",
+   "date": "2026-11-07",
+   "venue": "Breslow Ice Center",
+   "status": "Final",
+   "away": {
+    "id": "9587112",
+    "abbr": "BOJIJV",
+    "name": "Boji JV",
+    "score": 0
+   },
+   "home": {
+    "id": "9587120",
+    "abbr": "LINJV",
+    "name": "Lincoln JV",
+    "score": 1
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      0,
+      1,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      3,
+      10,
+      3,
+      16
+     ],
+     "home": [
+      7,
+      16,
+      13,
+      36
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      3
+     ],
+     "home": [
+      0,
+      5
+     ]
+    },
+    "pim": {
+     "away": [
+      10,
+      5
+     ],
+     "home": [
+      6,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587112",
+     "playerId": "79057918",
+     "name": "Kaleb Bradham",
+     "number": "9",
+     "min": 45,
+     "shots": 36,
+     "ga": 1,
+     "saves": 35
+    },
+    {
+     "teamId": "9587120",
+     "playerId": "79057964",
+     "name": "August Howard",
+     "number": "35",
+     "min": 45,
+     "shots": 16,
+     "ga": 0,
+     "saves": 16
+    }
+   ]
+  },
+  {
+   "id": "45800483",
+   "date": "2026-11-07",
+   "venue": "Mason City Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587119",
+    "abbr": "KCJV",
+    "name": "Kansas City JV",
+    "score": 8
+   },
+   "home": {
+    "id": "9587121",
+    "abbr": "MCJV",
+    "name": "Mason City JV",
+    "score": 0
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      5,
+      1,
+      2
+     ],
+     "home": [
+      0,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      18,
+      12,
+      16,
+      46
+     ],
+     "home": [
+      1,
+      4,
+      2,
+      7
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      4
+     ],
+     "home": [
+      0,
+      4
+     ]
+    },
+    "pim": {
+     "away": [
+      10,
+      5
+     ],
+     "home": [
+      16,
+      4
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587119",
+     "playerId": "79537628",
+     "name": "Calyton Wankum",
+     "number": "49",
+     "min": 45,
+     "shots": 7,
+     "ga": 0,
+     "saves": 7
+    },
+    {
+     "teamId": "9587121",
+     "playerId": "79057929",
+     "name": "Garret Willemsen",
+     "number": "72",
+     "min": 45,
+     "shots": 46,
+     "ga": 8,
+     "saves": 38
+    }
+   ]
+  },
+  {
+   "id": "45800371",
+   "date": "2026-11-08",
+   "venue": "RecPlex (Rink 2)",
+   "status": "Final",
+   "away": {
+    "id": "9587113",
+    "abbr": "CRJV",
+    "name": "Cedar Rapids JV",
+    "score": 1
+   },
+   "home": {
+    "id": "9587114",
+    "abbr": "CAPJV",
+    "name": "DM Caps JV",
+    "score": 4
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      1
+     ],
+     "home": [
+      1,
+      1,
+      2
+     ]
+    },
+    "shots": {
+     "away": [
+      3,
+      3,
+      2,
+      8
+     ],
+     "home": [
+      13,
+      5,
+      15,
+      33
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      2
+     ],
+     "home": [
+      0,
+      0
+     ]
+    },
+    "pim": {
+     "away": [
+      2,
+      1
+     ],
+     "home": [
+      16,
+      4
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587113",
+     "playerId": "79057955",
+     "name": "Maximo Montenguise",
+     "number": "32",
+     "min": 45,
+     "shots": 33,
+     "ga": 4,
+     "saves": 29
+    },
+    {
+     "teamId": "9587114",
+     "playerId": "79496471",
+     "name": "Dominic Papian",
+     "number": "39",
+     "min": 45,
+     "shots": 8,
+     "ga": 1,
+     "saves": 7
+    }
+   ]
+  },
+  {
+   "id": "45800387",
+   "date": "2026-11-08",
+   "venue": "RecPlex (Rink 1)",
+   "status": "Final",
+   "away": {
+    "id": "9587159",
+    "abbr": "ICJV",
+    "name": "Iowa City JV",
+    "score": 0
+   },
+   "home": {
+    "id": "9587116",
+    "abbr": "OAKJV",
+    "name": "DM Oak Leafs JV",
+    "score": 8
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      4,
+      3,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      3,
+      0,
+      5,
+      8
+     ],
+     "home": [
+      19,
+      16,
+      16,
+      51
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      3
+     ],
+     "home": [
+      0,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      2,
+      1
+     ],
+     "home": [
+      14,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587159",
+     "playerId": "79535784",
+     "name": "Christopher Surine",
+     "number": "30",
+     "min": 45,
+     "shots": 51,
+     "ga": 8,
+     "saves": 43
+    },
+    {
+     "teamId": "9587116",
+     "playerId": "79057825",
+     "name": "Ryan Jobgen",
+     "number": "1",
+     "min": 45,
+     "shots": 8,
+     "ga": 0,
+     "saves": 8
+    }
+   ]
+  },
+  {
+   "id": "45800484",
+   "date": "2026-11-08",
+   "venue": "Mason City Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587119",
+    "abbr": "KCJV",
+    "name": "Kansas City JV",
+    "score": 9
+   },
+   "home": {
+    "id": "9587121",
+    "abbr": "MCJV",
+    "name": "Mason City JV",
+    "score": 3
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      4,
+      5,
+      0
+     ],
+     "home": [
+      2,
+      1,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      13,
+      16,
+      15,
+      44
+     ],
+     "home": [
+      9,
+      3,
+      2,
+      14
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      2
+     ],
+     "home": [
+      2,
+      4
+     ]
+    },
+    "pim": {
+     "away": [
+      18,
+      5
+     ],
+     "home": [
+      4,
+      2
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587119",
+     "playerId": "79057886",
+     "name": "Caleb Grover",
+     "number": "1",
+     "min": 45,
+     "shots": 14,
+     "ga": 3,
+     "saves": 11
+    },
+    {
+     "teamId": "9587121",
+     "playerId": "79057929",
+     "name": "Garret Willemsen",
+     "number": "72",
+     "min": 45,
+     "shots": 44,
+     "ga": 9,
+     "saves": 35
+    }
+   ]
+  },
+  {
+   "id": "45800434",
+   "date": "2026-11-13",
+   "venue": "Coral Ridge Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587117",
+    "abbr": "DBQJV",
+    "name": "Dubuque JV",
+    "score": 3
+   },
+   "home": {
+    "id": "9587159",
+    "abbr": "ICJV",
+    "name": "Iowa City JV",
+    "score": 0
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      0,
+      2
+     ],
+     "home": [
+      0,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      10,
+      14,
+      17,
+      41
+     ],
+     "home": [
+      3,
+      5,
+      5,
+      13
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      0
+     ],
+     "home": [
+      0,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      2,
+      1
+     ],
+     "home": [
+      0,
+      0
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587117",
+     "playerId": "79057844",
+     "name": "Brant Freihoefer",
+     "number": "33",
+     "min": 45,
+     "shots": 13,
+     "ga": 0,
+     "saves": 13
+    },
+    {
+     "teamId": "9587159",
+     "playerId": "79535784",
+     "name": "Christopher Surine",
+     "number": "30",
+     "min": 43.5,
+     "shots": 39,
+     "ga": 1,
+     "saves": 38
+    }
+   ]
+  },
+  {
+   "id": "45800564",
+   "date": "2026-11-13",
+   "venue": "Imon Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587123",
+    "abbr": "QCJV",
+    "name": "Quad City JV",
+    "score": 1
+   },
+   "home": {
+    "id": "9587113",
+    "abbr": "CRJV",
+    "name": "Cedar Rapids JV",
+    "score": 7
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      1
+     ],
+     "home": [
+      4,
+      3,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      7,
+      7,
+      6,
+      20
+     ],
+     "home": [
+      10,
+      7,
+      5,
+      22
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      3
+     ],
+     "home": [
+      0,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      2,
+      1
+     ],
+     "home": [
+      18,
+      5
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587123",
+     "playerId": "79539454",
+     "name": "Joel Osmun",
+     "number": "32",
+     "min": 45,
+     "shots": 22,
+     "ga": 7,
+     "saves": 15
+    },
+    {
+     "teamId": "9587113",
+     "playerId": "79057955",
+     "name": "Maximo Montenguise",
+     "number": "32",
+     "min": 45,
+     "shots": 20,
+     "ga": 1,
+     "saves": 19
+    }
+   ]
+  },
+  {
+   "id": "45800341",
+   "date": "2026-11-14",
+   "venue": "Lakes Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587123",
+    "abbr": "QCJV",
+    "name": "Quad City JV",
+    "score": 4
+   },
+   "home": {
+    "id": "9587112",
+    "abbr": "BOJIJV",
+    "name": "Boji JV",
+    "score": 1
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      1,
+      2
+     ],
+     "home": [
+      1,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      10,
+      8,
+      11,
+      29
+     ],
+     "home": [
+      11,
+      8,
+      13,
+      32
+     ]
+    },
+    "pp": {
+     "away": [
+      2,
+      3
+     ],
+     "home": [
+      1,
+      6
+     ]
+    },
+    "pim": {
+     "away": [
+      16,
+      8
+     ],
+     "home": [
+      20,
+      6
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587123",
+     "playerId": "79539454",
+     "name": "Joel Osmun",
+     "number": "32",
+     "min": 45,
+     "shots": 32,
+     "ga": 1,
+     "saves": 31
+    },
+    {
+     "teamId": "9587112",
+     "playerId": "79057918",
+     "name": "Kaleb Bradham",
+     "number": "9",
+     "min": 45,
+     "shots": 29,
+     "ga": 4,
+     "saves": 25
+    }
+   ]
+  },
+  {
+   "id": "45800355",
+   "date": "2026-11-14",
+   "venue": "ImOn Ice",
+   "status": "Final",
+   "away": {
+    "id": "9587117",
+    "abbr": "DBQJV",
+    "name": "Dubuque JV",
+    "score": 4
+   },
+   "home": {
+    "id": "9587113",
+    "abbr": "CRJV",
+    "name": "Cedar Rapids JV",
+    "score": 0
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      3,
+      0,
+      1
+     ],
+     "home": [
+      0,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      9,
+      6,
+      8,
+      23
+     ],
+     "home": [
+      6,
+      2,
+      6,
+      14
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      4
+     ],
+     "home": [
+      0,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      10,
+      5
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587117",
+     "playerId": "79057844",
+     "name": "Brant Freihoefer",
+     "number": "33",
+     "min": 45,
+     "shots": 14,
+     "ga": 0,
+     "saves": 14
+    },
+    {
+     "teamId": "9587113",
+     "playerId": "79535544",
+     "name": "Brayden Wahl",
+     "number": "1",
+     "min": 45,
+     "shots": 23,
+     "ga": 4,
+     "saves": 19
+    }
+   ]
+  },
+  {
+   "id": "45800388",
+   "date": "2026-11-14",
+   "venue": "RecPlex (Rink 1)",
+   "status": "Final",
+   "away": {
+    "id": "9587122",
+    "abbr": "OJLJV",
+    "name": "Omaha JV",
+    "score": 2
+   },
+   "home": {
+    "id": "9587116",
+    "abbr": "OAKJV",
+    "name": "DM Oak Leafs JV",
+    "score": 0
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      2,
+      0,
+      0
+     ],
+     "home": [
+      0,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      19,
+      0,
+      27,
+      46
+     ],
+     "home": [
+      2,
+      0,
+      8,
+      10
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      4
+     ],
+     "home": [
+      0,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      10,
+      5
+     ],
+     "home": [
+      12,
+      6
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587122",
+     "playerId": "79057782",
+     "name": "Trenton Westman",
+     "number": "31",
+     "min": 45,
+     "shots": 10,
+     "ga": 0,
+     "saves": 10
+    },
+    {
+     "teamId": "9587116",
+     "playerId": "79057825",
+     "name": "Ryan Jobgen",
+     "number": "1",
+     "min": 45,
+     "shots": 46,
+     "ga": 2,
+     "saves": 44
+    }
+   ]
+  },
+  {
+   "id": "45800417",
+   "date": "2026-11-14",
+   "venue": "Sidner Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587124",
+    "abbr": "SCJV",
+    "name": "Sioux City JV",
+    "score": 0
+   },
+   "home": {
+    "id": "9587118",
+    "abbr": "FREJV",
+    "name": "Fremont JV",
+    "score": 2
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      0,
+      0,
+      2
+     ]
+    },
+    "shots": {
+     "away": [
+      3,
+      4,
+      4,
+      11
+     ],
+     "home": [
+      8,
+      8,
+      18,
+      34
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      5
+     ],
+     "home": [
+      1,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      21,
+      5
+     ],
+     "home": [
+      22,
+      7
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587124",
+     "playerId": "79539678",
+     "name": "Isaac Beller",
+     "number": "77",
+     "min": 45,
+     "shots": 34,
+     "ga": 2,
+     "saves": 32
+    },
+    {
+     "teamId": "9587118",
+     "playerId": "79535702",
+     "name": "Ryker Cruickshank",
+     "number": "1",
+     "min": 45,
+     "shots": 11,
+     "ga": 0,
+     "saves": 11
+    }
+   ]
+  },
+  {
+   "id": "45800452",
+   "date": "2026-11-14",
+   "venue": "Kansas City Ice Center and Pavilion",
+   "status": "Final",
+   "away": {
+    "id": "9587114",
+    "abbr": "CAPJV",
+    "name": "DM Caps JV",
+    "score": 1
+   },
+   "home": {
+    "id": "9587119",
+    "abbr": "KCJV",
+    "name": "Kansas City JV",
+    "score": 0
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3",
+    "SO"
+   ],
+   "ot": true,
+   "so": true,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3",
+     "SO"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "home": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      4,
+      6,
+      6,
+      16
+     ],
+     "home": [
+      4,
+      5,
+      5,
+      14
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      2
+     ],
+     "home": [
+      0,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      2,
+      1
+     ],
+     "home": [
+      4,
+      2
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587114",
+     "playerId": "79496475",
+     "name": "Burke Smith",
+     "number": "1",
+     "min": 45,
+     "shots": 14,
+     "ga": 0,
+     "saves": 14
+    },
+    {
+     "teamId": "9587119",
+     "playerId": "79537628",
+     "name": "Calyton Wankum",
+     "number": "49",
+     "min": 45,
+     "shots": 16,
+     "ga": 0,
+     "saves": 16
+    }
+   ]
+  },
+  {
+   "id": "45800485",
+   "date": "2026-11-14",
+   "venue": "Mason City Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587120",
+    "abbr": "LINJV",
+    "name": "Lincoln JV",
+    "score": 3
+   },
+   "home": {
+    "id": "9587121",
+    "abbr": "MCJV",
+    "name": "Mason City JV",
+    "score": 2
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      1,
+      1
+     ],
+     "home": [
+      1,
+      0,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      11,
+      9,
+      6,
+      26
+     ],
+     "home": [
+      5,
+      10,
+      7,
+      22
+     ]
+    },
+    "pp": {
+     "away": [
+      2,
+      6
+     ],
+     "home": [
+      0,
+      0
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      16,
+      8
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587120",
+     "playerId": "79057964",
+     "name": "August Howard",
+     "number": "35",
+     "min": 45,
+     "shots": 22,
+     "ga": 2,
+     "saves": 20
+    },
+    {
+     "teamId": "9587121",
+     "playerId": "79058038",
+     "name": "Alex Mckibben",
+     "number": "1",
+     "min": 45,
+     "shots": 26,
+     "ga": 3,
+     "saves": 23
+    }
+   ]
+  },
+  {
+   "id": "45800549",
+   "date": "2026-11-14",
+   "venue": "Young Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587159",
+    "abbr": "ICJV",
+    "name": "Iowa City JV",
+    "score": 3
+   },
+   "home": {
+    "id": "9587125",
+    "abbr": "WATJV",
+    "name": "Waterloo JV",
+    "score": 4
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      1,
+      2
+     ],
+     "home": [
+      0,
+      2,
+      2
+     ]
+    },
+    "shots": {
+     "away": [
+      8,
+      14,
+      8,
+      30
+     ],
+     "home": [
+      15,
+      8,
+      10,
+      33
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      6
+     ],
+     "home": [
+      1,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      12,
+      6
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587159",
+     "playerId": "79535782",
+     "name": "Corbin Sartori",
+     "number": "39",
+     "min": 44,
+     "shots": 33,
+     "ga": 4,
+     "saves": 29
+    },
+    {
+     "teamId": "9587125",
+     "playerId": "79539628",
+     "name": "Karver Riley",
+     "number": "32",
+     "min": 45,
+     "shots": 30,
+     "ga": 3,
+     "saves": 27
+    }
+   ]
+  },
+  {
+   "id": "45800342",
+   "date": "2026-11-15",
+   "venue": "Lakes Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587123",
+    "abbr": "QCJV",
+    "name": "Quad City JV",
+    "score": 6
+   },
+   "home": {
+    "id": "9587112",
+    "abbr": "BOJIJV",
+    "name": "Boji JV",
+    "score": 3
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      2,
+      2,
+      2
+     ],
+     "home": [
+      3,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      13,
+      13,
+      17,
+      43
+     ],
+     "home": [
+      7,
+      9,
+      3,
+      19
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      4
+     ],
+     "home": [
+      0,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      2,
+      1
+     ],
+     "home": [
+      8,
+      4
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587123",
+     "playerId": "79539454",
+     "name": "Joel Osmun",
+     "number": "32",
+     "min": 45,
+     "shots": 19,
+     "ga": 3,
+     "saves": 16
+    },
+    {
+     "teamId": "9587112",
+     "playerId": "79057918",
+     "name": "Kaleb Bradham",
+     "number": "9",
+     "min": 45,
+     "shots": 43,
+     "ga": 6,
+     "saves": 37
+    }
+   ]
+  },
+  {
+   "id": "45800389",
+   "date": "2026-11-15",
+   "venue": "RecPlex (Rink 1)",
+   "status": "Final",
+   "away": {
+    "id": "9587122",
+    "abbr": "OJLJV",
+    "name": "Omaha JV",
+    "score": 2
+   },
+   "home": {
+    "id": "9587116",
+    "abbr": "OAKJV",
+    "name": "DM Oak Leafs JV",
+    "score": 0
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      0,
+      1
+     ],
+     "home": [
+      0,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      16,
+      5,
+      9,
+      30
+     ],
+     "home": [
+      4,
+      9,
+      3,
+      16
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      2
+     ],
+     "home": [
+      0,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      15,
+      2
+     ],
+     "home": [
+      4,
+      2
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587122",
+     "playerId": "79057782",
+     "name": "Trenton Westman",
+     "number": "31",
+     "min": 45,
+     "shots": 16,
+     "ga": 0,
+     "saves": 16
+    },
+    {
+     "teamId": "9587116",
+     "playerId": "79058068",
+     "name": "Dom Strauss",
+     "number": "31",
+     "min": 45,
+     "shots": 30,
+     "ga": 2,
+     "saves": 28
+    }
+   ]
+  },
+  {
+   "id": "45800418",
+   "date": "2026-11-15",
+   "venue": "Sidner Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587124",
+    "abbr": "SCJV",
+    "name": "Sioux City JV",
+    "score": 0
+   },
+   "home": {
+    "id": "9587118",
+    "abbr": "FREJV",
+    "name": "Fremont JV",
+    "score": 5
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      0,
+      4,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      2,
+      7,
+      6,
+      15
+     ],
+     "home": [
+      16,
+      19,
+      17,
+      52
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      3
+     ],
+     "home": [
+      1,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      2,
+      2
+     ],
+     "home": [
+      6,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587124",
+     "playerId": "79539704",
+     "name": "Nathan Sanders",
+     "number": "29",
+     "min": 45,
+     "shots": 52,
+     "ga": 5,
+     "saves": 47
+    },
+    {
+     "teamId": "9587118",
+     "playerId": "79535702",
+     "name": "Ryker Cruickshank",
+     "number": "1",
+     "min": 45,
+     "shots": 15,
+     "ga": 0,
+     "saves": 15
+    }
+   ]
+  },
+  {
+   "id": "45800486",
+   "date": "2026-11-15",
+   "venue": "Mason City Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587120",
+    "abbr": "LINJV",
+    "name": "Lincoln JV",
+    "score": 1
+   },
+   "home": {
+    "id": "9587121",
+    "abbr": "MCJV",
+    "name": "Mason City JV",
+    "score": 5
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      0,
+      0
+     ],
+     "home": [
+      2,
+      2,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      21,
+      9,
+      12,
+      42
+     ],
+     "home": [
+      10,
+      8,
+      7,
+      25
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      3
+     ],
+     "home": [
+      1,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      8,
+      4
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587120",
+     "playerId": "79057964",
+     "name": "August Howard",
+     "number": "35",
+     "min": 45,
+     "shots": 25,
+     "ga": 5,
+     "saves": 20
+    },
+    {
+     "teamId": "9587121",
+     "playerId": "79057698",
+     "name": "Jarrett Servantez",
+     "number": "35",
+     "min": 45,
+     "shots": 42,
+     "ga": 1,
+     "saves": 41
+    }
+   ]
+  },
+  {
+   "id": "45800550",
+   "date": "2026-11-19",
+   "venue": "Young Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587121",
+    "abbr": "MCJV",
+    "name": "Mason City JV",
+    "score": 2
+   },
+   "home": {
+    "id": "9587125",
+    "abbr": "WATJV",
+    "name": "Waterloo JV",
+    "score": 1
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      1,
+      1
+     ],
+     "home": [
+      0,
+      1,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      7,
+      12,
+      4,
+      23
+     ],
+     "home": [
+      8,
+      7,
+      8,
+      23
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      1
+     ],
+     "home": [
+      0,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      12,
+      2
+     ],
+     "home": [
+      4,
+      2
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587121",
+     "playerId": "79057698",
+     "name": "Jarrett Servantez",
+     "number": "35",
+     "min": 45,
+     "shots": 23,
+     "ga": 1,
+     "saves": 22
+    },
+    {
+     "teamId": "9587125",
+     "playerId": "79539628",
+     "name": "Karver Riley",
+     "number": "32",
+     "min": 42.833333333333336,
+     "shots": 23,
+     "ga": 2,
+     "saves": 21
+    }
+   ]
+  },
+  {
+   "id": "45800419",
+   "date": "2026-11-20",
+   "venue": "Sidner Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587112",
+    "abbr": "BOJIJV",
+    "name": "Boji JV",
+    "score": 1
+   },
+   "home": {
+    "id": "9587118",
+    "abbr": "FREJV",
+    "name": "Fremont JV",
+    "score": 5
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      1
+     ],
+     "home": [
+      3,
+      0,
+      2
+     ]
+    },
+    "shots": {
+     "away": [
+      5,
+      3,
+      11,
+      19
+     ],
+     "home": [
+      24,
+      8,
+      10,
+      42
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      1
+     ],
+     "home": [
+      0,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      14,
+      3
+     ],
+     "home": [
+      2,
+      1
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587112",
+     "playerId": "79057918",
+     "name": "Kaleb Bradham",
+     "number": "9",
+     "min": 45,
+     "shots": 41,
+     "ga": 4,
+     "saves": 37
+    },
+    {
+     "teamId": "9587118",
+     "playerId": "79535702",
+     "name": "Ryker Cruickshank",
+     "number": "1",
+     "min": 45,
+     "shots": 19,
+     "ga": 1,
+     "saves": 18
+    }
+   ]
+  },
+  {
+   "id": "45800435",
+   "date": "2026-11-20",
+   "venue": "Coralville",
+   "status": "Final",
+   "away": {
+    "id": "9587113",
+    "abbr": "CRJV",
+    "name": "Cedar Rapids JV",
+    "score": 6
+   },
+   "home": {
+    "id": "9587159",
+    "abbr": "ICJV",
+    "name": "Iowa City JV",
+    "score": 2
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      2,
+      3,
+      1
+     ],
+     "home": [
+      2,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      18,
+      13,
+      8,
+      39
+     ],
+     "home": [
+      10,
+      2,
+      11,
+      23
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      1
+     ],
+     "home": [
+      2,
+      5
+     ]
+    },
+    "pim": {
+     "away": [
+      34,
+      5
+     ],
+     "home": [
+      2,
+      1
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587113",
+     "playerId": "79057955",
+     "name": "Maximo Montenguise",
+     "number": "32",
+     "min": 45,
+     "shots": 23,
+     "ga": 2,
+     "saves": 21
+    },
+    {
+     "teamId": "9587159",
+     "playerId": "79737913",
+     "name": "AJ Havens",
+     "number": "35",
+     "min": 45,
+     "shots": 39,
+     "ga": 6,
+     "saves": 33
+    }
+   ]
+  },
+  {
+   "id": "45800518",
+   "date": "2026-11-20",
+   "venue": "The River's Edge",
+   "status": "Final",
+   "away": {
+    "id": "9587117",
+    "abbr": "DBQJV",
+    "name": "Dubuque JV",
+    "score": 6
+   },
+   "home": {
+    "id": "9587123",
+    "abbr": "QCJV",
+    "name": "Quad City JV",
+    "score": 1
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      2,
+      2,
+      2
+     ],
+     "home": [
+      1,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      25,
+      2,
+      9,
+      36
+     ],
+     "home": [
+      13,
+      0,
+      3,
+      16
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      2
+     ],
+     "home": [
+      0,
+      6
+     ]
+    },
+    "pim": {
+     "away": [
+      12,
+      6
+     ],
+     "home": [
+      4,
+      2
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587117",
+     "playerId": "79057844",
+     "name": "Brant Freihoefer",
+     "number": "33",
+     "min": 45,
+     "shots": 16,
+     "ga": 1,
+     "saves": 15
+    },
+    {
+     "teamId": "9587123",
+     "playerId": "79539454",
+     "name": "Joel Osmun",
+     "number": "32",
+     "min": 45,
+     "shots": 36,
+     "ga": 6,
+     "saves": 30
+    }
+   ]
+  },
+  {
+   "id": "45800420",
+   "date": "2026-11-21",
+   "venue": "Sidner Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587119",
+    "abbr": "KCJV",
+    "name": "Kansas City JV",
+    "score": 5
+   },
+   "home": {
+    "id": "9587118",
+    "abbr": "FREJV",
+    "name": "Fremont JV",
+    "score": 3
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      3,
+      1
+     ],
+     "home": [
+      0,
+      3,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      4,
+      13,
+      17,
+      34
+     ],
+     "home": [
+      14,
+      17,
+      3,
+      34
+     ]
+    },
+    "pp": {
+     "away": [
+      2,
+      5
+     ],
+     "home": [
+      1,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      18,
+      5
+     ],
+     "home": [
+      14,
+      7
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587119",
+     "playerId": "79537628",
+     "name": "Clayton Wankum",
+     "number": "49",
+     "min": 45,
+     "shots": 34,
+     "ga": 3,
+     "saves": 31
+    },
+    {
+     "teamId": "9587118",
+     "playerId": "79535702",
+     "name": "Ryker Cruickshank",
+     "number": "1",
+     "min": 45,
+     "shots": 34,
+     "ga": 5,
+     "saves": 29
+    }
+   ]
+  },
+  {
+   "id": "45800436",
+   "date": "2026-11-21",
+   "venue": "Coralville",
+   "status": "Final",
+   "away": {
+    "id": "9587111",
+    "abbr": "AMESJV",
+    "name": "Ames JV",
+    "score": 5
+   },
+   "home": {
+    "id": "9587159",
+    "abbr": "ICJV",
+    "name": "Iowa City JV",
+    "score": 4
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      2,
+      1,
+      2
+     ],
+     "home": [
+      1,
+      2,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      13,
+      9,
+      15,
+      37
+     ],
+     "home": [
+      2,
+      19,
+      3,
+      24
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      5
+     ],
+     "home": [
+      0,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      4,
+      2
+     ],
+     "home": [
+      18,
+      5
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587111",
+     "playerId": "79496244",
+     "name": "Lucien Gagne",
+     "number": "37",
+     "min": 45,
+     "shots": 24,
+     "ga": 4,
+     "saves": 20
+    },
+    {
+     "teamId": "9587159",
+     "playerId": "79737913",
+     "name": "AJ Havens",
+     "number": "35",
+     "min": 44.4,
+     "shots": 37,
+     "ga": 5,
+     "saves": 32
+    }
+   ]
+  },
+  {
+   "id": "45800500",
+   "date": "2026-11-21",
+   "venue": "Liberty First Credit Union Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587114",
+    "abbr": "CAPJV",
+    "name": "DM Caps JV",
+    "score": 6
+   },
+   "home": {
+    "id": "9587122",
+    "abbr": "OJLJV",
+    "name": "Omaha JV",
+    "score": 2
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      2,
+      4
+     ],
+     "home": [
+      0,
+      2,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      1,
+      14,
+      14,
+      29
+     ],
+     "home": [
+      14,
+      14,
+      6,
+      34
+     ]
+    },
+    "pp": {
+     "away": [
+      2,
+      3
+     ],
+     "home": [
+      0,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      6,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587114",
+     "playerId": "79496471",
+     "name": "Dominic Papian",
+     "number": "39",
+     "min": 45,
+     "shots": 34,
+     "ga": 2,
+     "saves": 32
+    },
+    {
+     "teamId": "9587122",
+     "playerId": "79539215",
+     "name": "Dario Marez",
+     "number": "68",
+     "min": 45,
+     "shots": 29,
+     "ga": 6,
+     "saves": 23
+    }
+   ]
+  },
+  {
+   "id": "45800519",
+   "date": "2026-11-21",
+   "venue": "The River's Edge",
+   "status": "Final",
+   "away": {
+    "id": "9587125",
+    "abbr": "WATJV",
+    "name": "Waterloo JV",
+    "score": 5
+   },
+   "home": {
+    "id": "9587123",
+    "abbr": "QCJV",
+    "name": "Quad City JV",
+    "score": 4
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      1,
+      3
+     ],
+     "home": [
+      2,
+      1,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      12,
+      6,
+      15,
+      33
+     ],
+     "home": [
+      10,
+      9,
+      6,
+      25
+     ]
+    },
+    "pp": {
+     "away": [
+      3,
+      7
+     ],
+     "home": [
+      0,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      24,
+      8
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587125",
+     "playerId": "79539628",
+     "name": "Karver Riley",
+     "number": "32",
+     "min": 45,
+     "shots": 25,
+     "ga": 4,
+     "saves": 21
+    },
+    {
+     "teamId": "9587123",
+     "playerId": "79539454",
+     "name": "Joel Osmun",
+     "number": "32",
+     "min": 45,
+     "shots": 33,
+     "ga": 4,
+     "saves": 29
+    }
+   ]
+  },
+  {
+   "id": "45800421",
+   "date": "2026-11-22",
+   "venue": "Sidner Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587119",
+    "abbr": "KCJV",
+    "name": "Kansas City JV",
+    "score": 2
+   },
+   "home": {
+    "id": "9587118",
+    "abbr": "FREJV",
+    "name": "Fremont JV",
+    "score": 1
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      2
+     ],
+     "home": [
+      0,
+      0,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      8,
+      13,
+      12,
+      33
+     ],
+     "home": [
+      9,
+      7,
+      7,
+      23
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      7
+     ],
+     "home": [
+      0,
+      6
+     ]
+    },
+    "pim": {
+     "away": [
+      22,
+      7
+     ],
+     "home": [
+      14,
+      7
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587119",
+     "playerId": "79057886",
+     "name": "Caleb Grover",
+     "number": "1",
+     "min": 45,
+     "shots": 23,
+     "ga": 1,
+     "saves": 22
+    },
+    {
+     "teamId": "9587118",
+     "playerId": "79535702",
+     "name": "Ryker Cruickshank",
+     "number": "1",
+     "min": 43.9,
+     "shots": 33,
+     "ga": 2,
+     "saves": 31
+    }
+   ]
+  },
+  {
+   "id": "45800437",
+   "date": "2026-11-22",
+   "venue": "Coral Ridge Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587111",
+    "abbr": "AMESJV",
+    "name": "Ames JV",
+    "score": 8
+   },
+   "home": {
+    "id": "9587159",
+    "abbr": "ICJV",
+    "name": "Iowa City JV",
+    "score": 1
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      4,
+      2,
+      2
+     ],
+     "home": [
+      0,
+      1,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      11,
+      20,
+      9,
+      40
+     ],
+     "home": [
+      3,
+      8,
+      4,
+      15
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      3
+     ],
+     "home": [
+      0,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      6,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587111",
+     "playerId": "79496244",
+     "name": "Lucien Gagne",
+     "number": "37",
+     "min": 45,
+     "shots": 15,
+     "ga": 1,
+     "saves": 14
+    },
+    {
+     "teamId": "9587159",
+     "playerId": "79535773",
+     "name": "Drew Leeman",
+     "number": "2",
+     "min": 45,
+     "shots": 40,
+     "ga": 8,
+     "saves": 32
+    }
+   ]
+  },
+  {
+   "id": "45800390",
+   "date": "2026-11-24",
+   "venue": "RecPlex (Rink 1)",
+   "status": "Final",
+   "away": {
+    "id": "9587114",
+    "abbr": "CAPJV",
+    "name": "DM Caps JV",
+    "score": 2
+   },
+   "home": {
+    "id": "9587116",
+    "abbr": "OAKJV",
+    "name": "DM Oak Leafs JV",
+    "score": 4
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      0,
+      1
+     ],
+     "home": [
+      0,
+      1,
+      3
+     ]
+    },
+    "shots": {
+     "away": [
+      5,
+      5,
+      11,
+      21
+     ],
+     "home": [
+      7,
+      6,
+      9,
+      22
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      0
+     ],
+     "home": [
+      0,
+      0
+     ]
+    },
+    "pim": {
+     "away": [
+      2,
+      1
+     ],
+     "home": [
+      2,
+      1
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587114",
+     "playerId": "79496475",
+     "name": "Burke Smith",
+     "number": "1",
+     "min": 43.5,
+     "shots": 21,
+     "ga": 3,
+     "saves": 18
+    },
+    {
+     "teamId": "9587116",
+     "playerId": "79057825",
+     "name": "Ryan Jobgen",
+     "number": "1",
+     "min": 45,
+     "shots": 21,
+     "ga": 2,
+     "saves": 19
+    }
+   ]
+  },
+  {
+   "id": "45800501",
+   "date": "2026-11-24",
+   "venue": "Liberty First Credit Union Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587120",
+    "abbr": "LINJV",
+    "name": "Lincoln JV",
+    "score": 0
+   },
+   "home": {
+    "id": "9587122",
+    "abbr": "OJLJV",
+    "name": "Omaha JV",
+    "score": 7
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      3,
+      3,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      2,
+      5,
+      4,
+      11
+     ],
+     "home": [
+      14,
+      8,
+      8,
+      30
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      1
+     ],
+     "home": [
+      0,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      4,
+      2
+     ],
+     "home": [
+      2,
+      1
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587120",
+     "playerId": "79057964",
+     "name": "August Howard",
+     "number": "35",
+     "min": 45,
+     "shots": 30,
+     "ga": 7,
+     "saves": 23
+    },
+    {
+     "teamId": "9587122",
+     "playerId": "79057782",
+     "name": "Trenton Westman",
+     "number": "31",
+     "min": 45,
+     "shots": 11,
+     "ga": 0,
+     "saves": 11
+    }
+   ]
+  },
+  {
+   "id": "45800487",
+   "date": "2026-11-25",
+   "venue": "Mason City Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587111",
+    "abbr": "AMESJV",
+    "name": "Ames JV",
+    "score": 7
+   },
+   "home": {
+    "id": "9587121",
+    "abbr": "MCJV",
+    "name": "Mason City JV",
+    "score": 1
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      2,
+      3,
+      2
+     ],
+     "home": [
+      0,
+      1,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      9,
+      12,
+      9,
+      30
+     ],
+     "home": [
+      8,
+      6,
+      1,
+      15
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      1
+     ],
+     "home": [
+      0,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      12,
+      2
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587111",
+     "playerId": "79496244",
+     "name": "Lucien Gagne",
+     "number": "37",
+     "min": 45,
+     "shots": 15,
+     "ga": 1,
+     "saves": 14
+    },
+    {
+     "teamId": "9587121",
+     "playerId": "79057698",
+     "name": "Jarrett Servantez",
+     "number": "35",
+     "min": 45,
+     "shots": 30,
+     "ga": 7,
+     "saves": 23
+    }
+   ]
+  },
+  {
+   "id": "45800321",
+   "date": "2026-11-27",
+   "venue": "Ames",
+   "status": "Final",
+   "away": {
+    "id": "9587116",
+    "abbr": "OAKJV",
+    "name": "DM Oak Leafs JV",
+    "score": 7
+   },
+   "home": {
+    "id": "9587111",
+    "abbr": "AMESJV",
+    "name": "Ames JV",
+    "score": 4
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      2,
+      2,
+      3
+     ],
+     "home": [
+      1,
+      2,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      12,
+      15,
+      11,
+      38
+     ],
+     "home": [
+      8,
+      11,
+      7,
+      26
+     ]
+    },
+    "pp": {
+     "away": [
+      2,
+      2
+     ],
+     "home": [
+      2,
+      4
+     ]
+    },
+    "pim": {
+     "away": [
+      42,
+      9
+     ],
+     "home": [
+      10,
+      5
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587116",
+     "playerId": "79058068",
+     "name": "Dom Strauss",
+     "number": "31",
+     "min": 45,
+     "shots": 26,
+     "ga": 4,
+     "saves": 22
+    },
+    {
+     "teamId": "9587111",
+     "playerId": "79496244",
+     "name": "Lucien Gagne",
+     "number": "37",
+     "min": 45,
+     "shots": 38,
+     "ga": 7,
+     "saves": 31
+    }
+   ]
+  },
+  {
+   "id": "45800372",
+   "date": "2026-11-27",
+   "venue": "MidAmerican Energy Rec Plex",
+   "status": "Final",
+   "away": {
+    "id": "9587124",
+    "abbr": "SCJV",
+    "name": "Sioux City JV",
+    "score": 0
+   },
+   "home": {
+    "id": "9587114",
+    "abbr": "CAPJV",
+    "name": "DM Caps JV",
+    "score": 14
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      4,
+      4,
+      6
+     ]
+    },
+    "shots": {
+     "away": [
+      4,
+      3,
+      0,
+      7
+     ],
+     "home": [
+      12,
+      11,
+      15,
+      38
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      0
+     ],
+     "home": [
+      1,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      2,
+      1
+     ],
+     "home": [
+      0,
+      0
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587124",
+     "playerId": "79539704",
+     "name": "Nathan Sanders",
+     "number": "29",
+     "min": 30,
+     "shots": 23,
+     "ga": 8,
+     "saves": 15
+    },
+    {
+     "teamId": "9587124",
+     "playerId": "79539678",
+     "name": "Isaac Beller",
+     "number": "77",
+     "min": 15,
+     "shots": 15,
+     "ga": 6,
+     "saves": 9
+    },
+    {
+     "teamId": "9587114",
+     "playerId": "79496471",
+     "name": "Dominic Papian",
+     "number": "39",
+     "min": 45,
+     "shots": 7,
+     "ga": 0,
+     "saves": 7
+    }
+   ]
+  },
+  {
+   "id": "45800551",
+   "date": "2026-11-27",
+   "venue": "Young Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587112",
+    "abbr": "BOJIJV",
+    "name": "Boji JV",
+    "score": 1
+   },
+   "home": {
+    "id": "9587125",
+    "abbr": "WATJV",
+    "name": "Waterloo JV",
+    "score": 5
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      0,
+      0
+     ],
+     "home": [
+      2,
+      1,
+      2
+     ]
+    },
+    "shots": {
+     "away": [
+      4,
+      7,
+      6,
+      17
+     ],
+     "home": [
+      11,
+      11,
+      14,
+      36
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      4
+     ],
+     "home": [
+      0,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      8,
+      4
+     ],
+     "home": [
+      10,
+      5
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587112",
+     "playerId": "79057918",
+     "name": "Kaleb Bradham",
+     "number": "9",
+     "min": 45,
+     "shots": 36,
+     "ga": 5,
+     "saves": 31
+    },
+    {
+     "teamId": "9587125",
+     "playerId": "79539628",
+     "name": "Karver Riley",
+     "number": "32",
+     "min": 45,
+     "shots": 17,
+     "ga": 1,
+     "saves": 16
+    }
+   ]
+  },
+  {
+   "id": "45800322",
+   "date": "2026-11-28",
+   "venue": "Ames Ice Rink",
+   "status": "Final",
+   "away": {
+    "id": "9587121",
+    "abbr": "MCJV",
+    "name": "Mason City JV",
+    "score": 4
+   },
+   "home": {
+    "id": "9587111",
+    "abbr": "AMESJV",
+    "name": "Ames JV",
+    "score": 3
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3",
+    "SO"
+   ],
+   "ot": true,
+   "so": true,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3",
+     "SO"
+    ],
+    "goals": {
+     "away": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "home": [
+      1,
+      1,
+      1,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      10,
+      13,
+      2,
+      25
+     ],
+     "home": [
+      9,
+      10,
+      13,
+      32
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      2
+     ],
+     "home": [
+      0,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      14,
+      3
+     ],
+     "home": [
+      6,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587121",
+     "playerId": "79057698",
+     "name": "Jarrett Servantez",
+     "number": "35",
+     "min": 45,
+     "shots": 32,
+     "ga": 3,
+     "saves": 29
+    },
+    {
+     "teamId": "9587111",
+     "playerId": "79496244",
+     "name": "Lucien Gagne",
+     "number": "37",
+     "min": 45,
+     "shots": 25,
+     "ga": 3,
+     "saves": 22
+    }
+   ]
+  },
+  {
+   "id": "45800356",
+   "date": "2026-11-28",
+   "venue": "ImOn Ice",
+   "status": "Final",
+   "away": {
+    "id": "9587116",
+    "abbr": "OAKJV",
+    "name": "DM Oak Leafs JV",
+    "score": 2
+   },
+   "home": {
+    "id": "9587113",
+    "abbr": "CRJV",
+    "name": "Cedar Rapids JV",
+    "score": 4
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      0,
+      1
+     ],
+     "home": [
+      3,
+      0,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      14,
+      12,
+      9,
+      35
+     ],
+     "home": [
+      6,
+      6,
+      3,
+      15
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      3
+     ],
+     "home": [
+      0,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      8,
+      4
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587116",
+     "playerId": "79057825",
+     "name": "Ryan Jobgen",
+     "number": "1",
+     "min": 45,
+     "shots": 14,
+     "ga": 3,
+     "saves": 11
+    },
+    {
+     "teamId": "9587113",
+     "playerId": "79535544",
+     "name": "Brayden Wahl",
+     "number": "1",
+     "min": 45,
+     "shots": 35,
+     "ga": 2,
+     "saves": 33
+    }
+   ]
+  },
+  {
+   "id": "45800373",
+   "date": "2026-11-28",
+   "venue": "MidAmerican Energry RecPlex",
+   "status": "Final",
+   "away": {
+    "id": "9587124",
+    "abbr": "SCJV",
+    "name": "Sioux City JV",
+    "score": 0
+   },
+   "home": {
+    "id": "9587114",
+    "abbr": "CAPJV",
+    "name": "DM Caps JV",
+    "score": 7
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      2,
+      4,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      1,
+      2,
+      2,
+      5
+     ],
+     "home": [
+      16,
+      11,
+      6,
+      33
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      1
+     ],
+     "home": [
+      1,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      4,
+      2
+     ],
+     "home": [
+      2,
+      1
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587124",
+     "playerId": "79539704",
+     "name": "Nathan Sanders",
+     "number": "29",
+     "min": 15,
+     "shots": 6,
+     "ga": 1,
+     "saves": 5
+    },
+    {
+     "teamId": "9587124",
+     "playerId": "79539678",
+     "name": "Isaac Beller",
+     "number": "77",
+     "min": 30,
+     "shots": 27,
+     "ga": 6,
+     "saves": 21
+    },
+    {
+     "teamId": "9587114",
+     "playerId": "79496475",
+     "name": "Burke Smith",
+     "number": "1",
+     "min": 45,
+     "shots": 5,
+     "ga": 0,
+     "saves": 5
+    }
+   ]
+  },
+  {
+   "id": "45800402",
+   "date": "2026-11-28",
+   "venue": "Dubuque Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587112",
+    "abbr": "BOJIJV",
+    "name": "Boji JV",
+    "score": 0
+   },
+   "home": {
+    "id": "9587117",
+    "abbr": "DBQJV",
+    "name": "Dubuque JV",
+    "score": 9
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      3,
+      2,
+      4
+     ]
+    },
+    "shots": {
+     "away": [
+      4,
+      2,
+      1,
+      7
+     ],
+     "home": [
+      18,
+      14,
+      15,
+      47
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      0
+     ],
+     "home": [
+      0,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      4,
+      2
+     ],
+     "home": [
+      2,
+      1
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587112",
+     "playerId": "79057918",
+     "name": "Kaleb Bradham",
+     "number": "9",
+     "min": 45,
+     "shots": 47,
+     "ga": 9,
+     "saves": 38
+    },
+    {
+     "teamId": "9587117",
+     "playerId": "79057844",
+     "name": "Brant Freihoefer",
+     "number": "33",
+     "min": 45,
+     "shots": 7,
+     "ga": 0,
+     "saves": 7
+    }
+   ]
+  },
+  {
+   "id": "45800453",
+   "date": "2026-11-28",
+   "venue": "Kansas City Ice Center and Pavilion",
+   "status": "Final",
+   "away": {
+    "id": "9587159",
+    "abbr": "ICJV",
+    "name": "Iowa City JV",
+    "score": 0
+   },
+   "home": {
+    "id": "9587119",
+    "abbr": "KCJV",
+    "name": "Kansas City JV",
+    "score": 6
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      2,
+      3,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      3,
+      1,
+      4,
+      8
+     ],
+     "home": [
+      17,
+      24,
+      10,
+      51
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      2
+     ],
+     "home": [
+      1,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      4,
+      2
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587159",
+     "playerId": "79737913",
+     "name": "AJ Havens",
+     "number": "35",
+     "min": 45,
+     "shots": 51,
+     "ga": 6,
+     "saves": 45
+    },
+    {
+     "teamId": "9587119",
+     "playerId": "79537628",
+     "name": "Clayton Wankum",
+     "number": "49",
+     "min": 45,
+     "shots": 8,
+     "ga": 0,
+     "saves": 8
+    }
+   ]
+  },
+  {
+   "id": "45800470",
+   "date": "2026-11-28",
+   "venue": "Ice Box",
+   "status": "Final",
+   "away": {
+    "id": "9587125",
+    "abbr": "WATJV",
+    "name": "Waterloo JV",
+    "score": 6
+   },
+   "home": {
+    "id": "9587120",
+    "abbr": "LINJV",
+    "name": "Lincoln JV",
+    "score": 2
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      2,
+      3
+     ],
+     "home": [
+      0,
+      1,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      12,
+      9,
+      10,
+      31
+     ],
+     "home": [
+      13,
+      14,
+      10,
+      37
+     ]
+    },
+    "pp": {
+     "away": [
+      2,
+      4
+     ],
+     "home": [
+      0,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      8,
+      4
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587125",
+     "playerId": "79539628",
+     "name": "Karver Riley",
+     "number": "32",
+     "min": 45,
+     "shots": 37,
+     "ga": 2,
+     "saves": 35
+    },
+    {
+     "teamId": "9587120",
+     "playerId": "79057964",
+     "name": "August Howard",
+     "number": "35",
+     "min": 45,
+     "shots": 31,
+     "ga": 6,
+     "saves": 25
+    }
+   ]
+  },
+  {
+   "id": "45800520",
+   "date": "2026-11-28",
+   "venue": "The River's Edge",
+   "status": "Final",
+   "away": {
+    "id": "9587122",
+    "abbr": "OJLJV",
+    "name": "Omaha JV",
+    "score": 4
+   },
+   "home": {
+    "id": "9587123",
+    "abbr": "QCJV",
+    "name": "Quad City JV",
+    "score": 0
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      2,
+      1,
+      1
+     ],
+     "home": [
+      0,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      41,
+      17,
+      2,
+      60
+     ],
+     "home": [
+      5,
+      6,
+      0,
+      11
+     ]
+    },
+    "pp": {
+     "away": [
+      2,
+      3
+     ],
+     "home": [
+      0,
+      5
+     ]
+    },
+    "pim": {
+     "away": [
+      13,
+      6
+     ],
+     "home": [
+      8,
+      4
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587122",
+     "playerId": "79057782",
+     "name": "Trenton Westman",
+     "number": "31",
+     "min": 45,
+     "shots": 11,
+     "ga": 0,
+     "saves": 11
+    },
+    {
+     "teamId": "9587123",
+     "playerId": "79539454",
+     "name": "Joel Osmun",
+     "number": "32",
+     "min": 45,
+     "shots": 59,
+     "ga": 4,
+     "saves": 55
+    }
+   ]
+  },
+  {
+   "id": "45800403",
+   "date": "2026-11-29",
+   "venue": "ImOn Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587112",
+    "abbr": "BOJIJV",
+    "name": "Boji JV",
+    "score": 0
+   },
+   "home": {
+    "id": "9587117",
+    "abbr": "DBQJV",
+    "name": "Dubuque JV",
+    "score": 6
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      0,
+      4,
+      2
+     ]
+    },
+    "shots": {
+     "away": [
+      0,
+      0,
+      4,
+      4
+     ],
+     "home": [
+      13,
+      20,
+      16,
+      49
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      0
+     ],
+     "home": [
+      0,
+      5
+     ]
+    },
+    "pim": {
+     "away": [
+      31,
+      6
+     ],
+     "home": [
+      2,
+      1
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587112",
+     "playerId": "79057918",
+     "name": "Kaleb Bradham",
+     "number": "9",
+     "min": 45,
+     "shots": 49,
+     "ga": 6,
+     "saves": 43
+    },
+    {
+     "teamId": "9587117",
+     "playerId": "79057844",
+     "name": "Brant Freihoefer",
+     "number": "33",
+     "min": 45,
+     "shots": 4,
+     "ga": 0,
+     "saves": 4
+    }
+   ]
+  },
+  {
+   "id": "45800454",
+   "date": "2026-11-29",
+   "venue": "Kansas City Ice Center and Pavilion",
+   "status": "Final",
+   "away": {
+    "id": "9587159",
+    "abbr": "ICJV",
+    "name": "Iowa City JV",
+    "score": 1
+   },
+   "home": {
+    "id": "9587119",
+    "abbr": "KCJV",
+    "name": "Kansas City JV",
+    "score": 10
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      1,
+      0
+     ],
+     "home": [
+      3,
+      4,
+      3
+     ]
+    },
+    "shots": {
+     "away": [
+      4,
+      1,
+      3,
+      8
+     ],
+     "home": [
+      14,
+      18,
+      14,
+      46
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      1
+     ],
+     "home": [
+      0,
+      0
+     ]
+    },
+    "pim": {
+     "away": [
+      0,
+      0
+     ],
+     "home": [
+      2,
+      1
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587159",
+     "playerId": "79535784",
+     "name": "Christopher Surine",
+     "number": "30",
+     "min": 15,
+     "shots": 14,
+     "ga": 3,
+     "saves": 11
+    },
+    {
+     "teamId": "9587159",
+     "playerId": "79737913",
+     "name": "AJ Havens",
+     "number": "35",
+     "min": 30,
+     "shots": 33,
+     "ga": 7,
+     "saves": 26
+    },
+    {
+     "teamId": "9587119",
+     "playerId": "79057886",
+     "name": "Caleb Grover",
+     "number": "1",
+     "min": 45,
+     "shots": 8,
+     "ga": 1,
+     "saves": 7
+    }
+   ]
+  },
+  {
+   "id": "45800471",
+   "date": "2026-11-29",
+   "venue": "ICE BOX",
+   "status": "Final",
+   "away": {
+    "id": "9587125",
+    "abbr": "WATJV",
+    "name": "Waterloo JV",
+    "score": 1
+   },
+   "home": {
+    "id": "9587120",
+    "abbr": "LINJV",
+    "name": "Lincoln JV",
+    "score": 3
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      1,
+      0
+     ],
+     "home": [
+      1,
+      2,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      3,
+      11,
+      4,
+      18
+     ],
+     "home": [
+      11,
+      5,
+      8,
+      24
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      0
+     ],
+     "home": [
+      0,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      2,
+      1
+     ],
+     "home": [
+      0,
+      0
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587125",
+     "playerId": "79539628",
+     "name": "Karver Riley",
+     "number": "32",
+     "min": 45,
+     "shots": 24,
+     "ga": 3,
+     "saves": 21
+    },
+    {
+     "teamId": "9587120",
+     "playerId": "79057964",
+     "name": "August Howard",
+     "number": "35",
+     "min": 45,
+     "shots": 18,
+     "ga": 1,
+     "saves": 17
+    }
+   ]
+  },
+  {
+   "id": "45800521",
+   "date": "2026-11-29",
+   "venue": "The River's Edge",
+   "status": "Final",
+   "away": {
+    "id": "9587122",
+    "abbr": "OJLJV",
+    "name": "Omaha JV",
+    "score": 5
+   },
+   "home": {
+    "id": "9587123",
+    "abbr": "QCJV",
+    "name": "Quad City JV",
+    "score": 1
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      2,
+      2
+     ],
+     "home": [
+      0,
+      0,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      12,
+      8,
+      10,
+      30
+     ],
+     "home": [
+      3,
+      5,
+      5,
+      13
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      2
+     ],
+     "home": [
+      0,
+      4
+     ]
+    },
+    "pim": {
+     "away": [
+      8,
+      4
+     ],
+     "home": [
+      4,
+      2
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587122",
+     "playerId": "79057782",
+     "name": "Trenton Westman",
+     "number": "31",
+     "min": 45,
+     "shots": 13,
+     "ga": 1,
+     "saves": 12
+    },
+    {
+     "teamId": "9587123",
+     "playerId": "79539454",
+     "name": "Joel Osmun",
+     "number": "32",
+     "min": 45,
+     "shots": 30,
+     "ga": 5,
+     "saves": 25
+    }
+   ]
+  },
+  {
+   "id": "45800343",
+   "date": "2026-12-02",
+   "venue": "Lakes Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587124",
+    "abbr": "SCJV",
+    "name": "Sioux City JV",
+    "score": 3
+   },
+   "home": {
+    "id": "9587112",
+    "abbr": "BOJIJV",
+    "name": "Boji JV",
+    "score": 1
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      1,
+      2
+     ],
+     "home": [
+      0,
+      0,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      10,
+      10,
+      11,
+      31
+     ],
+     "home": [
+      5,
+      8,
+      9,
+      22
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      1
+     ],
+     "home": [
+      0,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      2,
+      1
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587124",
+     "playerId": "79539704",
+     "name": "Nathan Sanders",
+     "number": "29",
+     "min": 45,
+     "shots": 22,
+     "ga": 1,
+     "saves": 21
+    },
+    {
+     "teamId": "9587112",
+     "playerId": "79057918",
+     "name": "Kaleb Bradham",
+     "number": "9",
+     "min": 45,
+     "shots": 31,
+     "ga": 3,
+     "saves": 28
+    }
+   ]
+  },
+  {
+   "id": "45800472",
+   "date": "2026-12-03",
+   "venue": "ICE BOX",
+   "status": "Final",
+   "away": {
+    "id": "9587118",
+    "abbr": "FREJV",
+    "name": "Fremont JV",
+    "score": 4
+   },
+   "home": {
+    "id": "9587120",
+    "abbr": "LINJV",
+    "name": "Lincoln JV",
+    "score": 2
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      3,
+      0,
+      1
+     ],
+     "home": [
+      1,
+      0,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      16,
+      0,
+      7,
+      23
+     ],
+     "home": [
+      13,
+      2,
+      8,
+      23
+     ]
+    },
+    "pp": {
+     "away": [
+      3,
+      5
+     ],
+     "home": [
+      0,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      4,
+      2
+     ],
+     "home": [
+      10,
+      5
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587118",
+     "playerId": "79535702",
+     "name": "Ryker Cruickshank",
+     "number": "1",
+     "min": 45,
+     "shots": 23,
+     "ga": 2,
+     "saves": 21
+    },
+    {
+     "teamId": "9587120",
+     "playerId": "79057964",
+     "name": "August Howard",
+     "number": "35",
+     "min": 45,
+     "shots": 23,
+     "ga": 4,
+     "saves": 19
+    }
+   ]
+  },
+  {
+   "id": "45800552",
+   "date": "2026-12-04",
+   "venue": "Young Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587113",
+    "abbr": "CRJV",
+    "name": "Cedar Rapids JV",
+    "score": 5
+   },
+   "home": {
+    "id": "9587125",
+    "abbr": "WATJV",
+    "name": "Waterloo JV",
+    "score": 1
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      1,
+      4
+     ],
+     "home": [
+      1,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      8,
+      9,
+      11,
+      28
+     ],
+     "home": [
+      4,
+      8,
+      11,
+      23
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      0
+     ],
+     "home": [
+      1,
+      4
+     ]
+    },
+    "pim": {
+     "away": [
+      28,
+      6
+     ],
+     "home": [
+      4,
+      2
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587113",
+     "playerId": "79057955",
+     "name": "Maximo Montenguise",
+     "number": "32",
+     "min": 45,
+     "shots": 23,
+     "ga": 1,
+     "saves": 22
+    },
+    {
+     "teamId": "9587125",
+     "playerId": "79539628",
+     "name": "Karver Riley",
+     "number": "32",
+     "min": 45,
+     "shots": 27,
+     "ga": 4,
+     "saves": 23
+    }
+   ]
+  },
+  {
+   "id": "45800344",
+   "date": "2026-12-05",
+   "venue": "Lakes Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587114",
+    "abbr": "CAPJV",
+    "name": "DM Caps JV",
+    "score": 6
+   },
+   "home": {
+    "id": "9587112",
+    "abbr": "BOJIJV",
+    "name": "Boji JV",
+    "score": 0
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      3,
+      2
+     ],
+     "home": [
+      0,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      9,
+      14,
+      12,
+      35
+     ],
+     "home": [
+      3,
+      1,
+      2,
+      6
+     ]
+    },
+    "pp": {
+     "away": [
+      2,
+      6
+     ],
+     "home": [
+      0,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      4,
+      2
+     ],
+     "home": [
+      24,
+      8
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587114",
+     "playerId": "79496475",
+     "name": "Burke Smith",
+     "number": "1",
+     "min": 45,
+     "shots": 6,
+     "ga": 0,
+     "saves": 6
+    },
+    {
+     "teamId": "9587112",
+     "playerId": "79057918",
+     "name": "Kaleb Bradham",
+     "number": "9",
+     "min": 45,
+     "shots": 35,
+     "ga": 6,
+     "saves": 29
+    }
+   ]
+  },
+  {
+   "id": "45800391",
+   "date": "2026-12-05",
+   "venue": "MidAmerican RecPlex",
+   "status": "Final",
+   "away": {
+    "id": "9587117",
+    "abbr": "DBQJV",
+    "name": "Dubuque JV",
+    "score": 2
+   },
+   "home": {
+    "id": "9587116",
+    "abbr": "OAKJV",
+    "name": "DM Oak Leafs JV",
+    "score": 3
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3",
+    "SO"
+   ],
+   "ot": true,
+   "so": true,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3",
+     "SO"
+    ],
+    "goals": {
+     "away": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "home": [
+      0,
+      1,
+      1,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      12,
+      16,
+      5,
+      33
+     ],
+     "home": [
+      14,
+      3,
+      5,
+      22
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      3
+     ],
+     "home": [
+      0,
+      0
+     ]
+    },
+    "pim": {
+     "away": [
+      4,
+      2
+     ],
+     "home": [
+      10,
+      5
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587117",
+     "playerId": "79057844",
+     "name": "Brant Freihoefer",
+     "number": "33",
+     "min": 45,
+     "shots": 22,
+     "ga": 2,
+     "saves": 20
+    },
+    {
+     "teamId": "9587116",
+     "playerId": "79058068",
+     "name": "Dom Strauss",
+     "number": "31",
+     "min": 45,
+     "shots": 33,
+     "ga": 2,
+     "saves": 31
+    }
+   ]
+  },
+  {
+   "id": "45800422",
+   "date": "2026-12-05",
+   "venue": "Sidner Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587122",
+    "abbr": "OJLJV",
+    "name": "Omaha JV",
+    "score": 3
+   },
+   "home": {
+    "id": "9587118",
+    "abbr": "FREJV",
+    "name": "Fremont JV",
+    "score": 1
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      2,
+      0,
+      1
+     ],
+     "home": [
+      1,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      22,
+      2,
+      8,
+      32
+     ],
+     "home": [
+      10,
+      4,
+      1,
+      15
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      4
+     ],
+     "home": [
+      0,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      20,
+      5
+     ],
+     "home": [
+      8,
+      4
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587122",
+     "playerId": "79057782",
+     "name": "Trenton Westman",
+     "number": "31",
+     "min": 45,
+     "shots": 15,
+     "ga": 1,
+     "saves": 14
+    },
+    {
+     "teamId": "9587118",
+     "playerId": "79535702",
+     "name": "Ryker Cruickshank",
+     "number": "1",
+     "min": 42.36666666666667,
+     "shots": 32,
+     "ga": 3,
+     "saves": 29
+    }
+   ]
+  },
+  {
+   "id": "45800455",
+   "date": "2026-12-05",
+   "venue": "Kansas City Ice Center and Pavilion",
+   "status": "Final",
+   "away": {
+    "id": "9587123",
+    "abbr": "QCJV",
+    "name": "Quad City JV",
+    "score": 2
+   },
+   "home": {
+    "id": "9587119",
+    "abbr": "KCJV",
+    "name": "Kansas City JV",
+    "score": 13
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      0,
+      1
+     ],
+     "home": [
+      6,
+      5,
+      2
+     ]
+    },
+    "shots": {
+     "away": [
+      6,
+      4,
+      6,
+      16
+     ],
+     "home": [
+      16,
+      18,
+      6,
+      40
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      5
+     ],
+     "home": [
+      2,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      10,
+      5
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587123",
+     "playerId": "79539454",
+     "name": "Joel Osmun",
+     "number": "32",
+     "min": 45,
+     "shots": 40,
+     "ga": 13,
+     "saves": 27
+    },
+    {
+     "teamId": "9587119",
+     "playerId": "79537628",
+     "name": "Clayton Wankum",
+     "number": "49",
+     "min": 45,
+     "shots": 16,
+     "ga": 2,
+     "saves": 14
+    }
+   ]
+  },
+  {
+   "id": "45800488",
+   "date": "2026-12-05",
+   "venue": "Mason City Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587113",
+    "abbr": "CRJV",
+    "name": "Cedar Rapids JV",
+    "score": 2
+   },
+   "home": {
+    "id": "9587121",
+    "abbr": "MCJV",
+    "name": "Mason City JV",
+    "score": 0
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      0,
+      1
+     ],
+     "home": [
+      0,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      15,
+      13,
+      6,
+      34
+     ],
+     "home": [
+      6,
+      11,
+      10,
+      27
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      4
+     ],
+     "home": [
+      0,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      14,
+      3
+     ],
+     "home": [
+      16,
+      4
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587113",
+     "playerId": "79535544",
+     "name": "Brayden Wahl",
+     "number": "1",
+     "min": 45,
+     "shots": 27,
+     "ga": 0,
+     "saves": 27
+    },
+    {
+     "teamId": "9587121",
+     "playerId": "79057698",
+     "name": "Jarrett Servantez",
+     "number": "35",
+     "min": 45,
+     "shots": 34,
+     "ga": 2,
+     "saves": 32
+    }
+   ]
+  },
+  {
+   "id": "45800533",
+   "date": "2026-12-05",
+   "venue": "IBP Ice Center",
+   "status": "Final",
+   "away": {
+    "id": "9587159",
+    "abbr": "ICJV",
+    "name": "Iowa City JV",
+    "score": 1
+   },
+   "home": {
+    "id": "9587124",
+    "abbr": "SCJV",
+    "name": "Sioux City JV",
+    "score": 7
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      1
+     ],
+     "home": [
+      4,
+      2,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      5,
+      4,
+      6,
+      15
+     ],
+     "home": [
+      13,
+      15,
+      9,
+      37
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      2
+     ],
+     "home": [
+      0,
+      4
+     ]
+    },
+    "pim": {
+     "away": [
+      12,
+      6
+     ],
+     "home": [
+      8,
+      4
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587159",
+     "playerId": "79535782",
+     "name": "Corbin Sartori",
+     "number": "39",
+     "min": 45,
+     "shots": 37,
+     "ga": 7,
+     "saves": 30
+    },
+    {
+     "teamId": "9587124",
+     "playerId": "79539678",
+     "name": "Isaac Beller",
+     "number": "77",
+     "min": 45,
+     "shots": 15,
+     "ga": 1,
+     "saves": 14
+    }
+   ]
+  },
+  {
+   "id": "45800345",
+   "date": "2026-12-06",
+   "venue": "Lakes Ice Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587114",
+    "abbr": "CAPJV",
+    "name": "DM Caps JV",
+    "score": 8
+   },
+   "home": {
+    "id": "9587112",
+    "abbr": "BOJIJV",
+    "name": "Boji JV",
+    "score": 3
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      3,
+      1,
+      4
+     ],
+     "home": [
+      2,
+      1,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      20,
+      16,
+      16,
+      52
+     ],
+     "home": [
+      4,
+      2,
+      0,
+      6
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      1
+     ],
+     "home": [
+      1,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      4,
+      2
+     ],
+     "home": [
+      2,
+      1
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587114",
+     "playerId": "79496475",
+     "name": "Burke Smith",
+     "number": "1",
+     "min": 45,
+     "shots": 6,
+     "ga": 3,
+     "saves": 3
+    },
+    {
+     "teamId": "9587112",
+     "playerId": "79057918",
+     "name": "Kaleb Bradham",
+     "number": "9",
+     "min": 45,
+     "shots": 52,
+     "ga": 8,
+     "saves": 44
+    }
+   ]
+  },
+  {
+   "id": "45800392",
+   "date": "2026-12-06",
+   "venue": "RecPlex (Rink 1)",
+   "status": "In Progress",
+   "away": {
+    "id": "9587117",
+    "abbr": "DBQJV",
+    "name": "Dubuque JV"
+   },
+   "home": {
+    "id": "9587116",
+    "abbr": "OAKJV",
+    "name": "DM Oak Leafs JV"
+   },
+   "final": false
+  },
+  {
+   "id": "45800456",
+   "date": "2026-12-06",
+   "venue": "Kansas City Ice Center and Pavilion",
+   "status": "Final",
+   "away": {
+    "id": "9587123",
+    "abbr": "QCJV",
+    "name": "Quad City JV",
+    "score": 0
+   },
+   "home": {
+    "id": "9587119",
+    "abbr": "KCJV",
+    "name": "Kansas City JV",
+    "score": 11
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      5,
+      3,
+      3
+     ]
+    },
+    "shots": {
+     "away": [
+      0,
+      5,
+      6,
+      11
+     ],
+     "home": [
+      20,
+      10,
+      14,
+      44
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      3
+     ],
+     "home": [
+      0,
+      0
+     ]
+    },
+    "pim": {
+     "away": [
+      2,
+      1
+     ],
+     "home": [
+      18,
+      5
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587123",
+     "playerId": "79539454",
+     "name": "Joel Osmun",
+     "number": "32",
+     "min": 45,
+     "shots": 44,
+     "ga": 11,
+     "saves": 33
+    },
+    {
+     "teamId": "9587119",
+     "playerId": "79057886",
+     "name": "Caleb Grover",
+     "number": "1",
+     "min": 45,
+     "shots": 11,
+     "ga": 0,
+     "saves": 11
+    }
+   ]
+  },
+  {
+   "id": "45800489",
+   "date": "2026-12-06",
+   "venue": "Mason City Arena",
+   "status": "Final",
+   "away": {
+    "id": "9587113",
+    "abbr": "CRJV",
+    "name": "Cedar Rapids JV",
+    "score": 4
+   },
+   "home": {
+    "id": "9587121",
+    "abbr": "MCJV",
+    "name": "Mason City JV",
+    "score": 3
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      2,
+      1,
+      1
+     ],
+     "home": [
+      1,
+      1,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      10,
+      7,
+      6,
+      23
+     ],
+     "home": [
+      9,
+      11,
+      21,
+      41
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      7
+     ],
+     "home": [
+      0,
+      12
+     ]
+    },
+    "pim": {
+     "away": [
+      32,
+      12
+     ],
+     "home": [
+      14,
+      7
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587113",
+     "playerId": "79535544",
+     "name": "Brayden Wahl",
+     "number": "1",
+     "min": 45,
+     "shots": 41,
+     "ga": 3,
+     "saves": 38
+    },
+    {
+     "teamId": "9587121",
+     "playerId": "79058038",
+     "name": "Alex Mckibben",
+     "number": "1",
+     "min": 45,
+     "shots": 23,
+     "ga": 4,
+     "saves": 19
+    }
+   ]
+  },
+  {
+   "id": "45800534",
+   "date": "2026-12-06",
+   "venue": "IBP Ice Center",
+   "status": "Final",
+   "away": {
+    "id": "9587159",
+    "abbr": "ICJV",
+    "name": "Iowa City JV",
+    "score": 5
+   },
+   "home": {
+    "id": "9587124",
+    "abbr": "SCJV",
+    "name": "Sioux City JV",
+    "score": 6
+   },
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      2,
+      1,
+      2
+     ],
+     "home": [
+      0,
+      2,
+      4
+     ]
+    },
+    "shots": {
+     "away": [
+      11,
+      6,
+      13,
+      30
+     ],
+     "home": [
+      11,
+      15,
+      13,
+      39
+     ]
+    },
+    "pp": {
+     "away": [
+      2,
+      5
+     ],
+     "home": [
+      0,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      2,
+      1
+     ],
+     "home": [
+      10,
+      5
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587159",
+     "playerId": "79535782",
+     "name": "Corbin Sartori",
+     "number": "39",
+     "min": 45,
+     "shots": 39,
+     "ga": 5,
+     "saves": 34
+    },
+    {
+     "teamId": "9587124",
+     "playerId": "79539704",
+     "name": "Nathan Sanders",
+     "number": "29",
+     "min": 40.733333333333334,
+     "shots": 28,
+     "ga": 4,
+     "saves": 24
+    },
+    {
+     "teamId": "9587124",
+     "playerId": "79539678",
+     "name": "Isaac Beller",
+     "number": "77",
+     "min": 4.266666666666667,
+     "shots": 2,
+     "ga": 1,
+     "saves": 1
+    }
+   ]
+  },
+  {
+   "id": "45800473",
+   "date": "2026-12-10",
+   "venue": "Ice Box",
+   "status": "",
+   "away": {
+    "id": "9587122",
+    "abbr": "OJLJV",
+    "name": "Omaha JV"
+   },
+   "home": {
+    "id": "9587120",
+    "abbr": "LINJV",
+    "name": "Lincoln JV"
+   },
+   "final": false
+  },
+  {
+   "id": "45800553",
+   "date": "2026-12-10",
+   "venue": "Young Arena",
+   "status": "",
+   "away": {
+    "id": "9587117",
+    "abbr": "DBQJV",
+    "name": "Dubuque JV"
+   },
+   "home": {
+    "id": "9587125",
+    "abbr": "WATJV",
+    "name": "Waterloo JV"
+   },
+   "final": false
+  },
+  {
+   "id": "45800323",
+   "date": "2026-12-11",
+   "venue": "Ames/ISU Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587114",
+    "abbr": "DM CAP",
+    "name": "DM CAP"
+   },
+   "home": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "final": false
+  },
+  {
+   "id": "45800357",
+   "date": "2026-12-11",
+   "venue": "ImOn Ice",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587119",
+    "abbr": "KC",
+    "name": "KC"
+   },
+   "home": {
+    "id": "9587113",
+    "abbr": "CR",
+    "name": "CR"
+   },
+   "final": false
+  },
+  {
+   "id": "45800393",
+   "date": "2026-12-11",
+   "venue": "RecPlex (Rink 1)",
+   "time": "5:30 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587112",
+    "abbr": "BOJI",
+    "name": "BOJI"
+   },
+   "home": {
+    "id": "9587116",
+    "abbr": "DM OAK",
+    "name": "DM OAK"
+   },
+   "final": false
+  },
+  {
+   "id": "45800438",
+   "date": "2026-12-11",
+   "venue": "Coral Ridge Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587121",
+    "abbr": "MC",
+    "name": "MC"
+   },
+   "home": {
+    "id": "9587159",
+    "abbr": "IC",
+    "name": "IC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800324",
+   "date": "2026-12-12",
+   "venue": "Ames/ISU Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587120",
+    "abbr": "LIN",
+    "name": "LIN"
+   },
+   "home": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "final": false
+  },
+  {
+   "id": "45800358",
+   "date": "2026-12-12",
+   "venue": "ImOn Ice",
+   "time": "12:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587119",
+    "abbr": "KC",
+    "name": "KC"
+   },
+   "home": {
+    "id": "9587113",
+    "abbr": "CR",
+    "name": "CR"
+   },
+   "final": false
+  },
+  {
+   "id": "45800394",
+   "date": "2026-12-12",
+   "venue": "RecPlex (Rink 1)",
+   "time": "9:30 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587112",
+    "abbr": "BOJI",
+    "name": "BOJI"
+   },
+   "home": {
+    "id": "9587116",
+    "abbr": "DM OAK",
+    "name": "DM OAK"
+   },
+   "final": false
+  },
+  {
+   "id": "45800404",
+   "date": "2026-12-12",
+   "venue": "Dubuque Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587114",
+    "abbr": "DM CAP",
+    "name": "DM CAP"
+   },
+   "home": {
+    "id": "9587117",
+    "abbr": "DBQ",
+    "name": "DBQ"
+   },
+   "final": false
+  },
+  {
+   "id": "45800423",
+   "date": "2026-12-12",
+   "venue": "Sidner Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587123",
+    "abbr": "QC",
+    "name": "QC"
+   },
+   "home": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "final": false
+  },
+  {
+   "id": "45800439",
+   "date": "2026-12-12",
+   "venue": "Coral Ridge Ice Arena",
+   "time": "4:15 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587121",
+    "abbr": "MC",
+    "name": "MC"
+   },
+   "home": {
+    "id": "9587159",
+    "abbr": "IC",
+    "name": "IC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800535",
+   "date": "2026-12-12",
+   "venue": "IBP Ice Center",
+   "time": "3:30 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587122",
+    "abbr": "OJL",
+    "name": "OJL"
+   },
+   "home": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800325",
+   "date": "2026-12-13",
+   "venue": "Ames/ISU Ice Arena",
+   "time": "9:00 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587120",
+    "abbr": "LIN",
+    "name": "LIN"
+   },
+   "home": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "final": false
+  },
+  {
+   "id": "45800405",
+   "date": "2026-12-13",
+   "venue": "Dubuque Ice Arena",
+   "time": "9:30 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587114",
+    "abbr": "DM CAP",
+    "name": "DM CAP"
+   },
+   "home": {
+    "id": "9587117",
+    "abbr": "DBQ",
+    "name": "DBQ"
+   },
+   "final": false
+  },
+  {
+   "id": "45800424",
+   "date": "2026-12-13",
+   "venue": "Sidner Ice Arena",
+   "time": "12:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587123",
+    "abbr": "QC",
+    "name": "QC"
+   },
+   "home": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "final": false
+  },
+  {
+   "id": "45800554",
+   "date": "2026-12-13",
+   "venue": "Young Arena",
+   "time": "10:30 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587112",
+    "abbr": "BOJI",
+    "name": "BOJI"
+   },
+   "home": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "final": false
+  },
+  {
+   "id": "45800359",
+   "date": "2026-12-16",
+   "venue": "ImOn Ice",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "home": {
+    "id": "9587113",
+    "abbr": "CR",
+    "name": "CR"
+   },
+   "final": false
+  },
+  {
+   "id": "45800374",
+   "date": "2026-12-17",
+   "venue": "RecPlex (Rink 1)",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587116",
+    "abbr": "DM OAK",
+    "name": "DM OAK"
+   },
+   "home": {
+    "id": "9587114",
+    "abbr": "DM CAP",
+    "name": "DM CAP"
+   },
+   "final": false
+  },
+  {
+   "id": "45800406",
+   "date": "2026-12-17",
+   "venue": "Dubuque Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587123",
+    "abbr": "QC",
+    "name": "QC"
+   },
+   "home": {
+    "id": "9587117",
+    "abbr": "DBQ",
+    "name": "DBQ"
+   },
+   "final": false
+  },
+  {
+   "id": "45800326",
+   "date": "2026-12-18",
+   "venue": "Ames/ISU Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587119",
+    "abbr": "KC",
+    "name": "KC"
+   },
+   "home": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "final": false
+  },
+  {
+   "id": "45800425",
+   "date": "2026-12-18",
+   "venue": "Sidner Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587120",
+    "abbr": "LIN",
+    "name": "LIN"
+   },
+   "home": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "final": false
+  },
+  {
+   "id": "45800502",
+   "date": "2026-12-18",
+   "venue": "Liberty First Credit Union Arena",
+   "time": "5:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587121",
+    "abbr": "MC",
+    "name": "MC"
+   },
+   "home": {
+    "id": "9587122",
+    "abbr": "OJL",
+    "name": "OJL"
+   },
+   "final": false
+  },
+  {
+   "id": "45800522",
+   "date": "2026-12-18",
+   "venue": "The River's Edge",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587159",
+    "abbr": "IC",
+    "name": "IC"
+   },
+   "home": {
+    "id": "9587123",
+    "abbr": "QC",
+    "name": "QC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800327",
+   "date": "2026-12-19",
+   "venue": "Ames/ISU Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "home": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "final": false
+  },
+  {
+   "id": "45800346",
+   "date": "2026-12-19",
+   "venue": "Lakes Ice Arena",
+   "time": "2:30 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587113",
+    "abbr": "CR",
+    "name": "CR"
+   },
+   "home": {
+    "id": "9587112",
+    "abbr": "BOJI",
+    "name": "BOJI"
+   },
+   "final": false
+  },
+  {
+   "id": "45800375",
+   "date": "2026-12-19",
+   "venue": "RecPlex (Rink 2)",
+   "time": "5:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587119",
+    "abbr": "KC",
+    "name": "KC"
+   },
+   "home": {
+    "id": "9587114",
+    "abbr": "DM CAP",
+    "name": "DM CAP"
+   },
+   "final": false
+  },
+  {
+   "id": "45800407",
+   "date": "2026-12-19",
+   "venue": "Dubuque Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "home": {
+    "id": "9587117",
+    "abbr": "DBQ",
+    "name": "DBQ"
+   },
+   "final": false
+  },
+  {
+   "id": "45800503",
+   "date": "2026-12-19",
+   "venue": "Liberty First Credit Union Arena",
+   "time": "1:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587121",
+    "abbr": "MC",
+    "name": "MC"
+   },
+   "home": {
+    "id": "9587122",
+    "abbr": "OJL",
+    "name": "OJL"
+   },
+   "final": false
+  },
+  {
+   "id": "45800536",
+   "date": "2026-12-19",
+   "venue": "IBP Ice Center",
+   "time": "3:30 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587116",
+    "abbr": "DM OAK",
+    "name": "DM OAK"
+   },
+   "home": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800328",
+   "date": "2026-12-20",
+   "venue": "Ames/ISU Ice Arena",
+   "time": "9:00 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "home": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "final": false
+  },
+  {
+   "id": "45800347",
+   "date": "2026-12-20",
+   "venue": "Lakes Ice Arena",
+   "time": "9:00 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587113",
+    "abbr": "CR",
+    "name": "CR"
+   },
+   "home": {
+    "id": "9587112",
+    "abbr": "BOJI",
+    "name": "BOJI"
+   },
+   "final": false
+  },
+  {
+   "id": "45800376",
+   "date": "2026-12-20",
+   "venue": "RecPlex (Rink 2)",
+   "time": "8:45 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587119",
+    "abbr": "KC",
+    "name": "KC"
+   },
+   "home": {
+    "id": "9587114",
+    "abbr": "DM CAP",
+    "name": "DM CAP"
+   },
+   "final": false
+  },
+  {
+   "id": "45800537",
+   "date": "2026-12-20",
+   "venue": "IBP Ice Center",
+   "time": "11:30 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587116",
+    "abbr": "DM OAK",
+    "name": "DM OAK"
+   },
+   "home": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800348",
+   "date": "2027-01-01",
+   "venue": "Lakes Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587120",
+    "abbr": "LIN",
+    "name": "LIN"
+   },
+   "home": {
+    "id": "9587112",
+    "abbr": "BOJI",
+    "name": "BOJI"
+   },
+   "final": false
+  },
+  {
+   "id": "45800329",
+   "date": "2027-01-02",
+   "venue": "Ames/ISU Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587117",
+    "abbr": "DBQ",
+    "name": "DBQ"
+   },
+   "home": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "final": false
+  },
+  {
+   "id": "45800426",
+   "date": "2027-01-02",
+   "venue": "Sidner Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587116",
+    "abbr": "DM OAK",
+    "name": "DM OAK"
+   },
+   "home": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "final": false
+  },
+  {
+   "id": "45800457",
+   "date": "2027-01-02",
+   "venue": "Kansas City Ice Center and Pavilion",
+   "time": "3:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "home": {
+    "id": "9587119",
+    "abbr": "KC",
+    "name": "KC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800504",
+   "date": "2027-01-02",
+   "venue": "Liberty First Credit Union Arena",
+   "time": "1:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587159",
+    "abbr": "IC",
+    "name": "IC"
+   },
+   "home": {
+    "id": "9587122",
+    "abbr": "OJL",
+    "name": "OJL"
+   },
+   "final": false
+  },
+  {
+   "id": "45800523",
+   "date": "2027-01-02",
+   "venue": "The River's Edge",
+   "time": "5:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587114",
+    "abbr": "DM CAP",
+    "name": "DM CAP"
+   },
+   "home": {
+    "id": "9587123",
+    "abbr": "QC",
+    "name": "QC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800538",
+   "date": "2027-01-02",
+   "venue": "IBP Ice Center",
+   "time": "3:30 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587120",
+    "abbr": "LIN",
+    "name": "LIN"
+   },
+   "home": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800330",
+   "date": "2027-01-03",
+   "venue": "Ames/ISU Ice Arena",
+   "time": "9:00 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587117",
+    "abbr": "DBQ",
+    "name": "DBQ"
+   },
+   "home": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "final": false
+  },
+  {
+   "id": "45800427",
+   "date": "2027-01-03",
+   "venue": "Sidner Ice Arena",
+   "time": "12:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587116",
+    "abbr": "DM OAK",
+    "name": "DM OAK"
+   },
+   "home": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "final": false
+  },
+  {
+   "id": "45800458",
+   "date": "2027-01-03",
+   "venue": "Kansas City Ice Center and Pavilion",
+   "time": "8:10 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "home": {
+    "id": "9587119",
+    "abbr": "KC",
+    "name": "KC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800505",
+   "date": "2027-01-03",
+   "venue": "Liberty First Credit Union Arena",
+   "time": "10:00 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587159",
+    "abbr": "IC",
+    "name": "IC"
+   },
+   "home": {
+    "id": "9587122",
+    "abbr": "OJL",
+    "name": "OJL"
+   },
+   "final": false
+  },
+  {
+   "id": "45800524",
+   "date": "2027-01-03",
+   "venue": "The River's Edge",
+   "time": "9:00 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587114",
+    "abbr": "DM CAP",
+    "name": "DM CAP"
+   },
+   "home": {
+    "id": "9587123",
+    "abbr": "QC",
+    "name": "QC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800474",
+   "date": "2027-01-07",
+   "venue": "Ice Box",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "home": {
+    "id": "9587120",
+    "abbr": "LIN",
+    "name": "LIN"
+   },
+   "final": false
+  },
+  {
+   "id": "45800490",
+   "date": "2027-01-07",
+   "venue": "Mason City Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587114",
+    "abbr": "DM CAP",
+    "name": "DM CAP"
+   },
+   "home": {
+    "id": "9587121",
+    "abbr": "MC",
+    "name": "MC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800331",
+   "date": "2027-01-08",
+   "venue": "Ames/ISU Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587121",
+    "abbr": "MC",
+    "name": "MC"
+   },
+   "home": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "final": false
+  },
+  {
+   "id": "45800440",
+   "date": "2027-01-08",
+   "venue": "Coral Ridge Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587113",
+    "abbr": "CR",
+    "name": "CR"
+   },
+   "home": {
+    "id": "9587159",
+    "abbr": "IC",
+    "name": "IC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800539",
+   "date": "2027-01-08",
+   "venue": "IBP Ice Center",
+   "time": "7:30 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587112",
+    "abbr": "BOJI",
+    "name": "BOJI"
+   },
+   "home": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800555",
+   "date": "2027-01-08",
+   "venue": "Young Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587116",
+    "abbr": "DM OAK",
+    "name": "DM OAK"
+   },
+   "home": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "final": false
+  },
+  {
+   "id": "45800377",
+   "date": "2027-01-09",
+   "venue": "RecPlex (Rink 2)",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "home": {
+    "id": "9587114",
+    "abbr": "DM CAP",
+    "name": "DM CAP"
+   },
+   "final": false
+  },
+  {
+   "id": "45800395",
+   "date": "2027-01-09",
+   "venue": "RecPlex (Rink 1)",
+   "time": "12:45 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "home": {
+    "id": "9587116",
+    "abbr": "DM OAK",
+    "name": "DM OAK"
+   },
+   "final": false
+  },
+  {
+   "id": "45800408",
+   "date": "2027-01-09",
+   "venue": "Dubuque Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587122",
+    "abbr": "OJL",
+    "name": "OJL"
+   },
+   "home": {
+    "id": "9587117",
+    "abbr": "DBQ",
+    "name": "DBQ"
+   },
+   "final": false
+  },
+  {
+   "id": "45800475",
+   "date": "2027-01-09",
+   "venue": "Ice Box",
+   "time": "4:30 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587119",
+    "abbr": "KC",
+    "name": "KC"
+   },
+   "home": {
+    "id": "9587120",
+    "abbr": "LIN",
+    "name": "LIN"
+   },
+   "final": false
+  },
+  {
+   "id": "45800525",
+   "date": "2027-01-09",
+   "venue": "The River's Edge",
+   "time": "5:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587113",
+    "abbr": "CR",
+    "name": "CR"
+   },
+   "home": {
+    "id": "9587123",
+    "abbr": "QC",
+    "name": "QC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800332",
+   "date": "2027-01-10",
+   "venue": "Ames/ISU Ice Arena",
+   "time": "10:00 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "home": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "final": false
+  },
+  {
+   "id": "45800409",
+   "date": "2027-01-10",
+   "venue": "Dubuque Ice Arena",
+   "time": "9:30 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587122",
+    "abbr": "OJL",
+    "name": "OJL"
+   },
+   "home": {
+    "id": "9587117",
+    "abbr": "DBQ",
+    "name": "DBQ"
+   },
+   "final": false
+  },
+  {
+   "id": "45800476",
+   "date": "2027-01-10",
+   "venue": "Ice Box",
+   "time": "8:30 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587119",
+    "abbr": "KC",
+    "name": "KC"
+   },
+   "home": {
+    "id": "9587120",
+    "abbr": "LIN",
+    "name": "LIN"
+   },
+   "final": false
+  },
+  {
+   "id": "45800396",
+   "date": "2027-01-14",
+   "venue": "RecPlex (Rink 1)",
+   "time": "5:30 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587114",
+    "abbr": "DM CAP",
+    "name": "DM CAP"
+   },
+   "home": {
+    "id": "9587116",
+    "abbr": "DM OAK",
+    "name": "DM OAK"
+   },
+   "final": false
+  },
+  {
+   "id": "45800556",
+   "date": "2027-01-14",
+   "venue": "Young Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587121",
+    "abbr": "MC",
+    "name": "MC"
+   },
+   "home": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "final": false
+  },
+  {
+   "id": "45800333",
+   "date": "2027-01-15",
+   "venue": "Ames/ISU Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "home": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "final": false
+  },
+  {
+   "id": "45800360",
+   "date": "2027-01-15",
+   "venue": "ImOn Ice",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "home": {
+    "id": "9587113",
+    "abbr": "CR",
+    "name": "CR"
+   },
+   "final": false
+  },
+  {
+   "id": "45800441",
+   "date": "2027-01-15",
+   "venue": "Coral Ridge Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587117",
+    "abbr": "DBQ",
+    "name": "DBQ"
+   },
+   "home": {
+    "id": "9587159",
+    "abbr": "IC",
+    "name": "IC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800506",
+   "date": "2027-01-15",
+   "venue": "Liberty First Credit Union Arena",
+   "time": "5:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587120",
+    "abbr": "LIN",
+    "name": "LIN"
+   },
+   "home": {
+    "id": "9587122",
+    "abbr": "OJL",
+    "name": "OJL"
+   },
+   "final": false
+  },
+  {
+   "id": "45800334",
+   "date": "2027-01-16",
+   "venue": "Ames/ISU Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587112",
+    "abbr": "BOJI",
+    "name": "BOJI"
+   },
+   "home": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "final": false
+  },
+  {
+   "id": "45800398",
+   "date": "2027-01-16",
+   "venue": "RecPlex (Rink 1)",
+   "time": "5:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587123",
+    "abbr": "QC",
+    "name": "QC"
+   },
+   "home": {
+    "id": "9587116",
+    "abbr": "DM OAK",
+    "name": "DM OAK"
+   },
+   "final": false
+  },
+  {
+   "id": "45800410",
+   "date": "2027-01-16",
+   "venue": "Dubuque Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "home": {
+    "id": "9587117",
+    "abbr": "DBQ",
+    "name": "DBQ"
+   },
+   "final": false
+  },
+  {
+   "id": "45800491",
+   "date": "2027-01-16",
+   "venue": "Mason City Arena",
+   "time": "1:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "home": {
+    "id": "9587121",
+    "abbr": "MC",
+    "name": "MC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800507",
+   "date": "2027-01-16",
+   "venue": "Liberty First Credit Union Arena",
+   "time": "1:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587113",
+    "abbr": "CR",
+    "name": "CR"
+   },
+   "home": {
+    "id": "9587122",
+    "abbr": "OJL",
+    "name": "OJL"
+   },
+   "final": false
+  },
+  {
+   "id": "45800335",
+   "date": "2027-01-17",
+   "venue": "Ames/ISU Ice Arena",
+   "time": "9:00 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587112",
+    "abbr": "BOJI",
+    "name": "BOJI"
+   },
+   "home": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "final": false
+  },
+  {
+   "id": "45800399",
+   "date": "2027-01-17",
+   "venue": "RecPlex (Rink 1)",
+   "time": "8:45 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587123",
+    "abbr": "QC",
+    "name": "QC"
+   },
+   "home": {
+    "id": "9587116",
+    "abbr": "DM OAK",
+    "name": "DM OAK"
+   },
+   "final": false
+  },
+  {
+   "id": "45800411",
+   "date": "2027-01-17",
+   "venue": "Dubuque Ice Arena",
+   "time": "9:30 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "home": {
+    "id": "9587117",
+    "abbr": "DBQ",
+    "name": "DBQ"
+   },
+   "final": false
+  },
+  {
+   "id": "45800492",
+   "date": "2027-01-17",
+   "venue": "Mason City Arena",
+   "time": "9:00 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "home": {
+    "id": "9587121",
+    "abbr": "MC",
+    "name": "MC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800508",
+   "date": "2027-01-17",
+   "venue": "Liberty First Credit Union Arena",
+   "time": "10:00 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587113",
+    "abbr": "CR",
+    "name": "CR"
+   },
+   "home": {
+    "id": "9587122",
+    "abbr": "OJL",
+    "name": "OJL"
+   },
+   "final": false
+  },
+  {
+   "id": "45800412",
+   "date": "2027-01-21",
+   "venue": "Dubuque Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587159",
+    "abbr": "IC",
+    "name": "IC"
+   },
+   "home": {
+    "id": "9587117",
+    "abbr": "DBQ",
+    "name": "DBQ"
+   },
+   "final": false
+  },
+  {
+   "id": "45800378",
+   "date": "2027-01-22",
+   "venue": "RecPlex (Rink 2)",
+   "time": "5:30 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "home": {
+    "id": "9587114",
+    "abbr": "DM CAP",
+    "name": "DM CAP"
+   },
+   "final": false
+  },
+  {
+   "id": "45800540",
+   "date": "2027-01-22",
+   "venue": "IBP Ice Center",
+   "time": "7:30 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587122",
+    "abbr": "OJL",
+    "name": "OJL"
+   },
+   "home": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800349",
+   "date": "2027-01-23",
+   "venue": "Lakes Ice Arena",
+   "time": "2:30 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587122",
+    "abbr": "OJL",
+    "name": "OJL"
+   },
+   "home": {
+    "id": "9587112",
+    "abbr": "BOJI",
+    "name": "BOJI"
+   },
+   "final": false
+  },
+  {
+   "id": "45800413",
+   "date": "2027-01-23",
+   "venue": "Dubuque Ice Arena",
+   "time": "12:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587113",
+    "abbr": "CR",
+    "name": "CR"
+   },
+   "home": {
+    "id": "9587117",
+    "abbr": "DBQ",
+    "name": "DBQ"
+   },
+   "final": false
+  },
+  {
+   "id": "45800442",
+   "date": "2027-01-23",
+   "venue": "Coral Ridge Ice Arena",
+   "time": "5:15 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587120",
+    "abbr": "LIN",
+    "name": "LIN"
+   },
+   "home": {
+    "id": "9587159",
+    "abbr": "IC",
+    "name": "IC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800493",
+   "date": "2027-01-23",
+   "venue": "Mason City Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587123",
+    "abbr": "QC",
+    "name": "QC"
+   },
+   "home": {
+    "id": "9587121",
+    "abbr": "MC",
+    "name": "MC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800541",
+   "date": "2027-01-23",
+   "venue": "IBP Ice Center",
+   "time": "3:30 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587119",
+    "abbr": "KC",
+    "name": "KC"
+   },
+   "home": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800557",
+   "date": "2027-01-23",
+   "venue": "Young Arena",
+   "time": "4:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587116",
+    "abbr": "DM OAK",
+    "name": "DM OAK"
+   },
+   "home": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "final": false
+  },
+  {
+   "id": "45800443",
+   "date": "2027-01-24",
+   "venue": "Coral Ridge Ice Arena",
+   "time": "8:45 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587120",
+    "abbr": "LIN",
+    "name": "LIN"
+   },
+   "home": {
+    "id": "9587159",
+    "abbr": "IC",
+    "name": "IC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800494",
+   "date": "2027-01-24",
+   "venue": "Mason City Arena",
+   "time": "9:00 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587123",
+    "abbr": "QC",
+    "name": "QC"
+   },
+   "home": {
+    "id": "9587121",
+    "abbr": "MC",
+    "name": "MC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800542",
+   "date": "2027-01-24",
+   "venue": "IBP Ice Center",
+   "time": "11:30 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587119",
+    "abbr": "KC",
+    "name": "KC"
+   },
+   "home": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800361",
+   "date": "2027-01-27",
+   "venue": "ImOn Ice",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587159",
+    "abbr": "IC",
+    "name": "IC"
+   },
+   "home": {
+    "id": "9587113",
+    "abbr": "CR",
+    "name": "CR"
+   },
+   "final": false
+  },
+  {
+   "id": "45800444",
+   "date": "2027-01-29",
+   "venue": "Coral Ridge Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587123",
+    "abbr": "QC",
+    "name": "QC"
+   },
+   "home": {
+    "id": "9587159",
+    "abbr": "IC",
+    "name": "IC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800509",
+   "date": "2027-01-29",
+   "venue": "Liberty First Credit Union Arena",
+   "time": "5:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "home": {
+    "id": "9587122",
+    "abbr": "OJL",
+    "name": "OJL"
+   },
+   "final": false
+  },
+  {
+   "id": "45800558",
+   "date": "2027-01-29",
+   "venue": "Young Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "home": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "final": false
+  },
+  {
+   "id": "45800362",
+   "date": "2027-01-30",
+   "venue": "ImOn Ice",
+   "time": "10:00 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "home": {
+    "id": "9587113",
+    "abbr": "CR",
+    "name": "CR"
+   },
+   "final": false
+  },
+  {
+   "id": "45800379",
+   "date": "2027-01-30",
+   "venue": "RecPlex (Rink 2)",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587121",
+    "abbr": "MC",
+    "name": "MC"
+   },
+   "home": {
+    "id": "9587114",
+    "abbr": "DM CAP",
+    "name": "DM CAP"
+   },
+   "final": false
+  },
+  {
+   "id": "45800428",
+   "date": "2027-01-30",
+   "venue": "Sidner Ice Arena",
+   "time": "2:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "home": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "final": false
+  },
+  {
+   "id": "45800459",
+   "date": "2027-01-30",
+   "venue": "Kansas City Ice Center and Pavilion",
+   "time": "3:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587112",
+    "abbr": "BOJI",
+    "name": "BOJI"
+   },
+   "home": {
+    "id": "9587119",
+    "abbr": "KC",
+    "name": "KC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800477",
+   "date": "2027-01-30",
+   "venue": "Ice Box",
+   "time": "3:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587117",
+    "abbr": "DBQ",
+    "name": "DBQ"
+   },
+   "home": {
+    "id": "9587120",
+    "abbr": "LIN",
+    "name": "LIN"
+   },
+   "final": false
+  },
+  {
+   "id": "45800510",
+   "date": "2027-01-30",
+   "venue": "Liberty First Credit Union Arena",
+   "time": "1:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "home": {
+    "id": "9587122",
+    "abbr": "OJL",
+    "name": "OJL"
+   },
+   "final": false
+  },
+  {
+   "id": "45800363",
+   "date": "2027-01-31",
+   "venue": "ImOn Ice",
+   "time": "10:00 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "home": {
+    "id": "9587113",
+    "abbr": "CR",
+    "name": "CR"
+   },
+   "final": false
+  },
+  {
+   "id": "45800380",
+   "date": "2027-01-31",
+   "venue": "RecPlex (Rink 2)",
+   "time": "8:45 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587121",
+    "abbr": "MC",
+    "name": "MC"
+   },
+   "home": {
+    "id": "9587114",
+    "abbr": "DM CAP",
+    "name": "DM CAP"
+   },
+   "final": false
+  },
+  {
+   "id": "45800429",
+   "date": "2027-01-31",
+   "venue": "Sidner Ice Arena",
+   "time": "12:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "home": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "final": false
+  },
+  {
+   "id": "45800460",
+   "date": "2027-01-31",
+   "venue": "Kansas City Ice Center and Pavilion",
+   "time": "8:10 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587112",
+    "abbr": "BOJI",
+    "name": "BOJI"
+   },
+   "home": {
+    "id": "9587119",
+    "abbr": "KC",
+    "name": "KC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800478",
+   "date": "2027-01-31",
+   "venue": "Ice Box",
+   "time": "8:30 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587117",
+    "abbr": "DBQ",
+    "name": "DBQ"
+   },
+   "home": {
+    "id": "9587120",
+    "abbr": "LIN",
+    "name": "LIN"
+   },
+   "final": false
+  },
+  {
+   "id": "45800511",
+   "date": "2027-01-31",
+   "venue": "Liberty First Credit Union Arena",
+   "time": "10:00 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "home": {
+    "id": "9587122",
+    "abbr": "OJL",
+    "name": "OJL"
+   },
+   "final": false
+  },
+  {
+   "id": "45800364",
+   "date": "2027-02-03",
+   "venue": "ImOn Ice",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587116",
+    "abbr": "DM OAK",
+    "name": "DM OAK"
+   },
+   "home": {
+    "id": "9587113",
+    "abbr": "CR",
+    "name": "CR"
+   },
+   "final": false
+  },
+  {
+   "id": "45800414",
+   "date": "2027-02-04",
+   "venue": "Dubuque Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587123",
+    "abbr": "QC",
+    "name": "QC"
+   },
+   "home": {
+    "id": "9587117",
+    "abbr": "DBQ",
+    "name": "DBQ"
+   },
+   "final": false
+  },
+  {
+   "id": "45800400",
+   "date": "2027-02-05",
+   "venue": "RecPlex (Rink 1)",
+   "time": "5:30 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587119",
+    "abbr": "KC",
+    "name": "KC"
+   },
+   "home": {
+    "id": "9587116",
+    "abbr": "DM OAK",
+    "name": "DM OAK"
+   },
+   "final": false
+  },
+  {
+   "id": "45800543",
+   "date": "2027-02-05",
+   "venue": "IBP Ice Center",
+   "time": "7:30 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587120",
+    "abbr": "LIN",
+    "name": "LIN"
+   },
+   "home": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800350",
+   "date": "2027-02-06",
+   "venue": "Lakes Ice Arena",
+   "time": "2:30 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587121",
+    "abbr": "MC",
+    "name": "MC"
+   },
+   "home": {
+    "id": "9587112",
+    "abbr": "BOJI",
+    "name": "BOJI"
+   },
+   "final": false
+  },
+  {
+   "id": "45800415",
+   "date": "2027-02-06",
+   "venue": "Dubuque Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587119",
+    "abbr": "KC",
+    "name": "KC"
+   },
+   "home": {
+    "id": "9587117",
+    "abbr": "DBQ",
+    "name": "DBQ"
+   },
+   "final": false
+  },
+  {
+   "id": "45800445",
+   "date": "2027-02-06",
+   "venue": "Coral Ridge Ice Arena",
+   "time": "5:15 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587114",
+    "abbr": "DM CAP",
+    "name": "DM CAP"
+   },
+   "home": {
+    "id": "9587159",
+    "abbr": "IC",
+    "name": "IC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800544",
+   "date": "2027-02-06",
+   "venue": "IBP Ice Center",
+   "time": "3:30 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "home": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800559",
+   "date": "2027-02-06",
+   "venue": "Young Arena",
+   "time": "4:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587123",
+    "abbr": "QC",
+    "name": "QC"
+   },
+   "home": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "final": false
+  },
+  {
+   "id": "45800351",
+   "date": "2027-02-07",
+   "venue": "Lakes Ice Arena",
+   "time": "9:00 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587121",
+    "abbr": "MC",
+    "name": "MC"
+   },
+   "home": {
+    "id": "9587112",
+    "abbr": "BOJI",
+    "name": "BOJI"
+   },
+   "final": false
+  },
+  {
+   "id": "45800416",
+   "date": "2027-02-07",
+   "venue": "Dubuque Ice Arena",
+   "time": "9:30 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587119",
+    "abbr": "KC",
+    "name": "KC"
+   },
+   "home": {
+    "id": "9587117",
+    "abbr": "DBQ",
+    "name": "DBQ"
+   },
+   "final": false
+  },
+  {
+   "id": "45800430",
+   "date": "2027-02-07",
+   "venue": "Sidner Ice Arena",
+   "time": "12:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587122",
+    "abbr": "OJL",
+    "name": "OJL"
+   },
+   "home": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "final": false
+  },
+  {
+   "id": "45800446",
+   "date": "2027-02-07",
+   "venue": "Coral Ridge Ice Arena",
+   "time": "8:45 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587114",
+    "abbr": "DM CAP",
+    "name": "DM CAP"
+   },
+   "home": {
+    "id": "9587159",
+    "abbr": "IC",
+    "name": "IC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800560",
+   "date": "2027-02-07",
+   "venue": "Young Arena",
+   "time": "8:30 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587123",
+    "abbr": "QC",
+    "name": "QC"
+   },
+   "home": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "final": false
+  },
+  {
+   "id": "45800336",
+   "date": "2027-02-11",
+   "venue": "Ames/ISU Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587114",
+    "abbr": "DM CAP",
+    "name": "DM CAP"
+   },
+   "home": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "final": false
+  },
+  {
+   "id": "45800352",
+   "date": "2027-02-12",
+   "venue": "Lakes Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "home": {
+    "id": "9587112",
+    "abbr": "BOJI",
+    "name": "BOJI"
+   },
+   "final": false
+  },
+  {
+   "id": "45800365",
+   "date": "2027-02-12",
+   "venue": "ImOn Ice",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "home": {
+    "id": "9587113",
+    "abbr": "CR",
+    "name": "CR"
+   },
+   "final": false
+  },
+  {
+   "id": "45800526",
+   "date": "2027-02-12",
+   "venue": "The River's Edge",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587159",
+    "abbr": "IC",
+    "name": "IC"
+   },
+   "home": {
+    "id": "9587123",
+    "abbr": "QC",
+    "name": "QC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800431",
+   "date": "2027-02-13",
+   "venue": "Sidner Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587121",
+    "abbr": "MC",
+    "name": "MC"
+   },
+   "home": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "final": false
+  },
+  {
+   "id": "45800461",
+   "date": "2027-02-13",
+   "venue": "Kansas City Ice Center and Pavilion",
+   "time": "3:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587122",
+    "abbr": "OJL",
+    "name": "OJL"
+   },
+   "home": {
+    "id": "9587119",
+    "abbr": "KC",
+    "name": "KC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800479",
+   "date": "2027-02-13",
+   "venue": "Ice Box",
+   "time": "2:30 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587116",
+    "abbr": "DM OAK",
+    "name": "DM OAK"
+   },
+   "home": {
+    "id": "9587120",
+    "abbr": "LIN",
+    "name": "LIN"
+   },
+   "final": false
+  },
+  {
+   "id": "45800527",
+   "date": "2027-02-13",
+   "venue": "The River's Edge",
+   "time": "5:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587113",
+    "abbr": "CR",
+    "name": "CR"
+   },
+   "home": {
+    "id": "9587123",
+    "abbr": "QC",
+    "name": "QC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800545",
+   "date": "2027-02-13",
+   "venue": "IBP Ice Center",
+   "time": "3:30 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "home": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800561",
+   "date": "2027-02-13",
+   "venue": "Young Arena",
+   "time": "4:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587159",
+    "abbr": "IC",
+    "name": "IC"
+   },
+   "home": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "final": false
+  },
+  {
+   "id": "45800432",
+   "date": "2027-02-14",
+   "venue": "Sidner Ice Arena",
+   "time": "12:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587121",
+    "abbr": "MC",
+    "name": "MC"
+   },
+   "home": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "final": false
+  },
+  {
+   "id": "45800462",
+   "date": "2027-02-14",
+   "venue": "Kansas City Ice Center and Pavilion",
+   "time": "8:10 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587122",
+    "abbr": "OJL",
+    "name": "OJL"
+   },
+   "home": {
+    "id": "9587119",
+    "abbr": "KC",
+    "name": "KC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800480",
+   "date": "2027-02-14",
+   "venue": "Ice Box",
+   "time": "8:30 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587116",
+    "abbr": "DM OAK",
+    "name": "DM OAK"
+   },
+   "home": {
+    "id": "9587120",
+    "abbr": "LIN",
+    "name": "LIN"
+   },
+   "final": false
+  },
+  {
+   "id": "45800546",
+   "date": "2027-02-14",
+   "venue": "IBP Ice Center",
+   "time": "11:30 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "home": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800366",
+   "date": "2027-02-18",
+   "venue": "ImOn Ice",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587117",
+    "abbr": "DBQ",
+    "name": "DBQ"
+   },
+   "home": {
+    "id": "9587113",
+    "abbr": "CR",
+    "name": "CR"
+   },
+   "final": false
+  },
+  {
+   "id": "45800381",
+   "date": "2027-02-18",
+   "venue": "RecPlex (Rink 2)",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "home": {
+    "id": "9587114",
+    "abbr": "DM CAP",
+    "name": "DM CAP"
+   },
+   "final": false
+  },
+  {
+   "id": "45800447",
+   "date": "2027-02-19",
+   "venue": "Coral Ridge Ice Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "home": {
+    "id": "9587159",
+    "abbr": "IC",
+    "name": "IC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800512",
+   "date": "2027-02-19",
+   "venue": "Liberty First Credit Union Arena",
+   "time": "5:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587112",
+    "abbr": "BOJI",
+    "name": "BOJI"
+   },
+   "home": {
+    "id": "9587122",
+    "abbr": "OJL",
+    "name": "OJL"
+   },
+   "final": false
+  },
+  {
+   "id": "45800562",
+   "date": "2027-02-19",
+   "venue": "Young Arena",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "home": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "final": false
+  },
+  {
+   "id": "45800382",
+   "date": "2027-02-20",
+   "venue": "RecPlex (Rink 2)",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587120",
+    "abbr": "LIN",
+    "name": "LIN"
+   },
+   "home": {
+    "id": "9587114",
+    "abbr": "DM CAP",
+    "name": "DM CAP"
+   },
+   "final": false
+  },
+  {
+   "id": "45800448",
+   "date": "2027-02-20",
+   "venue": "Coral Ridge Ice Arena",
+   "time": "5:15 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "home": {
+    "id": "9587159",
+    "abbr": "IC",
+    "name": "IC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800463",
+   "date": "2027-02-20",
+   "venue": "Kansas City Ice Center and Pavilion",
+   "time": "1:20 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "home": {
+    "id": "9587119",
+    "abbr": "KC",
+    "name": "KC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800495",
+   "date": "2027-02-20",
+   "venue": "Mason City Arena",
+   "time": "1:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587116",
+    "abbr": "DM OAK",
+    "name": "DM OAK"
+   },
+   "home": {
+    "id": "9587121",
+    "abbr": "MC",
+    "name": "MC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800513",
+   "date": "2027-02-20",
+   "venue": "Liberty First Credit Union Arena",
+   "time": "1:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587112",
+    "abbr": "BOJI",
+    "name": "BOJI"
+   },
+   "home": {
+    "id": "9587122",
+    "abbr": "OJL",
+    "name": "OJL"
+   },
+   "final": false
+  },
+  {
+   "id": "45800528",
+   "date": "2027-02-20",
+   "venue": "The River's Edge",
+   "time": "5:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "home": {
+    "id": "9587123",
+    "abbr": "QC",
+    "name": "QC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800367",
+   "date": "2027-02-21",
+   "venue": "ImOn Ice",
+   "time": "10:00 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587118",
+    "abbr": "FRE",
+    "name": "FRE"
+   },
+   "home": {
+    "id": "9587113",
+    "abbr": "CR",
+    "name": "CR"
+   },
+   "final": false
+  },
+  {
+   "id": "45800383",
+   "date": "2027-02-21",
+   "venue": "RecPlex (Rink 2)",
+   "time": "8:45 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587120",
+    "abbr": "LIN",
+    "name": "LIN"
+   },
+   "home": {
+    "id": "9587114",
+    "abbr": "DM CAP",
+    "name": "DM CAP"
+   },
+   "final": false
+  },
+  {
+   "id": "45800464",
+   "date": "2027-02-21",
+   "venue": "Kansas City Ice Center and Pavilion",
+   "time": "8:10 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587111",
+    "abbr": "AMES",
+    "name": "AMES"
+   },
+   "home": {
+    "id": "9587119",
+    "abbr": "KC",
+    "name": "KC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800497",
+   "date": "2027-02-21",
+   "venue": "Mason City Arena",
+   "time": "9:00 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587116",
+    "abbr": "DM OAK",
+    "name": "DM OAK"
+   },
+   "home": {
+    "id": "9587121",
+    "abbr": "MC",
+    "name": "MC"
+   },
+   "final": false
+  },
+  {
+   "id": "45800529",
+   "date": "2027-02-21",
+   "venue": "The River's Edge",
+   "time": "9:00 AM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587124",
+    "abbr": "SC",
+    "name": "SC"
+   },
+   "home": {
+    "id": "9587123",
+    "abbr": "QC",
+    "name": "QC"
+   },
+   "final": false
+  }
+ ]
+}

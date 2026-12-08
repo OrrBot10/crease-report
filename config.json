@@ -1,14 +1,7 @@
 {
   "season": "2026-27",
-  "leagueInstance": 232142,
-  "subseason": 965665,
   "seasonStart": "2026-10-01",
   "seasonEnd": "2027-03-15",
-  "focusGoalie": "Brenden Orr",
-  "focusTeam": "QC",
-  "focusTeamName": "Quad City Jr Storm",
-  "focusTabLabel": "Orr #64",
-  "focusPhotoUrl": "https://cdn2.sportngin.com/attachments/roster_player_info/0b1f-221180459/_64_Orr_large.jpg",
   "teamLogo": "img/jr-storm.png",
   "weights": {
     "adjSave": 0.55,
@@ -29,5 +22,30 @@
   "gsaxPriorGames": 2,
   "resultsPriorGames": 2,
   "overtimeWinShare": 0.6,
-  "focusPhotoFile": "assets/focus-photo.enc.json"
+  "divisions": {
+    "varsity": {
+      "label": "Varsity",
+      "leagueInstance": 232142,
+      "subseason": 965665,
+      "focusGoalie": "Brenden Orr",
+      "focusTeam": "QC",
+      "focusTeamName": "Quad City Jr Storm",
+      "focusTabLabel": "Orr #64",
+      "focusPhotoUrl": "https://cdn2.sportngin.com/attachments/roster_player_info/0b1f-221180459/_64_Orr_large.jpg",
+      "focusPhotoFile": "assets/focus-photo-varsity.enc.json",
+      "focusTeamShort": "Storm"
+    },
+    "jv": {
+      "label": "JV",
+      "leagueInstance": 232143,
+      "subseason": 965666,
+      "focusGoalie": "Joel Osmun",
+      "focusTeam": "QC",
+      "focusTeamName": "Quad City Jr Storm JV",
+      "focusTeamShort": "Storm JV",
+      "focusTabLabel": "Osmun #32",
+      "teamSuffix": "JV",
+      "focusPhotoUrl": "https://cdn4.sportngin.com/attachments/roster_player_info/d45a-221181035/_32_Osmun_large.jpg"
+    }
+  }
 }

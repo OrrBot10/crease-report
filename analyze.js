@@ -2,14 +2,24 @@
 // and writes public/data.js for the web app.
 const fs = require('fs');
 const path = require('path');
-const config = require('./config.json');
+const config = require('./division').fromArgs();
 const W = config.weights;
-const REG_MIN = 51; // MWHSL regulation: three 17-minute periods
 
-const { games: allGames, scrapedAt } = require('./data/games.json');
+const { games: allGames, scrapedAt } = JSON.parse(fs.readFileSync(path.join(config.dataDir, 'games.json'), 'utf8'));
 const finals = allGames.filter((g) => g.final && g.goalies.length);
+// Regulation length, read from the box scores: varsity plays three 17-minute
+// periods, and JV may differ. Uses the most common total for games without overtime.
+const REG_MIN = (() => {
+  const counts = {};
+  for (const g of finals) if (!g.ot && !g.so) for (const t of [g.home.id, g.away.id]) {
+    const m = Math.round(g.goalies.filter((x) => x.teamId === t).reduce((s, x) => s + x.min, 0));
+    if (m > 0) counts[m] = (counts[m] || 0) + 1;
+  }
+  const best = Object.entries(counts).sort((a, b) => b[1] - a[1])[0];
+  return best ? Number(best[0]) : 51;
+})();
 // Goal scorers and skater points (git-ignored; written by scrape.js).
-const detailFile = path.join(__dirname, 'data', 'box-details.json');
+const detailFile = path.join(config.dataDir, 'box-details.json');
 const details = fs.existsSync(detailFile) ? JSON.parse(fs.readFileSync(detailFile, 'utf8')) : {};
 
 // ---------- helpers ----------
@@ -30,8 +40,13 @@ const goalieKey = (teamId, name) => `${teamId}:${name.toLowerCase()}`;
 
 // Team list from every game on the schedule.
 const teams = {};
+// JV box scores add "JV" to every team; the whole page is one division, so drop it.
+const suffix = config.teamSuffix ? new RegExp('\\s*' + config.teamSuffix + '$') : null;
+const clean = (s) => (suffix ? s.replace(suffix, '') : s);
 for (const g of allGames)
-  for (const t of [g.home, g.away]) if (t.id && !teams[t.id]) teams[t.id] = { id: t.id, abbr: t.abbr, name: t.name };
+  for (const t of [g.home, g.away]) if (t.id && !teams[t.id] && t.name !== t.abbr) teams[t.id] = { id: t.id, abbr: clean(t.abbr), name: clean(t.name) };
+for (const g of allGames) // teams seen only on the schedule page
+  for (const t of [g.home, g.away]) if (t.id && !teams[t.id]) teams[t.id] = { id: t.id, abbr: clean(t.abbr), name: clean(t.name) };
 
 // ---------- core model on a set of final games ----------
 function analyze(games) {
@@ -245,7 +260,7 @@ function analyze(games) {
   q.sort((a, b) => b.score - a.score).forEach((g, i) => (g.rank = i + 1));
   goalies.sort((a, b) => (a.rank || 999) - (b.rank || 999) || b.min - a.min);
 
-  return { lg: { sv: lgSv, sh: lgSh, goalsPerGame: mu, shotsPerGame: shotMu, games: games.length }, teams: teamRows, goalies, apps };
+  return { lg: { sv: lgSv, sh: lgSh, goalsPerGame: mu, shotsPerGame: shotMu, games: games.length, regMin: REG_MIN }, teams: teamRows, goalies, apps };
 }
 
 // ---------- week-by-week snapshots ----------
@@ -266,23 +281,6 @@ snapshots.forEach((s, i) => {
   for (const t of s.teams) (teamHistory[t.id] ||= Array(weeks.length).fill(null))[i] = { rank: t.rank, score: t.score };
 });
 
-// Each week's games measured with the full-season model (better opponent estimates).
-const weekly = weeks.map((w) => {
-  const a = current.apps.filter((x) => weekKey(x.date) === w.key);
-  const byKey = {};
-  for (const x of a) (byKey[x.key] ||= []).push(x);
-  const rows = Object.values(byKey).map((list) => {
-    const shots = sum(list, (x) => x.shots), ga = sum(list, (x) => x.ga), xga = sum(list, (x) => x.xga);
-    return {
-      key: list[0].key, name: list[0].name, teamAbbr: list[0].teamAbbr, gp: list.filter((x) => x.min >= 1).length,
-      min: sum(list, (x) => x.min), shots, ga, saves: shots - ga, svPct: shots ? (shots - ga) / shots : null,
-      xga, gsax: xga - ga, record: list.map((x) => x.decision).filter(Boolean).join(' '),
-      games: list.map((x) => ({ date: x.date, opp: x.oppAbbr, oppRank: x.oppRank, home: x.home, score: x.score, decision: x.decision, shots: x.shots, ga: x.ga, saves: x.saves, gsax: x.gsax })),
-    };
-  }).filter((r) => r.min > 0).sort((a, b) => b.gsax - a.gsax);
-  const games = finals.filter((g) => weekKey(g.date) === w.key).map((g) => ({ date: g.date, away: g.away.abbr, home: g.home.abbr, as: g.away.score, hs: g.home.score, ot: g.ot, so: g.so }));
-  return { ...w, goalies: rows, games };
-});
 
 // Focus goalie match: site spells it "Brenden", so match by last name + team.
 const [first, ...rest] = config.focusGoalie.split(' ');
@@ -311,7 +309,8 @@ const boxGames = finals.map((g) => {
 
 const out = {
   generatedAt: new Date().toISOString(), scrapedAt, season: config.season, weights: W, config,
-  league: current.lg, weeks, weekly,
+  division: config.division, divisions: require('./division').names.map((n) => ({ id: n, label: require('./division')(n).label })),
+  league: current.lg, weeks,
   // Full rankings as they stood after each week, for the "as of" picker.
   snapshots: snapshots.map((s) => ({
     goalies: s.goalies.filter((g) => g.rank).map((g) => ({ key: g.key, rank: g.rank, score: g.score, gp: g.gp, min: g.min, svPct: g.svPct, adjSvPct: g.adjSvPct, gsax: g.gsax, gsaxPerGame: g.gsaxPerGame, gaa: g.gaa, workloadGaa: g.workloadGaa, shotsPerGame: g.shotsPerGame, oppOffense: g.oppOffense, oppStrength: g.oppStrength, w: g.w, l: g.l, otl: g.otl })),
@@ -325,7 +324,7 @@ const out = {
   games: boxGames,
 };
 require('./publish')(out).then(() => {
-  console.log(`Analyzed ${finals.length} games over ${weeks.length} weeks: ${out.teams.length} teams, ${out.goalies.filter((g) => g.rank).length} ranked goalies.`);
+  console.log(`${config.label}: analyzed ${finals.length} games over ${weeks.length} weeks: ${out.teams.length} teams, ${out.goalies.filter((g) => g.rank).length} ranked goalies.`);
   if (focus) console.log(`${focus.name} (${focus.teamAbbr}): rank ${focus.rank || 'unranked'}, sv% ${focus.svPct?.toFixed(3)}, adj sv% ${focus.adjSvPct?.toFixed(3)}, GSAx ${focus.gsax.toFixed(1)}`);
 }).catch((e) => {
   console.error(e.message);

@@ -4,8 +4,8 @@
   "description": "MWHSL goalie and team power rankings",
   "scripts": {
     "update": "node scrape.js && node analyze.js",
-    "scrape": "node scrape.js",
-    "analyze": "node analyze.js",
+    "scrape": "node scrape.js varsity && node scrape.js jv",
+    "analyze": "node analyze.js varsity && node analyze.js jv",
     "start": "node serve.js",
     "set-photo": "node set-photo.js"
   },

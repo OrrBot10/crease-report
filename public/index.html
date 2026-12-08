@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Crease Report</title>
   <link rel="icon" href="img/jr-storm.png">
-  <link rel="stylesheet" href="styles.css?v=a2ce911c90">
+  <link rel="stylesheet" href="styles.css?v=4bdb4cf925">
 </head>
 <body class="locked">
   <header class="top">
@@ -14,9 +14,10 @@
         <img class="logo" src="img/jr-storm.png" alt="Quad City Junior Storm logo">
         <div>
         <h1>Crease <span>Report</span></h1>
-        <p class="sub">Midwest High School Hockey League · <span id="season"></span> varsity goalies, adjusted for who they played</p>
+        <p class="sub">Midwest High School Hockey League · <span id="season"></span> <span id="divname"></span> · teams and goalies, adjusted for who they played</p>
         </div>
       </div>
+      <div class="div-toggle" id="divToggle" role="group" aria-label="Division"></div>
       <label class="picker"><span class="desk">Rankings as of</span>
         <select id="week"></select>
       </label>
@@ -37,29 +38,24 @@
     <section id="spotlight" class="spotlight"></section>
 
     <nav class="tabs" role="tablist">
-      <button data-tab="goalies" class="on" data-full="Goalie rankings" data-short="Goalies">Goalie rankings</button>
-      <button data-tab="weekend" data-full="Weekend" data-short="Weekend">Weekend</button>
-      <button data-tab="teams" data-full="League Power Rankings" data-short="League">League Power Rankings</button>
+      <button data-tab="storm" class="on" data-full="Team Power Rankings" data-short="Team">Team Power Rankings</button>
+      <button data-tab="opp" data-full="Scouting Report" data-short="Scouting">Scouting Report</button>
+      <button data-tab="goalies" data-full="Goalies" data-short="Goalies">Goalies</button>
       <button data-tab="focus" id="focusTab" data-full="Spotlight" data-short="Spotlight">Spotlight</button>
-      <button data-tab="storm" data-full="Jr Storm" data-short="Storm">Jr Storm</button>
-      <button data-tab="opp" data-full="Next Opponent" data-short="Next">Next Opponent</button>
-      <button data-tab="how" data-full="How it works" data-short="How">How it works</button>
+      <button data-tab="teams" data-full="League Power Rankings" data-short="League">League Power Rankings</button>
     </nav>
 
-    <section id="tab-goalies" class="tab"></section>
-    <section id="tab-weekend" class="tab" hidden></section>
-    <section id="tab-teams" class="tab" hidden></section>
-    <section id="tab-focus" class="tab" hidden></section>
-    <section id="tab-storm" class="tab" hidden></section>
+    <section id="tab-storm" class="tab"></section>
     <section id="tab-opp" class="tab" hidden></section>
+    <section id="tab-goalies" class="tab" hidden></section>
+    <section id="tab-focus" class="tab" hidden></section>
+    <section id="tab-teams" class="tab" hidden></section>
     <section id="tab-how" class="tab" hidden></section>
 
     <footer id="foot"></footer>
   </main>
   <div id="tip" class="tip" hidden></div>
-
-  <script src="data.js?v=a2ce911c90"></script>
-  <script src="teams.js?v=a2ce911c90"></script>
-  <script src="gate.js?v=a2ce911c90" id="gate-script"></script>
+  <script src="teams.js?v=4bdb4cf925"></script>
+  <script src="gate.js?v=4bdb4cf925" id="gate-script"></script>
 </body>
 </html>
