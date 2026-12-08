@@ -503,3 +503,7 @@ body.locked .top .sub, body.locked .div-toggle { visibility: hidden; }
   .tabs button + button { box-shadow: inset 1px 0 0 var(--line); }
   .tabs button small { font-size: 9.5px; }
 }
+/* menu: 20% more room around the two-line labels */
+@media (max-width: 640px) {
+  .tabs button { padding-top: 9.6px; padding-bottom: 8.4px; gap: 2px; line-height: 1.2; }
+}
