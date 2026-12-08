@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-08T02:53:39.262Z",
+ "scrapedAt": "2026-12-08T03:01:05.993Z",
  "games": [
   {
    "id": "45800076",
@@ -907,6 +907,16 @@
      "shots": 37,
      "ga": 3,
      "saves": 34
+    },
+    {
+     "teamId": "9587104",
+     "playerId": "79539504",
+     "name": "Joel Osmun",
+     "number": "32",
+     "min": 0,
+     "shots": 1,
+     "ga": 0,
+     "saves": 1
     },
     {
      "teamId": "9587104",
