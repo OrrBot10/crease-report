@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-08T22:16:15.467Z",
+ "scrapedAt": "2026-12-10T01:23:09.823Z",
  "games": [
   {
    "id": "45800076",
@@ -8306,8 +8306,8 @@
      "name": "Christopher Surine",
      "number": "30",
      "min": 51,
-     "shots": 63,
-     "ga": 7,
+     "shots": 64,
+     "ga": 8,
      "saves": 56
     },
     {
@@ -8931,20 +8931,20 @@
      "playerId": "79535749",
      "name": "Christopher Surine",
      "number": "30",
-     "min": 25,
-     "shots": 79,
-     "ga": 11,
-     "saves": 68
+     "min": 38,
+     "shots": 66,
+     "ga": 8,
+     "saves": 58
     },
     {
      "teamId": "9587162",
      "playerId": "79535751",
      "name": "Corbin Sartori",
      "number": "39",
-     "min": 26,
-     "shots": 0,
-     "ga": 0,
-     "saves": 0
+     "min": 13,
+     "shots": 13,
+     "ga": 3,
+     "saves": 10
     },
     {
      "teamId": "9587105",
@@ -9410,17 +9410,16 @@
    "id": "45800169",
    "date": "2026-12-11",
    "venue": "RecPlex (Rink 1)",
-   "time": "7:30 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587094",
     "abbr": "BOJI",
-    "name": "BOJI"
+    "name": "Boji"
    },
    "home": {
     "id": "9587097",
-    "abbr": "DM OAK",
-    "name": "DM OAK"
+    "abbr": "OAKS",
+    "name": "DM Oak Leafs"
    },
    "final": false
   },
@@ -9428,17 +9427,16 @@
    "id": "45800170",
    "date": "2026-12-11",
    "venue": "Ames/ISU Ice Arena",
-   "time": "8:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587096",
-    "abbr": "DM CAP",
-    "name": "DM CAP"
+    "abbr": "CAP",
+    "name": "DM Caps"
    },
    "home": {
     "id": "9587093",
     "abbr": "AMES",
-    "name": "AMES"
+    "name": "Ames"
    },
    "final": false
   },
@@ -9446,17 +9444,16 @@
    "id": "45800171",
    "date": "2026-12-11",
    "venue": "ImOn Ice",
-   "time": "8:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587100",
     "abbr": "KC",
-    "name": "KC"
+    "name": "Kansas City"
    },
    "home": {
     "id": "9587095",
     "abbr": "CR",
-    "name": "CR"
+    "name": "Cedar Rapids"
    },
    "final": false
   },
@@ -9464,17 +9461,16 @@
    "id": "45800172",
    "date": "2026-12-11",
    "venue": "Coral Ridge Ice Arena",
-   "time": "8:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587102",
     "abbr": "MC",
-    "name": "MC"
+    "name": "Mason City"
    },
    "home": {
     "id": "9587162",
     "abbr": "IC",
-    "name": "IC"
+    "name": "Iowa City"
    },
    "final": false
   },
