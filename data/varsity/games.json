@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-11T04:16:42.407Z",
+ "scrapedAt": "2026-12-12T04:01:07.742Z",
  "games": [
   {
    "id": "45800076",
@@ -9456,7 +9456,7 @@
      "playerId": "79538910",
      "name": "Dario Marez",
      "number": "68",
-     "min": 50,
+     "min": 51,
      "shots": 26,
      "ga": 2,
      "saves": 24
@@ -9466,7 +9466,7 @@
      "playerId": "79057373",
      "name": "Matthew Travis",
      "number": "1",
-     "min": 50,
+     "min": 51,
      "shots": 29,
      "ga": 7,
      "saves": 22
@@ -9578,24 +9578,108 @@
    "id": "45800169",
    "date": "2026-12-11",
    "venue": "RecPlex (Rink 1)",
-   "status": "",
+   "status": "Final",
    "away": {
     "id": "9587094",
     "abbr": "BOJI",
-    "name": "Boji"
+    "name": "Boji",
+    "score": 0
    },
    "home": {
     "id": "9587097",
     "abbr": "OAKS",
-    "name": "DM Oak Leafs"
+    "name": "DM Oak Leafs",
+    "score": 8
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      3,
+      3,
+      2
+     ]
+    },
+    "shots": {
+     "away": [
+      12,
+      7,
+      7,
+      26
+     ],
+     "home": [
+      4,
+      13,
+      7,
+      24
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      4
+     ],
+     "home": [
+      2,
+      4
+     ]
+    },
+    "pim": {
+     "away": [
+      12,
+      6
+     ],
+     "home": [
+      8,
+      4
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587094",
+     "playerId": "79057364",
+     "name": "Karter Wulf",
+     "number": "35",
+     "min": 51,
+     "shots": 24,
+     "ga": 8,
+     "saves": 16
+    },
+    {
+     "teamId": "9587097",
+     "playerId": "79057555",
+     "name": "Zachary Lunders",
+     "number": "30",
+     "min": 51,
+     "shots": 26,
+     "ga": 0,
+     "saves": 26
+    }
+   ]
   },
   {
    "id": "45800170",
    "date": "2026-12-11",
-   "venue": "Ames/ISU Ice Arena",
-   "status": "",
+   "venue": "Ames",
+   "status": "In Progress",
    "away": {
     "id": "9587096",
     "abbr": "CAP",
@@ -9612,35 +9696,203 @@
    "id": "45800171",
    "date": "2026-12-11",
    "venue": "ImOn Ice",
-   "status": "",
+   "status": "Final",
    "away": {
     "id": "9587100",
     "abbr": "KC",
-    "name": "Kansas City"
+    "name": "Kansas City",
+    "score": 4
    },
    "home": {
     "id": "9587095",
     "abbr": "CR",
-    "name": "Cedar Rapids"
+    "name": "Cedar Rapids",
+    "score": 1
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      2,
+      1,
+      1
+     ],
+     "home": [
+      1,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      10,
+      9,
+      5,
+      24
+     ],
+     "home": [
+      12,
+      3,
+      4,
+      19
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      2
+     ],
+     "home": [
+      0,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      4,
+      2
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587100",
+     "playerId": "79057317",
+     "name": "Kamden Kruggel",
+     "number": "35",
+     "min": 51,
+     "shots": 19,
+     "ga": 1,
+     "saves": 18
+    },
+    {
+     "teamId": "9587095",
+     "playerId": "79539884",
+     "name": "Roman Carter",
+     "number": "35",
+     "min": 51,
+     "shots": 23,
+     "ga": 3,
+     "saves": 20
+    }
+   ]
   },
   {
    "id": "45800172",
    "date": "2026-12-11",
    "venue": "Coral Ridge Ice Arena",
-   "status": "",
+   "status": "Final",
    "away": {
     "id": "9587102",
     "abbr": "MC",
-    "name": "Mason City"
+    "name": "Mason City",
+    "score": 7
    },
    "home": {
     "id": "9587162",
     "abbr": "IC",
-    "name": "Iowa City"
+    "name": "Iowa City",
+    "score": 0
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      3,
+      3
+     ],
+     "home": [
+      0,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      13,
+      10,
+      15,
+      38
+     ],
+     "home": [
+      3,
+      0,
+      4,
+      7
+     ]
+    },
+    "pp": {
+     "away": [
+      3,
+      3
+     ],
+     "home": [
+      0,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      10,
+      5
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587102",
+     "playerId": "79057657",
+     "name": "Alex Mckibben",
+     "number": "1",
+     "min": 51,
+     "shots": 7,
+     "ga": 0,
+     "saves": 7
+    },
+    {
+     "teamId": "9587162",
+     "playerId": "79535749",
+     "name": "Christopher Surine",
+     "number": "30",
+     "min": 51,
+     "shots": 38,
+     "ga": 7,
+     "saves": 31
+    }
+   ]
   },
   {
    "id": "45800173",
@@ -9765,17 +10017,16 @@
    "id": "45800180",
    "date": "2026-12-13",
    "venue": "Ames/ISU Ice Arena",
-   "time": "11:00 AM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587101",
     "abbr": "LIN",
-    "name": "LIN"
+    "name": "Lincoln"
    },
    "home": {
     "id": "9587093",
     "abbr": "AMES",
-    "name": "AMES"
+    "name": "Ames"
    },
    "final": false
   },
@@ -9783,17 +10034,16 @@
    "id": "45800181",
    "date": "2026-12-13",
    "venue": "Dubuque Ice Arena",
-   "time": "11:30 AM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587096",
-    "abbr": "DM CAP",
-    "name": "DM CAP"
+    "abbr": "CAP",
+    "name": "DM Caps"
    },
    "home": {
     "id": "9587098",
     "abbr": "DBQ",
-    "name": "DBQ"
+    "name": "Dubuque"
    },
    "final": false
   },
@@ -9801,17 +10051,16 @@
    "id": "45800182",
    "date": "2026-12-13",
    "venue": "Young Arena",
-   "time": "12:30 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587094",
     "abbr": "BOJI",
-    "name": "BOJI"
+    "name": "Boji"
    },
    "home": {
     "id": "9587106",
     "abbr": "WAT",
-    "name": "WAT"
+    "name": "Waterloo"
    },
    "final": false
   },
@@ -9819,17 +10068,16 @@
    "id": "45800183",
    "date": "2026-12-13",
    "venue": "Sidner Ice Arena",
-   "time": "2:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587104",
     "abbr": "QC",
-    "name": "QC"
+    "name": "Quad City"
    },
    "home": {
     "id": "9587099",
     "abbr": "FRE",
-    "name": "FRE"
+    "name": "Fremont"
    },
    "final": false
   },
