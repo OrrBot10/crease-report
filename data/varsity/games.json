@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-12T04:01:07.742Z",
+ "scrapedAt": "2026-12-12T20:58:15.218Z",
  "games": [
   {
    "id": "45800076",
@@ -9679,18 +9679,102 @@
    "id": "45800170",
    "date": "2026-12-11",
    "venue": "Ames",
-   "status": "In Progress",
+   "status": "Final",
    "away": {
     "id": "9587096",
     "abbr": "CAP",
-    "name": "DM Caps"
+    "name": "DM Caps",
+    "score": 5
    },
    "home": {
     "id": "9587093",
     "abbr": "AMES",
-    "name": "Ames"
+    "name": "Ames",
+    "score": 3
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      2,
+      1,
+      2
+     ],
+     "home": [
+      1,
+      1,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      7,
+      8,
+      5,
+      20
+     ],
+     "home": [
+      10,
+      6,
+      7,
+      23
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      2
+     ],
+     "home": [
+      2,
+      5
+     ]
+    },
+    "pim": {
+     "away": [
+      10,
+      5
+     ],
+     "home": [
+      4,
+      2
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587096",
+     "playerId": "79057583",
+     "name": "Kenley Bouma",
+     "number": "35",
+     "min": 51,
+     "shots": 22,
+     "ga": 2,
+     "saves": 20
+    },
+    {
+     "teamId": "9587093",
+     "playerId": "79496227",
+     "name": "Jace Hamilton",
+     "number": "35",
+     "min": 51,
+     "shots": 19,
+     "ga": 4,
+     "saves": 15
+    }
+   ]
   },
   {
    "id": "45800171",
@@ -9898,24 +9982,108 @@
    "id": "45800173",
    "date": "2026-12-12",
    "venue": "RecPlex (Rink 1)",
-   "status": "",
+   "status": "Final",
    "away": {
     "id": "9587094",
     "abbr": "BOJI",
-    "name": "Boji"
+    "name": "Boji",
+    "score": 1
    },
    "home": {
     "id": "9587097",
     "abbr": "OAKS",
-    "name": "DM Oak Leafs"
+    "name": "DM Oak Leafs",
+    "score": 11
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      1,
+      0
+     ],
+     "home": [
+      3,
+      2,
+      6
+     ]
+    },
+    "shots": {
+     "away": [
+      5,
+      14,
+      1,
+      20
+     ],
+     "home": [
+      18,
+      10,
+      10,
+      38
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      4
+     ],
+     "home": [
+      0,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      8,
+      4
+     ],
+     "home": [
+      8,
+      4
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587094",
+     "playerId": "79057364",
+     "name": "Karter Wulf",
+     "number": "35",
+     "min": 51,
+     "shots": 38,
+     "ga": 11,
+     "saves": 27
+    },
+    {
+     "teamId": "9587097",
+     "playerId": "79057555",
+     "name": "Zachary Lunders",
+     "number": "30",
+     "min": 51,
+     "shots": 20,
+     "ga": 1,
+     "saves": 19
+    }
+   ]
   },
   {
    "id": "45800174",
    "date": "2026-12-12",
    "venue": "IBP Ice Center",
-   "status": "",
+   "status": "In Progress",
    "away": {
     "id": "9587103",
     "abbr": "OJL",
@@ -9932,18 +10100,102 @@
    "id": "45800175",
    "date": "2026-12-12",
    "venue": "ImOn Ice",
-   "status": "",
+   "status": "Final",
    "away": {
     "id": "9587100",
     "abbr": "KC",
-    "name": "Kansas City"
+    "name": "Kansas City",
+    "score": 5
    },
    "home": {
     "id": "9587095",
     "abbr": "CR",
-    "name": "Cedar Rapids"
+    "name": "Cedar Rapids",
+    "score": 1
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      2,
+      2
+     ],
+     "home": [
+      1,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      11,
+      6,
+      6,
+      23
+     ],
+     "home": [
+      4,
+      5,
+      6,
+      15
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      0
+     ],
+     "home": [
+      0,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      18,
+      5
+     ],
+     "home": [
+      2,
+      1
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587100",
+     "playerId": "79057591",
+     "name": "Mack Pinney",
+     "number": "33",
+     "min": 51,
+     "shots": 15,
+     "ga": 1,
+     "saves": 14
+    },
+    {
+     "teamId": "9587095",
+     "playerId": "79539884",
+     "name": "Roman Carter",
+     "number": "35",
+     "min": 51,
+     "shots": 22,
+     "ga": 4,
+     "saves": 18
+    }
+   ]
   },
   {
    "id": "45800176",

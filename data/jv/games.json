@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-12T04:01:24.155Z",
+ "scrapedAt": "2026-12-12T20:58:30.800Z",
  "games": [
   {
    "id": "45800353",
@@ -10058,35 +10058,203 @@
    "id": "45800358",
    "date": "2026-12-12",
    "venue": "ImOn Ice",
-   "status": "",
+   "status": "Final",
    "away": {
     "id": "9587119",
     "abbr": "KCJV",
-    "name": "Kansas City JV"
+    "name": "Kansas City JV",
+    "score": 4
    },
    "home": {
     "id": "9587113",
     "abbr": "CRJV",
-    "name": "Cedar Rapids JV"
+    "name": "Cedar Rapids JV",
+    "score": 1
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      2,
+      1
+     ],
+     "home": [
+      0,
+      0,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      14,
+      17,
+      11,
+      42
+     ],
+     "home": [
+      5,
+      4,
+      8,
+      17
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      2
+     ],
+     "home": [
+      0,
+      0
+     ]
+    },
+    "pim": {
+     "away": [
+      2,
+      1
+     ],
+     "home": [
+      6,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587119",
+     "playerId": "79057886",
+     "name": "Caleb Grover",
+     "number": "1",
+     "min": 45,
+     "shots": 17,
+     "ga": 1,
+     "saves": 16
+    },
+    {
+     "teamId": "9587113",
+     "playerId": "79535544",
+     "name": "Brayden Wahl",
+     "number": "1",
+     "min": 45,
+     "shots": 42,
+     "ga": 4,
+     "saves": 38
+    }
+   ]
   },
   {
    "id": "45800394",
    "date": "2026-12-12",
    "venue": "RecPlex (Rink 1)",
-   "status": "",
+   "status": "Final",
    "away": {
     "id": "9587112",
     "abbr": "BOJIJV",
-    "name": "Boji JV"
+    "name": "Boji JV",
+    "score": 0
    },
    "home": {
     "id": "9587116",
     "abbr": "OAKJV",
-    "name": "DM Oak Leafs JV"
+    "name": "DM Oak Leafs JV",
+    "score": 9
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      3,
+      5,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      8,
+      0,
+      7,
+      15
+     ],
+     "home": [
+      28,
+      5,
+      11,
+      44
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      2
+     ],
+     "home": [
+      2,
+      4
+     ]
+    },
+    "pim": {
+     "away": [
+      20,
+      6
+     ],
+     "home": [
+      6,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587112",
+     "playerId": "79057855",
+     "name": "Karter Wulf",
+     "number": "35",
+     "min": 45,
+     "shots": 44,
+     "ga": 9,
+     "saves": 35
+    },
+    {
+     "teamId": "9587116",
+     "playerId": "79057825",
+     "name": "Ryan Jobgen",
+     "number": "1",
+     "min": 45,
+     "shots": 15,
+     "ga": 0,
+     "saves": 15
+    }
+   ]
   },
   {
    "id": "45800404",
