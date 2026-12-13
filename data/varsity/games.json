@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-12T20:58:15.218Z",
+ "scrapedAt": "2026-12-13T02:39:16.850Z",
  "games": [
   {
    "id": "45800076",
@@ -10083,18 +10083,102 @@
    "id": "45800174",
    "date": "2026-12-12",
    "venue": "IBP Ice Center",
-   "status": "In Progress",
+   "status": "Final",
    "away": {
     "id": "9587103",
     "abbr": "OJL",
-    "name": "Omaha"
+    "name": "Omaha",
+    "score": 4
    },
    "home": {
     "id": "9587105",
     "abbr": "SC",
-    "name": "Sioux City"
+    "name": "Sioux City",
+    "score": 0
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      3,
+      1
+     ],
+     "home": [
+      0,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      14,
+      27,
+      19,
+      60
+     ],
+     "home": [
+      8,
+      5,
+      6,
+      19
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      3
+     ],
+     "home": [
+      0,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      4,
+      2
+     ],
+     "home": [
+      6,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587103",
+     "playerId": "79538910",
+     "name": "Dario Marez",
+     "number": "68",
+     "min": 51,
+     "shots": 19,
+     "ga": 0,
+     "saves": 19
+    },
+    {
+     "teamId": "9587105",
+     "playerId": "79057349",
+     "name": "Brayson Bergh",
+     "number": "10",
+     "min": 51,
+     "shots": 60,
+     "ga": 4,
+     "saves": 56
+    }
+   ]
   },
   {
    "id": "45800175",
@@ -10201,24 +10285,108 @@
    "id": "45800176",
    "date": "2026-12-12",
    "venue": "Coral Ridge Ice Arena",
-   "status": "",
+   "status": "Final",
    "away": {
     "id": "9587102",
     "abbr": "MC",
-    "name": "Mason City"
+    "name": "Mason City",
+    "score": 7
    },
    "home": {
     "id": "9587162",
     "abbr": "IC",
-    "name": "Iowa City"
+    "name": "Iowa City",
+    "score": 1
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      2,
+      1,
+      4
+     ],
+     "home": [
+      0,
+      0,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      15,
+      16,
+      19,
+      50
+     ],
+     "home": [
+      0,
+      12,
+      15,
+      27
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      1
+     ],
+     "home": [
+      1,
+      11
+     ]
+    },
+    "pim": {
+     "away": [
+      42,
+      13
+     ],
+     "home": [
+      6,
+      3
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587102",
+     "playerId": "79057356",
+     "name": "Jarrett Servantez",
+     "number": "35",
+     "min": 51,
+     "shots": 27,
+     "ga": 1,
+     "saves": 26
+    },
+    {
+     "teamId": "9587162",
+     "playerId": "79535749",
+     "name": "Christopher Surine",
+     "number": "30",
+     "min": 51,
+     "shots": 50,
+     "ga": 7,
+     "saves": 43
+    }
+   ]
   },
   {
    "id": "45800177",
    "date": "2026-12-12",
-   "venue": "Ames/ISU Ice Arena",
-   "status": "",
+   "venue": "Ames",
+   "status": "In Progress",
    "away": {
     "id": "9587101",
     "abbr": "LIN",
@@ -10235,7 +10403,7 @@
    "id": "45800178",
    "date": "2026-12-12",
    "venue": "Dubuque Ice Arena",
-   "status": "",
+   "status": "In Progress",
    "away": {
     "id": "9587096",
     "abbr": "CAP",
@@ -10252,7 +10420,7 @@
    "id": "45800179",
    "date": "2026-12-12",
    "venue": "Sidner Ice Arena",
-   "status": "",
+   "status": "In Progress",
    "away": {
     "id": "9587104",
     "abbr": "QC",
