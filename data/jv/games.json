@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-13T20:13:33.092Z",
+ "scrapedAt": "2026-12-14T02:24:31.840Z",
  "games": [
   {
    "id": "45800353",
@@ -11170,17 +11170,16 @@
    "id": "45800359",
    "date": "2026-12-16",
    "venue": "ImOn Ice",
-   "time": "6:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587125",
-    "abbr": "WAT",
-    "name": "WAT"
+    "abbr": "WATJV",
+    "name": "Waterloo JV"
    },
    "home": {
     "id": "9587113",
-    "abbr": "CR",
-    "name": "CR"
+    "abbr": "CRJV",
+    "name": "Cedar Rapids JV"
    },
    "final": false
   },
