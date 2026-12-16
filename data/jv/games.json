@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-15T08:26:13.623Z",
+ "scrapedAt": "2026-12-16T04:59:18.465Z",
  "games": [
   {
    "id": "45800353",
@@ -11187,17 +11187,16 @@
    "id": "45800374",
    "date": "2026-12-17",
    "venue": "RecPlex (Rink 1)",
-   "time": "6:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587116",
-    "abbr": "DM OAK",
-    "name": "DM OAK"
+    "abbr": "OAKJV",
+    "name": "DM Oak Leafs JV"
    },
    "home": {
     "id": "9587114",
-    "abbr": "DM CAP",
-    "name": "DM CAP"
+    "abbr": "CAPJV",
+    "name": "DM Caps JV"
    },
    "final": false
   },
@@ -11205,17 +11204,16 @@
    "id": "45800406",
    "date": "2026-12-17",
    "venue": "Dubuque Ice Arena",
-   "time": "6:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587123",
-    "abbr": "QC",
-    "name": "QC"
+    "abbr": "QCJV",
+    "name": "Quad City JV"
    },
    "home": {
     "id": "9587117",
-    "abbr": "DBQ",
-    "name": "DBQ"
+    "abbr": "DBQJV",
+    "name": "Dubuque JV"
    },
    "final": false
   },
