@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-16T20:13:23.094Z",
+ "scrapedAt": "2026-12-17T17:09:35.824Z",
  "games": [
   {
    "id": "45800353",
@@ -11167,23 +11167,6 @@
    ]
   },
   {
-   "id": "45800359",
-   "date": "2026-12-16",
-   "venue": "ImOn Ice",
-   "status": "",
-   "away": {
-    "id": "9587125",
-    "abbr": "WATJV",
-    "name": "Waterloo JV"
-   },
-   "home": {
-    "id": "9587113",
-    "abbr": "CRJV",
-    "name": "Cedar Rapids JV"
-   },
-   "final": false
-  },
-  {
    "id": "45800374",
    "date": "2026-12-17",
    "venue": "RecPlex (Rink 1)",
@@ -11221,17 +11204,16 @@
    "id": "45800326",
    "date": "2026-12-18",
    "venue": "Ames/ISU Ice Arena",
-   "time": "6:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587119",
-    "abbr": "KC",
-    "name": "KC"
+    "abbr": "KCJV",
+    "name": "Kansas City JV"
    },
    "home": {
     "id": "9587111",
-    "abbr": "AMES",
-    "name": "AMES"
+    "abbr": "AMESJV",
+    "name": "Ames JV"
    },
    "final": false
   },
@@ -11239,17 +11221,16 @@
    "id": "45800425",
    "date": "2026-12-18",
    "venue": "Sidner Ice Arena",
-   "time": "6:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587120",
-    "abbr": "LIN",
-    "name": "LIN"
+    "abbr": "LINJV",
+    "name": "Lincoln JV"
    },
    "home": {
     "id": "9587118",
-    "abbr": "FRE",
-    "name": "FRE"
+    "abbr": "FREJV",
+    "name": "Fremont JV"
    },
    "final": false
   },
@@ -11257,17 +11238,16 @@
    "id": "45800502",
    "date": "2026-12-18",
    "venue": "Liberty First Credit Union Arena",
-   "time": "5:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587121",
-    "abbr": "MC",
-    "name": "MC"
+    "abbr": "MCJV",
+    "name": "Mason City JV"
    },
    "home": {
     "id": "9587122",
-    "abbr": "OJL",
-    "name": "OJL"
+    "abbr": "OJLJV",
+    "name": "Omaha JV"
    },
    "final": false
   },
@@ -11275,17 +11255,16 @@
    "id": "45800522",
    "date": "2026-12-18",
    "venue": "The River's Edge",
-   "time": "6:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587159",
-    "abbr": "IC",
-    "name": "IC"
+    "abbr": "ICJV",
+    "name": "Iowa City JV"
    },
    "home": {
     "id": "9587123",
-    "abbr": "QC",
-    "name": "QC"
+    "abbr": "QCJV",
+    "name": "Quad City JV"
    },
    "final": false
   },
@@ -12222,6 +12201,24 @@
     "id": "9587122",
     "abbr": "OJL",
     "name": "OJL"
+   },
+   "final": false
+  },
+  {
+   "id": "45800359",
+   "date": "2027-01-20",
+   "venue": "ImOn Ice",
+   "time": "6:00 PM CST",
+   "status": "Scheduled",
+   "away": {
+    "id": "9587125",
+    "abbr": "WAT",
+    "name": "WAT"
+   },
+   "home": {
+    "id": "9587113",
+    "abbr": "CR",
+    "name": "CR"
    },
    "final": false
   },
