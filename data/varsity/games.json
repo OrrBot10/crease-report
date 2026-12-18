@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-17T17:09:20.278Z",
+ "scrapedAt": "2026-12-18T16:40:07.196Z",
  "games": [
   {
    "id": "45800076",
@@ -11083,35 +11083,203 @@
    "id": "45800185",
    "date": "2026-12-17",
    "venue": "RecPlex (Rink 1)",
-   "status": "",
+   "status": "Final",
    "away": {
     "id": "9587097",
     "abbr": "OAKS",
-    "name": "DM Oak Leafs"
+    "name": "DM Oak Leafs",
+    "score": 2
    },
    "home": {
     "id": "9587096",
     "abbr": "CAP",
-    "name": "DM Caps"
+    "name": "DM Caps",
+    "score": 4
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      0,
+      1
+     ],
+     "home": [
+      2,
+      1,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      10,
+      10,
+      9,
+      29
+     ],
+     "home": [
+      10,
+      15,
+      8,
+      33
+     ]
+    },
+    "pp": {
+     "away": [
+      2,
+      8
+     ],
+     "home": [
+      0,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      8,
+      4
+     ],
+     "home": [
+      18,
+      9
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587097",
+     "playerId": "79057555",
+     "name": "Zachary Lunders",
+     "number": "30",
+     "min": 48.833333333333336,
+     "shots": 33,
+     "ga": 4,
+     "saves": 29
+    },
+    {
+     "teamId": "9587096",
+     "playerId": "79057594",
+     "name": "Tighe Samms",
+     "number": "30",
+     "min": 51,
+     "shots": 29,
+     "ga": 2,
+     "saves": 27
+    }
+   ]
   },
   {
    "id": "45800186",
    "date": "2026-12-17",
    "venue": "Dubuque Ice Arena",
-   "status": "",
+   "status": "Final",
    "away": {
     "id": "9587104",
     "abbr": "QC",
-    "name": "Quad City"
+    "name": "Quad City",
+    "score": 1
    },
    "home": {
     "id": "9587098",
     "abbr": "DBQ",
-    "name": "Dubuque"
+    "name": "Dubuque",
+    "score": 5
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      0,
+      0
+     ],
+     "home": [
+      2,
+      3,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      4,
+      6,
+      6,
+      16
+     ],
+     "home": [
+      15,
+      15,
+      10,
+      40
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      1
+     ],
+     "home": [
+      1,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      18,
+      5
+     ],
+     "home": [
+      16,
+      4
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587104",
+     "playerId": "79057521",
+     "name": "Brenden Orr",
+     "number": "64",
+     "min": 51,
+     "shots": 40,
+     "ga": 5,
+     "saves": 35
+    },
+    {
+     "teamId": "9587098",
+     "playerId": "79057366",
+     "name": "Trevor Breen",
+     "number": "35",
+     "min": 51,
+     "shots": 16,
+     "ga": 1,
+     "saves": 15
+    }
+   ]
   },
   {
    "id": "45800187",
@@ -11185,17 +11353,16 @@
    "id": "45800191",
    "date": "2026-12-19",
    "venue": "IBP Ice Center",
-   "time": "1:30 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587097",
-    "abbr": "DM OAK",
-    "name": "DM OAK"
+    "abbr": "OAKS",
+    "name": "DM Oak Leafs"
    },
    "home": {
     "id": "9587105",
     "abbr": "SC",
-    "name": "SC"
+    "name": "Sioux City"
    },
    "final": false
   },
@@ -11203,17 +11370,16 @@
    "id": "45800192",
    "date": "2026-12-19",
    "venue": "Liberty First Credit Union Arena",
-   "time": "3:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587102",
     "abbr": "MC",
-    "name": "MC"
+    "name": "Mason City"
    },
    "home": {
     "id": "9587103",
     "abbr": "OJL",
-    "name": "OJL"
+    "name": "Omaha"
    },
    "final": false
   },
@@ -11221,17 +11387,16 @@
    "id": "45800193",
    "date": "2026-12-19",
    "venue": "Lakes Ice Arena",
-   "time": "4:30 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587095",
     "abbr": "CR",
-    "name": "CR"
+    "name": "Cedar Rapids"
    },
    "home": {
     "id": "9587094",
     "abbr": "BOJI",
-    "name": "BOJI"
+    "name": "Boji"
    },
    "final": false
   },
@@ -11239,17 +11404,16 @@
    "id": "45800194",
    "date": "2026-12-19",
    "venue": "RecPlex (Rink 2)",
-   "time": "7:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587100",
     "abbr": "KC",
-    "name": "KC"
+    "name": "Kansas City"
    },
    "home": {
     "id": "9587096",
-    "abbr": "DM CAP",
-    "name": "DM CAP"
+    "abbr": "CAP",
+    "name": "DM Caps"
    },
    "final": false
   },
@@ -11257,17 +11421,16 @@
    "id": "45800195",
    "date": "2026-12-19",
    "venue": "Ames/ISU Ice Arena",
-   "time": "8:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587099",
     "abbr": "FRE",
-    "name": "FRE"
+    "name": "Fremont"
    },
    "home": {
     "id": "9587093",
     "abbr": "AMES",
-    "name": "AMES"
+    "name": "Ames"
    },
    "final": false
   },
@@ -11275,17 +11438,16 @@
    "id": "45800196",
    "date": "2026-12-19",
    "venue": "Dubuque Ice Arena",
-   "time": "8:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587106",
     "abbr": "WAT",
-    "name": "WAT"
+    "name": "Waterloo"
    },
    "home": {
     "id": "9587098",
     "abbr": "DBQ",
-    "name": "DBQ"
+    "name": "Dubuque"
    },
    "final": false
   },
