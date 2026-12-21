@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T16:01:06.642Z",
+ "scrapedAt": "2026-12-21T13:25:52.077Z",
  "games": [
   {
    "id": "45800076",
@@ -12305,102 +12305,531 @@
    "id": "45800119",
    "date": "2026-12-20",
    "venue": "Young Arena",
-   "status": "",
+   "status": "Final",
    "away": {
     "id": "9587162",
     "abbr": "IC",
-    "name": "Iowa City"
+    "name": "Iowa City",
+    "score": 0
    },
    "home": {
     "id": "9587106",
     "abbr": "WAT",
-    "name": "Waterloo"
+    "name": "Waterloo",
+    "score": 11
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      3,
+      3,
+      5
+     ]
+    },
+    "shots": {
+     "away": [
+      3,
+      6,
+      1,
+      10
+     ],
+     "home": [
+      24,
+      17,
+      14,
+      55
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      1
+     ],
+     "home": [
+      1,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      4,
+      2
+     ],
+     "home": [
+      12,
+      2
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587162",
+     "playerId": "79535749",
+     "name": "Christopher Surine",
+     "number": "30",
+     "min": 51,
+     "shots": 55,
+     "ga": 11,
+     "saves": 44
+    },
+    {
+     "teamId": "9587106",
+     "playerId": "79057300",
+     "name": "Lincoln Graveman",
+     "number": "34",
+     "min": 51,
+     "shots": 10,
+     "ga": 0,
+     "saves": 10
+    }
+   ]
   },
   {
    "id": "45800197",
    "date": "2026-12-20",
    "venue": "IBP Ice Center",
-   "status": "In Progress",
+   "status": "Final",
    "away": {
     "id": "9587097",
     "abbr": "OAKS",
-    "name": "DM Oak Leafs"
+    "name": "DM Oak Leafs",
+    "score": 5
    },
    "home": {
     "id": "9587105",
     "abbr": "SC",
-    "name": "Sioux City"
+    "name": "Sioux City",
+    "score": 4
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3",
+    "OT1",
+    "SO"
+   ],
+   "ot": true,
+   "so": true,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3",
+     "OT1",
+     "SO"
+    ],
+    "goals": {
+     "away": [
+      0,
+      3,
+      1,
+      0,
+      1
+     ],
+     "home": [
+      1,
+      2,
+      1,
+      0,
+      0
+     ]
+    },
+    "shots": {
+     "away": [
+      12,
+      15,
+      8,
+      1,
+      36
+     ],
+     "home": [
+      15,
+      15,
+      11,
+      4,
+      45
+     ]
+    },
+    "pp": {
+     "away": [
+      2,
+      2
+     ],
+     "home": [
+      1,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      4,
+      2
+     ],
+     "home": [
+      4,
+      2
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587097",
+     "playerId": "79057555",
+     "name": "Zachary Lunders",
+     "number": "30",
+     "min": 61,
+     "shots": 45,
+     "ga": 4,
+     "saves": 41
+    },
+    {
+     "teamId": "9587105",
+     "playerId": "79057349",
+     "name": "Brayson Bergh",
+     "number": "10",
+     "min": 61,
+     "shots": 36,
+     "ga": 4,
+     "saves": 32
+    }
+   ]
   },
   {
    "id": "45800198",
    "date": "2026-12-20",
    "venue": "RecPlex (Rink 2)",
-   "status": "",
+   "status": "Final",
    "away": {
     "id": "9587100",
     "abbr": "KC",
-    "name": "Kansas City"
+    "name": "Kansas City",
+    "score": 1
    },
    "home": {
     "id": "9587096",
     "abbr": "CAP",
-    "name": "DM Caps"
+    "name": "DM Caps",
+    "score": 5
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      0,
+      1
+     ],
+     "home": [
+      1,
+      2,
+      2
+     ]
+    },
+    "shots": {
+     "away": [
+      5,
+      3,
+      8,
+      16
+     ],
+     "home": [
+      8,
+      7,
+      14,
+      29
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      6
+     ],
+     "home": [
+      0,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      4,
+      2
+     ],
+     "home": [
+      12,
+      6
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587100",
+     "playerId": "79057591",
+     "name": "Mack Pinney",
+     "number": "33",
+     "min": 51,
+     "shots": 29,
+     "ga": 5,
+     "saves": 24
+    },
+    {
+     "teamId": "9587096",
+     "playerId": "79057594",
+     "name": "Tighe Samms",
+     "number": "30",
+     "min": 51,
+     "shots": 16,
+     "ga": 1,
+     "saves": 15
+    }
+   ]
   },
   {
    "id": "45800199",
    "date": "2026-12-20",
-   "venue": "Ames/ISU Ice Arena",
-   "status": "",
+   "venue": "Ames",
+   "status": "Final",
    "away": {
     "id": "9587099",
     "abbr": "FRE",
-    "name": "Fremont"
+    "name": "Fremont",
+    "score": 1
    },
    "home": {
     "id": "9587093",
     "abbr": "AMES",
-    "name": "Ames"
+    "name": "Ames",
+    "score": 4
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      0,
+      1,
+      0
+     ],
+     "home": [
+      0,
+      2,
+      2
+     ]
+    },
+    "shots": {
+     "away": [
+      17,
+      10,
+      7,
+      34
+     ],
+     "home": [
+      8,
+      11,
+      17,
+      36
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      1
+     ],
+     "home": [
+      0,
+      1
+     ]
+    },
+    "pim": {
+     "away": [
+      2,
+      1
+     ],
+     "home": [
+      12,
+      2
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587099",
+     "playerId": "79535659",
+     "name": "KC Kern",
+     "number": "38",
+     "min": 49.35,
+     "shots": 35,
+     "ga": 3,
+     "saves": 32
+    },
+    {
+     "teamId": "9587093",
+     "playerId": "79496227",
+     "name": "Jace Hamilton",
+     "number": "35",
+     "min": 51,
+     "shots": 34,
+     "ga": 1,
+     "saves": 33
+    }
+   ]
   },
   {
    "id": "45800200",
    "date": "2026-12-20",
    "venue": "Lakes Ice Arena",
-   "status": "",
+   "status": "Final",
    "away": {
     "id": "9587095",
     "abbr": "CR",
-    "name": "Cedar Rapids"
+    "name": "Cedar Rapids",
+    "score": 2
    },
    "home": {
     "id": "9587094",
     "abbr": "BOJI",
-    "name": "Boji"
+    "name": "Boji",
+    "score": 1
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      1,
+      0
+     ],
+     "home": [
+      0,
+      0,
+      1
+     ]
+    },
+    "shots": {
+     "away": [
+      11,
+      10,
+      4,
+      25
+     ],
+     "home": [
+      10,
+      10,
+      17,
+      37
+     ]
+    },
+    "pp": {
+     "away": [
+      0,
+      0
+     ],
+     "home": [
+      0,
+      3
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      2,
+      1
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587095",
+     "playerId": "79539884",
+     "name": "Roman Carter",
+     "number": "35",
+     "min": 51,
+     "shots": 37,
+     "ga": 1,
+     "saves": 36
+    },
+    {
+     "teamId": "9587094",
+     "playerId": "79057364",
+     "name": "Karter Wulf",
+     "number": "35",
+     "min": 51,
+     "shots": 25,
+     "ga": 2,
+     "saves": 23
+    }
+   ]
   },
   {
    "id": "45800201",
    "date": "2027-01-01",
    "venue": "Lakes Ice Arena",
-   "time": "8:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587101",
     "abbr": "LIN",
-    "name": "LIN"
+    "name": "Lincoln"
    },
    "home": {
     "id": "9587094",
     "abbr": "BOJI",
-    "name": "BOJI"
+    "name": "Boji"
    },
    "final": false
   },
