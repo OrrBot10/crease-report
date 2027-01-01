@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-31T18:33:02.259Z",
+ "scrapedAt": "2027-01-01T18:47:42.642Z",
  "games": [
   {
    "id": "45800353",
@@ -12833,17 +12833,16 @@
    "id": "45800329",
    "date": "2027-01-02",
    "venue": "Ames/ISU Ice Arena",
-   "time": "6:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587117",
-    "abbr": "DBQ",
-    "name": "DBQ"
+    "abbr": "DBQJV",
+    "name": "Dubuque JV"
    },
    "home": {
     "id": "9587111",
-    "abbr": "AMES",
-    "name": "AMES"
+    "abbr": "AMESJV",
+    "name": "Ames JV"
    },
    "final": false
   },
@@ -12851,17 +12850,16 @@
    "id": "45800426",
    "date": "2027-01-02",
    "venue": "Sidner Ice Arena",
-   "time": "6:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587116",
-    "abbr": "DM OAK",
-    "name": "DM OAK"
+    "abbr": "OAKJV",
+    "name": "DM Oak Leafs JV"
    },
    "home": {
     "id": "9587118",
-    "abbr": "FRE",
-    "name": "FRE"
+    "abbr": "FREJV",
+    "name": "Fremont JV"
    },
    "final": false
   },
@@ -12869,17 +12867,16 @@
    "id": "45800457",
    "date": "2027-01-02",
    "venue": "Kansas City Ice Center and Pavilion",
-   "time": "3:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587125",
-    "abbr": "WAT",
-    "name": "WAT"
+    "abbr": "WATJV",
+    "name": "Waterloo JV"
    },
    "home": {
     "id": "9587119",
-    "abbr": "KC",
-    "name": "KC"
+    "abbr": "KCJV",
+    "name": "Kansas City JV"
    },
    "final": false
   },
@@ -12887,17 +12884,16 @@
    "id": "45800504",
    "date": "2027-01-02",
    "venue": "Liberty First Credit Union Arena",
-   "time": "1:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587159",
-    "abbr": "IC",
-    "name": "IC"
+    "abbr": "ICJV",
+    "name": "Iowa City JV"
    },
    "home": {
     "id": "9587122",
-    "abbr": "OJL",
-    "name": "OJL"
+    "abbr": "OJLJV",
+    "name": "Omaha JV"
    },
    "final": false
   },
@@ -12905,17 +12901,16 @@
    "id": "45800523",
    "date": "2027-01-02",
    "venue": "The River's Edge",
-   "time": "5:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587114",
-    "abbr": "DM CAP",
-    "name": "DM CAP"
+    "abbr": "CAPJV",
+    "name": "DM Caps JV"
    },
    "home": {
     "id": "9587123",
-    "abbr": "QC",
-    "name": "QC"
+    "abbr": "QCJV",
+    "name": "Quad City JV"
    },
    "final": false
   },
@@ -12923,17 +12918,16 @@
    "id": "45800538",
    "date": "2027-01-02",
    "venue": "IBP Ice Center",
-   "time": "3:30 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587120",
-    "abbr": "LIN",
-    "name": "LIN"
+    "abbr": "LINJV",
+    "name": "Lincoln JV"
    },
    "home": {
     "id": "9587124",
-    "abbr": "SC",
-    "name": "SC"
+    "abbr": "SCJV",
+    "name": "Sioux City JV"
    },
    "final": false
   },

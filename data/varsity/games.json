@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-31T18:32:50.602Z",
+ "scrapedAt": "2027-01-01T18:47:28.193Z",
  "games": [
   {
    "id": "45800076",
@@ -12837,17 +12837,16 @@
    "id": "45800202",
    "date": "2027-01-02",
    "venue": "IBP Ice Center",
-   "time": "1:30 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587101",
     "abbr": "LIN",
-    "name": "LIN"
+    "name": "Lincoln"
    },
    "home": {
     "id": "9587105",
     "abbr": "SC",
-    "name": "SC"
+    "name": "Sioux City"
    },
    "final": false
   },
@@ -12855,17 +12854,16 @@
    "id": "45800203",
    "date": "2027-01-02",
    "venue": "Liberty First Credit Union Arena",
-   "time": "3:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587162",
     "abbr": "IC",
-    "name": "IC"
+    "name": "Iowa City"
    },
    "home": {
     "id": "9587103",
     "abbr": "OJL",
-    "name": "OJL"
+    "name": "Omaha"
    },
    "final": false
   },
@@ -12873,17 +12871,16 @@
    "id": "45800204",
    "date": "2027-01-02",
    "venue": "Kansas City Ice Center and Pavilion",
-   "time": "5:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587106",
     "abbr": "WAT",
-    "name": "WAT"
+    "name": "Waterloo"
    },
    "home": {
     "id": "9587100",
     "abbr": "KC",
-    "name": "KC"
+    "name": "Kansas City"
    },
    "final": false
   },
@@ -12891,17 +12888,16 @@
    "id": "45800205",
    "date": "2027-01-02",
    "venue": "The River's Edge",
-   "time": "7:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587096",
-    "abbr": "DM CAP",
-    "name": "DM CAP"
+    "abbr": "CAP",
+    "name": "DM Caps"
    },
    "home": {
     "id": "9587104",
     "abbr": "QC",
-    "name": "QC"
+    "name": "Quad City"
    },
    "final": false
   },
@@ -12909,17 +12905,16 @@
    "id": "45800206",
    "date": "2027-01-02",
    "venue": "Ames/ISU Ice Arena",
-   "time": "8:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587098",
     "abbr": "DBQ",
-    "name": "DBQ"
+    "name": "Dubuque"
    },
    "home": {
     "id": "9587093",
     "abbr": "AMES",
-    "name": "AMES"
+    "name": "Ames"
    },
    "final": false
   },
@@ -12927,17 +12922,16 @@
    "id": "45800207",
    "date": "2027-01-02",
    "venue": "Sidner Ice Arena",
-   "time": "8:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587097",
-    "abbr": "DM OAK",
-    "name": "DM OAK"
+    "abbr": "OAKS",
+    "name": "DM Oak Leafs"
    },
    "home": {
     "id": "9587099",
     "abbr": "FRE",
-    "name": "FRE"
+    "name": "Fremont"
    },
    "final": false
   },
