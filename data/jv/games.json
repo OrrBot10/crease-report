@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2027-01-01T18:47:42.642Z",
+ "scrapedAt": "2027-01-02T12:32:36.837Z",
  "games": [
   {
    "id": "45800353",
@@ -12816,18 +12816,102 @@
    "id": "45800348",
    "date": "2027-01-01",
    "venue": "Lakes Ice Arena",
-   "status": "",
+   "status": "Final",
    "away": {
     "id": "9587120",
     "abbr": "LINJV",
-    "name": "Lincoln JV"
+    "name": "Lincoln JV",
+    "score": 5
    },
    "home": {
     "id": "9587112",
     "abbr": "BOJIJV",
-    "name": "Boji JV"
+    "name": "Boji JV",
+    "score": 3
    },
-   "final": false
+   "final": true,
+   "periods": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ot": false,
+   "so": false,
+   "box": {
+    "periods": [
+     "1",
+     "2",
+     "3"
+    ],
+    "goals": {
+     "away": [
+      1,
+      1,
+      3
+     ],
+     "home": [
+      1,
+      0,
+      2
+     ]
+    },
+    "shots": {
+     "away": [
+      6,
+      5,
+      13,
+      24
+     ],
+     "home": [
+      3,
+      7,
+      7,
+      17
+     ]
+    },
+    "pp": {
+     "away": [
+      1,
+      3
+     ],
+     "home": [
+      1,
+      2
+     ]
+    },
+    "pim": {
+     "away": [
+      6,
+      3
+     ],
+     "home": [
+      8,
+      4
+     ]
+    }
+   },
+   "goalies": [
+    {
+     "teamId": "9587120",
+     "playerId": "79057964",
+     "name": "August Howard",
+     "number": "35",
+     "min": 45,
+     "shots": 17,
+     "ga": 3,
+     "saves": 14
+    },
+    {
+     "teamId": "9587112",
+     "playerId": "79057918",
+     "name": "Kaleb Bradham",
+     "number": "9",
+     "min": 45,
+     "shots": 24,
+     "ga": 5,
+     "saves": 19
+    }
+   ]
   },
   {
    "id": "45800329",
@@ -12935,17 +13019,16 @@
    "id": "45800330",
    "date": "2027-01-03",
    "venue": "Ames/ISU Ice Arena",
-   "time": "9:00 AM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587117",
-    "abbr": "DBQ",
-    "name": "DBQ"
+    "abbr": "DBQJV",
+    "name": "Dubuque JV"
    },
    "home": {
     "id": "9587111",
-    "abbr": "AMES",
-    "name": "AMES"
+    "abbr": "AMESJV",
+    "name": "Ames JV"
    },
    "final": false
   },
@@ -12953,17 +13036,16 @@
    "id": "45800427",
    "date": "2027-01-03",
    "venue": "Sidner Ice Arena",
-   "time": "12:00 PM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587116",
-    "abbr": "DM OAK",
-    "name": "DM OAK"
+    "abbr": "OAKJV",
+    "name": "DM Oak Leafs JV"
    },
    "home": {
     "id": "9587118",
-    "abbr": "FRE",
-    "name": "FRE"
+    "abbr": "FREJV",
+    "name": "Fremont JV"
    },
    "final": false
   },
@@ -12971,17 +13053,16 @@
    "id": "45800458",
    "date": "2027-01-03",
    "venue": "Kansas City Ice Center and Pavilion",
-   "time": "8:10 AM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587125",
-    "abbr": "WAT",
-    "name": "WAT"
+    "abbr": "WATJV",
+    "name": "Waterloo JV"
    },
    "home": {
     "id": "9587119",
-    "abbr": "KC",
-    "name": "KC"
+    "abbr": "KCJV",
+    "name": "Kansas City JV"
    },
    "final": false
   },
@@ -12989,17 +13070,16 @@
    "id": "45800505",
    "date": "2027-01-03",
    "venue": "Liberty First Credit Union Arena",
-   "time": "10:00 AM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587159",
-    "abbr": "IC",
-    "name": "IC"
+    "abbr": "ICJV",
+    "name": "Iowa City JV"
    },
    "home": {
     "id": "9587122",
-    "abbr": "OJL",
-    "name": "OJL"
+    "abbr": "OJLJV",
+    "name": "Omaha JV"
    },
    "final": false
   },
@@ -13007,17 +13087,16 @@
    "id": "45800524",
    "date": "2027-01-03",
    "venue": "The River's Edge",
-   "time": "9:00 AM CST",
-   "status": "Scheduled",
+   "status": "",
    "away": {
     "id": "9587114",
-    "abbr": "DM CAP",
-    "name": "DM CAP"
+    "abbr": "CAPJV",
+    "name": "DM Caps JV"
    },
    "home": {
     "id": "9587123",
-    "abbr": "QC",
-    "name": "QC"
+    "abbr": "QCJV",
+    "name": "Quad City JV"
    },
    "final": false
   },
